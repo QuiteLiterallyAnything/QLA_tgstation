@@ -2,5 +2,40 @@
 	"version": 1,
 	"map_name": "Outpost 13",
 	"map_path": "map_files/Outpost13",
-	"map_file": "Outpost13.dmm"
+	"map_file": "Outpost13.dmm",
+	"space_ruin_levels": 0,
+	"space_empty_levels": 0,
+	"planetary": 1,
+	"give_players_hooks": 1,
+	"traits": [
+		{
+			"Mining": true,
+			"Linkage": null,
+			"Gravity": true,
+			"Baseturf": "/turf/open/openspace",
+			"No Parallax": true
+		},
+		{
+			"Mining": true,
+			"Linkage": null,
+			"Gravity": true,
+			"Baseturf": "/turf/open/openspace",
+			"No Parallax": true,
+			"Weather_Snowstorm": true
+		},
+		{
+			"Mining": true,
+			"Linkage": "Grid",
+			"Gravity": true,
+			"Baseturf": "/turf/open/openspace",
+			"No Parallax": true
+		},
+		{
+			"Mining": true,
+			"Linkage": "Grid",
+			"Gravity": true,
+			"Baseturf": "/turf/open/openspace",
+			"No Parallax": true
+		}
+	]
 }
