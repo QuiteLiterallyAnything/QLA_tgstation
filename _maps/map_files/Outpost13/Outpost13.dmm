@@ -17,7 +17,7 @@
 /area/station/science/cytology)
 "aaF" = (
 /obj/structure/sign/poster/official/random/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "aaH" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -440,7 +440,7 @@
 /turf/open/floor/plating,
 /area/mine/abandoned)
 "agV" = (
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "agX" = (
 /obj/structure/closet/secure_closet/medical3,
@@ -510,7 +510,7 @@
 	id_tag = "Cabin7A";
 	name = "Cabin 7A"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "ahV" = (
 /obj/effect/decal/cleanable/dirt,
@@ -551,7 +551,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/door/airlock/external/glass,
 /obj/machinery/door/firedoor,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "aiH" = (
 /obj/machinery/door/airlock/grunge,
@@ -804,7 +804,7 @@
 	id_tag = "Cabin2A";
 	name = "Cabin 2A"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "alX" = (
 /turf/open/floor/wood,
@@ -1778,7 +1778,7 @@
 "ayQ" = (
 /obj/effect/landmark/start/hangover,
 /obj/machinery/light_switch/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "ayZ" = (
 /obj/structure/bookcase/random/reference,
@@ -1910,7 +1910,7 @@
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/south,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "aBC" = (
 /obj/structure/cable,
@@ -2068,7 +2068,7 @@
 "aCM" = (
 /obj/machinery/door/airlock/external/glass,
 /obj/machinery/door/firedoor,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "aCP" = (
 /obj/structure/disposaloutlet{
@@ -3152,7 +3152,7 @@
 "aSD" = (
 /obj/machinery/door/airlock/external/glass,
 /obj/machinery/door/firedoor,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "aSK" = (
 /obj/effect/turf_decal/trimline/blue/filled/line{
@@ -3324,7 +3324,7 @@
 /obj/machinery/computer/terminal/sulaco/overwatch/main{
 	dir = 4
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "aWe" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -4856,7 +4856,7 @@
 /area/station/engineering/main)
 "bqV" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "brh" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -4962,7 +4962,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/machinery/light/red/dim/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "bsJ" = (
 /obj/structure/closet/secure_closet/personal/cabinet,
@@ -5019,7 +5019,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 8
 	},
-/turf/closed/wall/mineral/titanium/survival/pod,
+/turf/closed/wall/mineral/plastitanium/survival/pod,
 /area/station/commons/dorms/room4)
 "btR" = (
 /obj/machinery/duct,
@@ -5101,13 +5101,13 @@
 "buV" = (
 /obj/effect/landmark/start/assistant,
 /obj/machinery/wall_healer/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "buW" = (
 /obj/structure/chair/plastic{
 	dir = 8
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "buY" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -5491,7 +5491,7 @@
 /area/ruin/comms_agent)
 "bzr" = (
 /obj/structure/table/wood,
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = 2
 	},
 /turf/open/floor/iron/dark,
@@ -6196,7 +6196,7 @@
 /obj/effect/spawner/random/structure/closet_private,
 /obj/effect/landmark/start/hangover,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "bJe" = (
 /obj/structure/cable,
@@ -6554,7 +6554,7 @@
 /area/station/maintenance/radshelter/sci)
 "bNI" = (
 /obj/machinery/space_heater,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "bNJ" = (
 /obj/structure/window/reinforced/spawner/directional/west,
@@ -6880,27 +6880,27 @@
 /area/station/maintenance/disposal/incinerator)
 "bSQ" = (
 /obj/structure/table/wood,
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = 12;
 	pixel_x = -7
 	},
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = 10;
 	pixel_x = 0
 	},
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = 7;
 	pixel_x = 5
 	},
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = 4;
 	pixel_x = -5
 	},
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = -1;
 	pixel_x = 6
 	},
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = 0;
 	pixel_x = -6
 	},
@@ -7536,7 +7536,7 @@
 	name = "Cabin Bolt Control";
 	id = "Cabin 8B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "cco" = (
 /obj/structure/grille/broken,
@@ -7553,7 +7553,7 @@
 /obj/structure/chair/plastic{
 	dir = 4
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "ccD" = (
 /obj/machinery/keycard_auth/wall_mounted/directional/east{
@@ -7707,7 +7707,7 @@
 	id = "Cabin 4B"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "cey" = (
 /obj/structure/table/reinforced,
@@ -8875,7 +8875,7 @@
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/ai/upload/foyer)
 "cuD" = (
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "cuF" = (
 /obj/effect/mapping_helpers/burnt_floor,
@@ -8955,7 +8955,7 @@
 /area/station/security/tram)
 "cwf" = (
 /obj/structure/mirror/directional/east,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room4)
 "cwl" = (
 /obj/effect/spawner/surgery_tray/full,
@@ -9091,7 +9091,7 @@
 /obj/effect/landmark/start/hangover,
 /obj/effect/landmark/start/assistant,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "cyB" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -9225,7 +9225,7 @@
 /area/station/service/kitchen/abandoned)
 "czX" = (
 /obj/structure/table,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "czY" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -9672,7 +9672,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 8
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "cGo" = (
 /obj/structure/fluff/empty_cryostasis_sleeper,
@@ -9768,7 +9768,7 @@
 	},
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/north,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "cHK" = (
 /obj/structure/curtain/cloth{
@@ -9815,7 +9815,7 @@
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/south,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "cIs" = (
 /obj/structure/lattice/catwalk,
@@ -10194,7 +10194,7 @@
 /area/station/medical/virology)
 "cMz" = (
 /obj/machinery/wall_healer/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "cMB" = (
 /obj/effect/landmark/start/captain,
@@ -10341,7 +10341,7 @@
 	id_tag = "Cabin10C";
 	name = "Cabin 10C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "cOy" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -10561,7 +10561,7 @@
 /obj/effect/landmark/start/assistant,
 /obj/machinery/computer/security/telescreen/entertainment/directional/west,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "cRy" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -11665,7 +11665,7 @@
 	id = "Cabin4A"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "dgZ" = (
 /obj/effect/turf_decal/tile/neutral/fourcorners,
@@ -11763,7 +11763,7 @@
 "diW" = (
 /obj/structure/window/reinforced/spawner/directional/north,
 /obj/structure/window/reinforced/spawner/directional/east,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "diX" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -12444,7 +12444,7 @@
 /obj/effect/landmark/start/assistant,
 /obj/machinery/computer/security/telescreen/entertainment/directional/west,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "dtd" = (
 /obj/structure/disposalpipe/trunk,
@@ -12654,7 +12654,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/landmark/start/assistant,
 /obj/structure/sign/poster/official/random/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "dwp" = (
 /obj/structure/window/reinforced/tinted/spawner/directional/north,
@@ -12811,7 +12811,7 @@
 "dxU" = (
 /obj/machinery/vending/clothing,
 /obj/machinery/light/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "dxW" = (
 /obj/machinery/component_printer,
@@ -12968,7 +12968,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 8
 	},
-/turf/closed/wall/mineral/titanium/survival/pod,
+/turf/closed/wall/mineral/plastitanium/survival/pod,
 /area/station/commons/dorms/room4)
 "dAx" = (
 /obj/structure/railing/corner{
@@ -13292,7 +13292,7 @@
 "dFf" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /obj/machinery/light/red/dim/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "dFg" = (
 /obj/structure/cable,
@@ -13366,7 +13366,7 @@
 "dGL" = (
 /obj/structure/table,
 /obj/machinery/light/red/dim/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "dGM" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -13772,7 +13772,7 @@
 /area/station/science/lab)
 "dNh" = (
 /obj/structure/table/wood,
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = 2
 	},
 /obj/effect/decal/cleanable/dirt/dust,
@@ -14062,7 +14062,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "dSZ" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -14869,7 +14869,7 @@
 /turf/open/floor/iron,
 /area/mine/abandoned)
 "eeK" = (
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "efd" = (
 /obj/effect/decal/cleanable/glass,
@@ -15138,7 +15138,7 @@
 	id_tag = "Cabin3A";
 	name = "Cabin 3A"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "eiC" = (
 /obj/structure/sign/warning/pods/directional/east,
@@ -15333,7 +15333,7 @@
 	id_tag = "Cabin10B";
 	name = "Cabin 10B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "ekL" = (
 /obj/effect/turf_decal/sand/volcanic,
@@ -16070,7 +16070,7 @@
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/south,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "ewj" = (
 /obj/structure/chair/sofa/bench/tram,
@@ -16359,7 +16359,7 @@
 	id = "Cabin 6C"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "eAG" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -16380,9 +16380,6 @@
 /turf/open/floor/carpet/black,
 /area/station/command/heads_quarters/ce)
 "eAU" = (
-/obj/machinery/computer/upload/borg/no_lock{
-	dir = 1
-	},
 /turf/open/floor/circuit,
 /area/station/ai/upload/chamber)
 "eAY" = (
@@ -16660,7 +16657,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/landmark/start/hangover,
 /obj/machinery/light_switch/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "eEw" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -16756,7 +16753,7 @@
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "eFQ" = (
 /obj/effect/turf_decal/siding/dark_green{
@@ -17284,11 +17281,11 @@
 	},
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/north,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "eOQ" = (
 /obj/structure/sign/poster/official/random/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "eOR" = (
 /obj/machinery/atmospherics/pipe/smart/simple/yellow/visible{
@@ -17986,7 +17983,7 @@
 	id = "Cabin 2C"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "eZY" = (
 /obj/effect/spawner/random/maintenance,
@@ -18371,7 +18368,7 @@
 	specialfunctions = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "feZ" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -18561,7 +18558,7 @@
 	id = "Cabin 3C"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "fip" = (
 /obj/effect/turf_decal/siding/dark_blue/corner{
@@ -18828,7 +18825,7 @@
 	id_tag = "Cabin9B";
 	name = "Cabin 9B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "fln" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -18868,7 +18865,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/light/red/dim/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "flL" = (
 /obj/structure/cable,
@@ -19585,7 +19582,7 @@
 /turf/open/misc/asteroid/snow/snow_cabin,
 /area/station/medical/abandoned)
 "fvG" = (
-/turf/closed/wall/mineral/titanium/survival/pod,
+/turf/closed/wall/mineral/plastitanium/survival/pod,
 /area/station/commons/dorms/room3)
 "fvM" = (
 /obj/machinery/atmospherics/pipe/smart/simple/orange/visible,
@@ -19712,7 +19709,7 @@
 /area/station/security/prison/garden)
 "fxL" = (
 /obj/machinery/airalarm/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "fxN" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -19722,7 +19719,7 @@
 /area/icemoon/underground/explored/graveyard)
 "fxU" = (
 /obj/machinery/light/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "fyl" = (
 /obj/effect/spawner/random/structure/billboard/nanotrasen,
@@ -20293,7 +20290,7 @@
 /turf/open/floor/plating,
 /area/ruin/space/has_grav)
 "fFD" = (
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "fFI" = (
 /obj/structure/table/wood/poker,
@@ -20381,7 +20378,7 @@
 	id = "Cabin 5B"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "fGR" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -21706,9 +21703,7 @@
 /area/station/science/ordnance)
 "gci" = (
 /obj/structure/table/reinforced,
-/obj/structure/displaycase/forsale/kitchen{
-	pixel_y = 8
-	},
+/obj/structure/tipjar/prefilled,
 /obj/machinery/door/firedoor/border_only{
 	dir = 1
 	},
@@ -22670,7 +22665,7 @@
 /obj/structure/window/reinforced/spawner/directional/west,
 /obj/structure/window/reinforced/spawner/directional/south,
 /obj/structure/table/reinforced,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "gqE" = (
 /obj/structure/water_source/puddle,
@@ -22906,7 +22901,7 @@
 /obj/effect/landmark/start/hangover,
 /obj/item/storage/wallet/money,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "gtH" = (
 /obj/structure/flora/bush/fullgrass/style_random,
@@ -23249,7 +23244,7 @@
 "gyH" = (
 /obj/structure/sign/poster/official/corporate_perks_vacation/directional/north,
 /obj/machinery/space_heater,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "gyL" = (
 /obj/structure/fence/end,
@@ -23380,7 +23375,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/light_switch/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "gBc" = (
 /obj/structure/grille,
@@ -23731,7 +23726,7 @@
 "gGy" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /obj/machinery/light/red/dim/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "gGM" = (
 /obj/structure/shipping_container/nthi,
@@ -23897,7 +23892,7 @@
 /area/ruin/comms_agent)
 "gJF" = (
 /obj/machinery/space_heater,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "gJH" = (
 /obj/effect/turf_decal/weather/snow,
@@ -24048,7 +24043,7 @@
 /area/icemoon/underground/explored)
 "gMc" = (
 /obj/machinery/vending/snack,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "gMd" = (
 /obj/structure/closet/cardboard,
@@ -24167,7 +24162,7 @@
 	pixel_y = 5
 	},
 /obj/item/clothing/suit/armor/vest/marine/sulaco,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "gOi" = (
 /obj/machinery/power/apc/auto_name/directional/south,
@@ -24291,7 +24286,7 @@
 	id_tag = "Cabin8C";
 	name = "Cabin 8C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "gPP" = (
 /obj/effect/turf_decal/tile/yellow/opposingcorners,
@@ -24572,7 +24567,7 @@
 	name = "Cabin Bolt Control"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "gUt" = (
 /obj/structure/cable,
@@ -24823,7 +24818,7 @@
 	pixel_y = 5
 	},
 /obj/item/clothing/suit/armor/vest/marine/sulaco,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "gXo" = (
 /obj/effect/turf_decal/stripes/line{
@@ -25304,7 +25299,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/landmark/start/assistant,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "hfh" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -25605,7 +25600,7 @@
 	id_tag = "Cabin4B";
 	name = "Cabin 4B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "hjP" = (
 /obj/structure/flora/rock/style_random,
@@ -25945,7 +25940,7 @@
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "hoT" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -26171,7 +26166,7 @@
 	specialfunctions = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "hsA" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -26317,7 +26312,7 @@
 	pixel_y = 3
 	},
 /obj/item/storage/box/stickers,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "htZ" = (
 /obj/structure/fence/door{
@@ -26852,7 +26847,7 @@
 "hBu" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "hBw" = (
 /obj/effect/turf_decal/stripes{
@@ -26882,7 +26877,7 @@
 "hCk" = (
 /obj/structure/table,
 /obj/item/toy/cards/deck,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "hCn" = (
 /obj/machinery/door/airlock/grunge,
@@ -27115,7 +27110,7 @@
 	id = "Cabin 8C"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "hFw" = (
 /turf/open/floor/plating/snowed/standard_air,
@@ -27197,7 +27192,7 @@
 	id_tag = "Cabin2C";
 	name = "Cabin 2C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "hGo" = (
 /obj/machinery/power/apc/auto_name/directional/north,
@@ -27703,7 +27698,7 @@
 	name = "Cabin Bolt Control";
 	id = "Cabin 5C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "hPi" = (
 /obj/structure/fence/corner{
@@ -28155,7 +28150,7 @@
 /area/station/security/tram)
 "hWb" = (
 /obj/machinery/vending/autodrobe,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "hWl" = (
 /obj/machinery/door/airlock/mining{
@@ -28211,7 +28206,7 @@
 /area/ruin/comms_agent/maint)
 "hWM" = (
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "hWN" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -28318,7 +28313,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "hYi" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -28598,7 +28593,7 @@
 "ict" = (
 /obj/effect/spawner/random/structure/closet_private,
 /obj/effect/landmark/start/hangover,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "icw" = (
 /obj/machinery/rnd/production/techfab/department/medical,
@@ -28659,7 +28654,7 @@
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "icZ" = (
 /obj/structure/chair/plastic{
@@ -28936,7 +28931,7 @@
 	id_tag = "Cabin5B";
 	name = "Cabin 5B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "ifK" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -29086,7 +29081,7 @@
 /area/station/engineering/supermatter/waste)
 "ihs" = (
 /obj/machinery/light/directional/north,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room4)
 "ihv" = (
 /obj/machinery/door/poddoor/shutters/preopen{
@@ -29129,7 +29124,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 4
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "iib" = (
 /obj/effect/spawner/random/trash,
@@ -29727,7 +29722,7 @@
 	},
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/south,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "irk" = (
 /obj/machinery/requests_console/directional/south{
@@ -29887,7 +29882,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "its" = (
 /obj/machinery/light/small/red/dim/directional/west,
@@ -30222,7 +30217,7 @@
 /area/mine/abandoned)
 "iyn" = (
 /obj/machinery/light/red/dim/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "iyH" = (
 /obj/machinery/atmospherics/components/binary/pump/on{
@@ -30277,7 +30272,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 8
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "izv" = (
 /obj/effect/turf_decal/siding/dark_red{
@@ -30688,7 +30683,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/sign/poster/official/random/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "iFE" = (
 /obj/effect/decal/cleanable/dirt,
@@ -31189,13 +31184,13 @@
 	dir = 4
 	},
 /obj/machinery/light/red/dim/directional/west,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room4)
 "iNu" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "iNz" = (
 /obj/machinery/ai_slipper{
@@ -34100,7 +34095,7 @@
 	},
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/south,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "jFD" = (
 /obj/machinery/light/floor,
@@ -34138,7 +34133,7 @@
 /area/mine/abandoned)
 "jGo" = (
 /obj/item/toy/cards/deck,
-/turf/closed/wall/mineral/titanium/survival/pod,
+/turf/closed/wall/mineral/plastitanium/survival/pod,
 /area/station/commons/dorms/room4)
 "jGp" = (
 /obj/effect/spawner/random/trash,
@@ -34753,7 +34748,7 @@
 /obj/structure/frame/computer{
 	dir = 1
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "jRv" = (
 /obj/machinery/door/firedoor,
@@ -34953,7 +34948,7 @@
 /area/ruin/space/has_grav)
 "jUM" = (
 /obj/structure/table/wood,
-/obj/item/food/grown/harebell,
+/obj/item/food/grown/flower/harebell,
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood,
 /area/station/service/chapel)
@@ -34996,7 +34991,7 @@
 /obj/effect/landmark/start/assistant,
 /obj/structure/sign/poster/official/corporate_perks_vacation/directional/south,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "jVo" = (
 /obj/effect/turf_decal/trimline/dark_red/filled/corner{
@@ -35592,7 +35587,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "kek" = (
 /obj/effect/turf_decal/trimline/blue/filled/line{
@@ -36319,7 +36314,7 @@
 /turf/open/floor/iron/terracotta,
 /area/station/service/kitchen/diner)
 "koq" = (
-/turf/closed/wall/mineral/titanium/survival/pod,
+/turf/closed/wall/mineral/plastitanium/survival/pod,
 /area/station/commons/fitness/recreation)
 "koA" = (
 /obj/machinery/duct,
@@ -36352,7 +36347,7 @@
 /turf/open/floor/plating,
 /area/station/science/research/abandoned)
 "koX" = (
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "kpf" = (
 /obj/machinery/light/small/broken/directional/west,
@@ -36711,7 +36706,7 @@
 	id = "Cabin8A"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "ktN" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -37199,7 +37194,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "kAW" = (
 /obj/machinery/atmospherics/components/binary/pump{
@@ -37667,7 +37662,7 @@
 	id = "Cabin9A"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "kHi" = (
 /obj/effect/decal/cleanable/glass,
@@ -39355,7 +39350,7 @@
 	name = "Cabin Bolt Control"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "leR" = (
 /obj/effect/turf_decal/siding/dark_green,
@@ -39560,7 +39555,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/sign/poster/official/no_erp/directional/south,
 /obj/machinery/space_heater,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "lhB" = (
 /obj/structure/mineral_door/wood,
@@ -39731,9 +39726,7 @@
 /area/space)
 "ljW" = (
 /obj/structure/table/wood,
-/obj/structure/displaycase/forsale/kitchen{
-	pixel_y = 8
-	},
+/obj/structure/tipjar/prefilled,
 /obj/machinery/door/firedoor/border_only{
 	dir = 1
 	},
@@ -40106,7 +40099,7 @@
 	id_tag = "Cabin3C";
 	name = "Cabin 3C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "lpL" = (
 /turf/open/floor/iron/dark/smooth_large,
@@ -40114,7 +40107,7 @@
 "lpQ" = (
 /obj/effect/spawner/random/structure/closet_private,
 /obj/effect/landmark/start/hangover,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "lpR" = (
 /obj/effect/turf_decal/stripes/line{
@@ -40474,7 +40467,7 @@
 /turf/open/floor/iron/smooth_large,
 /area/station/maintenance/department/science/xenobiology)
 "luo" = (
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room4)
 "luq" = (
 /obj/effect/turf_decal/weather/dirt,
@@ -40774,7 +40767,7 @@
 /turf/open/floor/plating/snowed/standard_air,
 /area/station/science/research/abandoned)
 "lxP" = (
-/turf/closed/wall/mineral/titanium/survival/pod,
+/turf/closed/wall/mineral/plastitanium/survival/pod,
 /area/station/commons/dorms/room2)
 "lyx" = (
 /obj/machinery/newscaster/directional/north,
@@ -40908,7 +40901,7 @@
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "lzU" = (
 /obj/structure/sign/warning/explosives{
@@ -40944,7 +40937,7 @@
 	id_tag = "Cabin6B";
 	name = "Cabin 6B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "lAh" = (
 /obj/machinery/door/airlock/research{
@@ -41049,7 +41042,7 @@
 /area/station/science/ordnance/testlab)
 "lBU" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "lBX" = (
 /obj/machinery/meter,
@@ -41221,7 +41214,7 @@
 	id_tag = "Cabin2B";
 	name = "Cabin 2B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "lFd" = (
 /obj/machinery/atmospherics/components/binary/pump{
@@ -42363,7 +42356,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/sign/poster/official/random/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "lVH" = (
 /turf/open/floor/iron/smooth_large,
@@ -42761,7 +42754,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/landmark/start/assistant,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "mat" = (
 /obj/structure/table/wood,
@@ -42992,7 +42985,7 @@
 	id_tag = "Cabin1C";
 	name = "Cabin 1C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "mdO" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -43309,7 +43302,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/door/airlock/external/glass,
 /obj/machinery/door/firedoor,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "mjx" = (
 /obj/effect/decal/cleanable/glass,
@@ -43762,7 +43755,7 @@
 /obj/structure/table,
 /obj/machinery/airalarm/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "mqx" = (
 /obj/machinery/space_heater,
@@ -43955,7 +43948,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/table,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "mtR" = (
 /obj/machinery/light_switch/directional/north,
@@ -44176,7 +44169,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 4
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "mxg" = (
 /obj/machinery/light/floor,
@@ -44691,7 +44684,7 @@
 /obj/structure/window/reinforced/spawner/directional/north,
 /obj/structure/window/reinforced/spawner/directional/west,
 /obj/structure/table/reinforced,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "mGo" = (
 /obj/machinery/power/turbine/turbine_outlet{
@@ -45180,7 +45173,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/extinguisher_cabinet/directional/south,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "mMH" = (
 /turf/open/floor/iron/smooth_large,
@@ -46668,7 +46661,7 @@
 	},
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/south,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "niQ" = (
 /obj/effect/turf_decal/weather/dirt{
@@ -46777,7 +46770,7 @@
 "nlO" = (
 /obj/machinery/door/airlock/external/glass,
 /obj/machinery/door/firedoor,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "nlR" = (
 /obj/effect/turf_decal/weather/snow,
@@ -47257,7 +47250,7 @@
 	id_tag = "Cabin6A";
 	name = "Cabin 6A"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "nsN" = (
 /obj/structure/fluff/minepost{
@@ -47366,7 +47359,7 @@
 /obj/structure/table,
 /obj/item/paper_bin,
 /obj/item/pen,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "ntT" = (
 /obj/machinery/door/poddoor/shutters/preopen{
@@ -48483,7 +48476,7 @@
 "nJH" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "nJK" = (
 /obj/structure/cable,
@@ -48815,7 +48808,7 @@
 	name = "Cabin Bolt Control"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "nPh" = (
 /obj/machinery/meter,
@@ -49172,7 +49165,7 @@
 /turf/open/floor/plating,
 /area/station/ai/satellite/maintenance/storage)
 "nUk" = (
-/turf/closed/wall/mineral/titanium/survival/pod,
+/turf/closed/wall/mineral/plastitanium/survival/pod,
 /area/station/commons/dorms/room4)
 "nUx" = (
 /obj/effect/decal/cleanable/dirt,
@@ -50619,7 +50612,7 @@
 	id_tag = "Cabin4A";
 	name = "Cabin 4A"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "opu" = (
 /obj/effect/turf_decal/tile/blue/half/contrasted{
@@ -50898,7 +50891,7 @@
 "otY" = (
 /obj/structure/window/reinforced/spawner/directional/south,
 /obj/structure/window/reinforced/spawner/directional/east,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "otZ" = (
 /obj/structure/table,
@@ -51169,11 +51162,11 @@
 	name = "Cabin Bolt Control";
 	id = "Cabin 10C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "oxB" = (
 /obj/structure/table/wood,
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = 2
 	},
 /turf/open/floor/wood,
@@ -51263,7 +51256,7 @@
 	id_tag = "Cabin1A";
 	name = "Cabin 1A"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "ozc" = (
 /obj/structure/cable,
@@ -51637,7 +51630,7 @@
 "oEj" = (
 /obj/structure/table/wood,
 /obj/structure/sign/poster/official/bless_this_spess/directional/west,
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = 2
 	},
 /turf/open/floor/iron/dark,
@@ -52231,7 +52224,7 @@
 /obj/structure/table,
 /obj/structure/extinguisher_cabinet/directional/south,
 /obj/item/pai_card,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "oNr" = (
 /obj/structure/table/wood,
@@ -52408,7 +52401,7 @@
 	id = "Cabin 1C"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "oPH" = (
 /obj/structure/cable,
@@ -52617,9 +52610,8 @@
 /turf/open/floor/iron/smooth,
 /area/station/science/xenobiology)
 "oSG" = (
-/obj/structure/rack,
-/obj/effect/spawner/round_default_module,
 /obj/machinery/light/directional/south,
+/obj/machinery/ai_law_rack/base/core,
 /turf/open/floor/circuit,
 /area/station/ai/upload/chamber)
 "oSI" = (
@@ -53878,7 +53870,7 @@
 /turf/open/floor/plating,
 /area/mine/abandoned)
 "pjH" = (
-/turf/closed/wall/mineral/titanium/survival/pod,
+/turf/closed/wall/mineral/plastitanium/survival/pod,
 /area/station/commons/dorms/room1)
 "pjI" = (
 /obj/machinery/portable_atmospherics/canister/anesthetic_mix,
@@ -54132,7 +54124,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/landmark/start/assistant,
 /obj/machinery/light_switch/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "pmS" = (
 /obj/structure/fluff/minepost{
@@ -54662,7 +54654,7 @@
 "pve" = (
 /obj/structure/table,
 /obj/item/pai_card,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "pvl" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
@@ -55654,7 +55646,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "pHX" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -55696,7 +55688,7 @@
 /obj/structure/table,
 /obj/machinery/light/red/dim/directional/south,
 /obj/item/paper_bin/construction,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "pIW" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -55788,7 +55780,7 @@
 "pLx" = (
 /obj/structure/window/reinforced/spawner/directional/north,
 /obj/machinery/computer/terminal/sulaco/map,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "pLA" = (
 /obj/effect/turf_decal/siding/dark{
@@ -55937,7 +55929,7 @@
 "pNG" = (
 /obj/structure/table/wood,
 /obj/item/storage/fancy/candle_box,
-/obj/item/food/grown/harebell,
+/obj/item/food/grown/flower/harebell,
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/wood,
 /area/station/service/chapel)
@@ -56219,7 +56211,7 @@
 	id_tag = "Cabin5C";
 	name = "Cabin 5C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "pQS" = (
 /turf/open/misc/asteroid/snow/snow_cabin,
@@ -57120,7 +57112,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/landmark/start/hangover,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "qdl" = (
 /obj/structure/cable,
@@ -57185,7 +57177,7 @@
 /area/station/cargo/miningoffice)
 "qed" = (
 /obj/machinery/wall_healer/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "qek" = (
 /obj/machinery/light/directional/east,
@@ -57910,7 +57902,7 @@
 /obj/effect/spawner/random/structure/closet_private,
 /obj/effect/landmark/start/hangover,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "qoY" = (
 /obj/structure/window/reinforced/spawner/directional/north,
@@ -58365,7 +58357,7 @@
 	id_tag = "Cabin8A";
 	name = "Cabin 8A"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "qwH" = (
 /obj/machinery/atmospherics/components/binary/valve{
@@ -58564,7 +58556,7 @@
 /area/icemoon/surface/outdoors/nospawn)
 "qzz" = (
 /obj/effect/turf_decal/sand/volcanic,
-/obj/effect/mine/sound,
+/obj/item/mine/sound,
 /turf/open/floor/plating/snowed/standard_air,
 /area/station/commons/dorms)
 "qzJ" = (
@@ -59487,7 +59479,7 @@
 /obj/effect/landmark/start/assistant,
 /obj/machinery/computer/security/telescreen/entertainment/directional/west,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "qOa" = (
 /obj/effect/decal/cleanable/dirt,
@@ -59722,7 +59714,7 @@
 "qRb" = (
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "qRs" = (
 /obj/structure/cable/multilayer/multiz,
@@ -59846,7 +59838,7 @@
 /obj/effect/decal/remains/human{
 	pixel_y = 6
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "qSO" = (
 /obj/machinery/atmospherics/components/unary/portables_connector/visible{
@@ -59895,7 +59887,7 @@
 	name = "Cabin Bolt Control";
 	id = "Cabin 9C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "qTn" = (
 /obj/structure/table/wood,
@@ -60227,7 +60219,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/door/airlock/external/glass,
 /obj/machinery/door/firedoor,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "qYs" = (
 /obj/machinery/atmospherics/pipe/heat_exchanging/junction{
@@ -61413,7 +61405,7 @@
 "rqO" = (
 /obj/effect/spawner/random/structure/closet_private,
 /obj/effect/landmark/start/hangover,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "rqP" = (
 /obj/structure/railing/corner{
@@ -61595,7 +61587,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/table,
 /obj/structure/bedsheetbin,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "rtf" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -61608,7 +61600,7 @@
 "rto" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "rtw" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -62060,7 +62052,7 @@
 	id_tag = "Cabin7B";
 	name = "Cabin 7B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "rBb" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -62544,7 +62536,7 @@
 "rIC" = (
 /obj/effect/landmark/start/hangover,
 /obj/machinery/light_switch/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "rIS" = (
 /obj/structure/chair,
@@ -62853,7 +62845,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/sign/poster/official/random/directional/south,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "rNc" = (
 /obj/structure/fence,
@@ -63001,7 +62993,7 @@
 "rOS" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /obj/machinery/light/red/dim/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "rPo" = (
 /obj/machinery/door/airlock/wood{
@@ -63843,7 +63835,7 @@
 /area/station/ai/satellite/chamber)
 "sdh" = (
 /obj/structure/sign/poster/official/corporate_perks_vacation/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "sdj" = (
 /obj/item/plunger,
@@ -64050,7 +64042,7 @@
 /area/station/service/hydroponics/garden)
 "sgh" = (
 /obj/structure/rack,
-/obj/item/ai_module/supplied/freeform,
+/obj/item/ai_module/law/supplied/freeform,
 /turf/open/floor/circuit/green,
 /area/station/ai/upload/chamber)
 "sgj" = (
@@ -64298,7 +64290,7 @@
 	id = "Cabin 7B"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "sjk" = (
 /obj/structure/table/wood,
@@ -64397,7 +64389,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 4
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "skM" = (
 /turf/open/floor/glass/reinforced,
@@ -65949,7 +65941,7 @@
 /obj/effect/spawner/random/structure/closet_private,
 /obj/effect/landmark/start/hangover,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "sHi" = (
 /obj/effect/spawner/structure/window/reinforced,
@@ -66574,7 +66566,7 @@
 	id = "Cabin 10B"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "sQK" = (
 /obj/effect/turf_decal/trimline/red/filled/warning/corner,
@@ -66955,7 +66947,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "sVY" = (
 /obj/effect/landmark/start/medical_doctor,
@@ -67053,23 +67045,23 @@
 "sXu" = (
 /obj/structure/sign/poster/official/bless_this_spess/directional/west,
 /obj/structure/table/wood,
-/obj/item/food/grown/harebell{
+/obj/item/food/grown/flower/harebell{
 	pixel_x = 0;
 	pixel_y = 11
 	},
-/obj/item/food/grown/harebell{
+/obj/item/food/grown/flower/harebell{
 	pixel_x = 6;
 	pixel_y = 10
 	},
-/obj/item/food/grown/harebell{
+/obj/item/food/grown/flower/harebell{
 	pixel_x = -4;
 	pixel_y = 9
 	},
-/obj/item/food/grown/harebell{
+/obj/item/food/grown/flower/harebell{
 	pixel_x = 4;
 	pixel_y = 5
 	},
-/obj/item/food/grown/harebell{
+/obj/item/food/grown/flower/harebell{
 	pixel_x = -1;
 	pixel_y = 3
 	},
@@ -67949,7 +67941,7 @@
 	name = "Cabin Bolt Control";
 	id = "Cabin 3B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "tjO" = (
 /obj/structure/window/reinforced/tinted/spawner/directional/south,
@@ -68005,7 +67997,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "tkN" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -68141,7 +68133,7 @@
 	id_tag = "Cabin1B";
 	name = "Cabin 1B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "tmY" = (
 /obj/effect/decal/cleanable/glass,
@@ -68186,7 +68178,7 @@
 	id = "Cabin 4C"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "toe" = (
 /obj/effect/mapping_helpers/broken_floor,
@@ -68254,7 +68246,7 @@
 	id_tag = "Cabin5A";
 	name = "Cabin 5A"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "tph" = (
 /obj/structure/plasticflaps{
@@ -68664,7 +68656,7 @@
 "tvF" = (
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/structure/frame/machine,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "tvK" = (
 /obj/machinery/atmospherics/pipe/layer_manifold/cyan/visible{
@@ -68740,7 +68732,7 @@
 	id = "Cabin10A"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "twO" = (
 /obj/effect/landmark/start/medical_doctor,
@@ -69126,7 +69118,7 @@
 "tCg" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "tCv" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
@@ -69691,7 +69683,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "tLa" = (
 /obj/machinery/portable_atmospherics/canister/nitrous_oxide,
@@ -69762,7 +69754,7 @@
 /obj/structure/chair/office{
 	dir = 8
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "tLK" = (
 /obj/structure/table/wood,
@@ -69868,7 +69860,7 @@
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/icemoon/underground/explored)
 "tNi" = (
 /obj/structure/cable,
@@ -70561,7 +70553,7 @@
 /obj/effect/landmark/start/assistant,
 /obj/machinery/computer/security/telescreen/entertainment/directional/west,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "tXd" = (
 /obj/item/assembly/timer{
@@ -70736,7 +70728,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/light/red/dim/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "tZE" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -70884,7 +70876,7 @@
 	id = "Cabin 2B"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "ubR" = (
 /obj/structure/cable,
@@ -71266,7 +71258,7 @@
 	specialfunctions = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "ugz" = (
 /obj/item/bodypart/arm/left,
@@ -71304,7 +71296,7 @@
 	},
 /obj/machinery/computer/security/telescreen/entertainment/directional/west,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "ugS" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -71676,7 +71668,7 @@
 /obj/structure/table,
 /obj/structure/bedsheetbin,
 /obj/structure/sign/poster/official/random/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "uly" = (
 /obj/effect/turf_decal/siding/wood,
@@ -71908,7 +71900,7 @@
 	id_tag = "Cabin9C";
 	name = "Cabin 9C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "uoV" = (
 /turf/open/floor/iron/smooth_edge{
@@ -72308,12 +72300,6 @@
 /obj/structure/cable,
 /turf/open/floor/plating,
 /area/station/maintenance/radshelter/medical)
-"uvs" = (
-/obj/machinery/computer/upload/ai/no_lock{
-	dir = 1
-	},
-/turf/open/floor/circuit,
-/area/station/ai/upload/chamber)
 "uvv" = (
 /obj/structure/fence{
 	dir = 8
@@ -72859,7 +72845,7 @@
 	id_tag = "Cabin10A";
 	name = "Cabin 10A"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "uEd" = (
 /obj/structure/table/wood,
@@ -73211,7 +73197,7 @@
 	id_tag = "Cabin8B";
 	name = "Cabin 8B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "uJw" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -73276,7 +73262,7 @@
 /obj/structure/bedsheetbin,
 /obj/structure/table,
 /obj/structure/extinguisher_cabinet/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room3)
 "uKu" = (
 /obj/structure/window/reinforced/tinted/spawner/directional/east,
@@ -73888,7 +73874,7 @@
 	id_tag = "Cabin9A";
 	name = "Cabin 9A"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "uSy" = (
 /obj/effect/mapping_helpers/burnt_floor,
@@ -74232,7 +74218,7 @@
 	id_tag = "Cabin4C";
 	name = "Cabin 4C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "uXc" = (
 /obj/effect/turf_decal/tile/dark_red/half/contrasted,
@@ -75274,7 +75260,7 @@
 /area/station/ai/satellite/teleporter)
 "vjh" = (
 /obj/machinery/vending/coffee,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "vjo" = (
 /obj/effect/turf_decal/weather/snow/corner,
@@ -75428,7 +75414,7 @@
 /obj/machinery/airalarm/directional/west,
 /obj/machinery/light/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "vmr" = (
 /obj/item/clothing/under/rank/security/officer/grey,
@@ -75789,7 +75775,7 @@
 /turf/open/floor/plating/snowed/icemoon,
 /area/icemoon/underground/explored)
 "vrW" = (
-/obj/item/mmi,
+/obj/item/brain_processor/organic,
 /obj/structure/table,
 /turf/open/floor/iron/dark,
 /area/station/science/robotics/lab)
@@ -75909,7 +75895,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/sign/poster/official/random/directional/south,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "vuo" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -75979,7 +75965,7 @@
 	id_tag = "Cabin6C";
 	name = "Cabin 6C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "vwp" = (
 /obj/structure/bed{
@@ -75993,7 +75979,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "vwq" = (
 /obj/machinery/airalarm/directional/east,
@@ -76100,7 +76086,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 4
 	},
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "vxw" = (
 /obj/structure/closet/crate/coffin,
@@ -76430,7 +76416,7 @@
 	id_tag = "Cabin7C";
 	name = "Cabin 7C"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "vDl" = (
 /obj/structure/window/reinforced/spawner/directional/north,
@@ -76586,7 +76572,7 @@
 	id = "Cabin5A"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "vFV" = (
 /turf/open/openspace,
@@ -76745,7 +76731,7 @@
 /area/icemoon/surface/outdoors/nospawn)
 "vHU" = (
 /obj/structure/rack,
-/obj/item/ai_module/reset,
+/obj/effect/spawner/round_default_module,
 /turf/open/floor/circuit/green,
 /area/station/ai/upload/chamber)
 "vHV" = (
@@ -76797,7 +76783,6 @@
 /area/station/service/janitor)
 "vIn" = (
 /obj/structure/rack,
-/obj/item/ai_module/reset/purge,
 /turf/open/floor/circuit/red,
 /area/station/ai/upload/chamber)
 "vIp" = (
@@ -77541,7 +77526,7 @@
 	id_tag = "Cabin3B";
 	name = "Cabin 3B"
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "vSs" = (
 /obj/effect/turf_decal/trimline/red/filled/warning,
@@ -77860,7 +77845,7 @@
 "vWd" = (
 /obj/structure/table/wood,
 /obj/structure/sign/poster/official/bless_this_spess/directional/north,
-/obj/item/food/grown/poppy{
+/obj/item/food/grown/flower/poppy{
 	pixel_y = 2
 	},
 /turf/open/floor/iron/dark,
@@ -78210,7 +78195,7 @@
 	id = "Cabin 9B"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "wba" = (
 /obj/machinery/door/airlock/security,
@@ -78523,7 +78508,7 @@
 	specialfunctions = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "wgb" = (
 /obj/machinery/door/airlock/mining{
@@ -78607,7 +78592,7 @@
 	id = "Cabin 7C"
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "wgT" = (
 /obj/structure/table/glass,
@@ -79375,7 +79360,7 @@
 /area/ruin/comms_agent)
 "wqu" = (
 /obj/structure/curtain/bounty,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room4)
 "wqA" = (
 /obj/structure/table/reinforced,
@@ -80150,7 +80135,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "wDx" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -80527,7 +80512,7 @@
 /area/icemoon/surface/outdoors/nospawn)
 "wHP" = (
 /obj/machinery/vending/clothing,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room4)
 "wHQ" = (
 /obj/structure/ore_box,
@@ -83182,7 +83167,7 @@
 "xvK" = (
 /obj/structure/sign/poster/official/random/directional/north,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "xvL" = (
 /obj/structure/cable,
@@ -83515,7 +83500,7 @@
 /obj/effect/spawner/random/structure/closet_private,
 /obj/effect/landmark/start/hangover,
 /obj/structure/sign/poster/official/random/directional/north,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "xAA" = (
 /obj/effect/decal/cleanable/cobweb/cobweb2,
@@ -83977,7 +83962,7 @@
 /obj/item/bedsheet/nanotrasen{
 	dir = 1
 	},
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room2)
 "xHk" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -84389,7 +84374,7 @@
 /area/station/cargo/miningdock)
 "xMR" = (
 /obj/machinery/airalarm/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room1)
 "xMZ" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -84521,7 +84506,7 @@
 /area/station/ai/satellite/exterior)
 "xPU" = (
 /obj/machinery/light_switch/directional/north,
-/turf/open/floor/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light,
 /area/station/commons/dorms/room2)
 "xPW" = (
 /obj/structure/cable,
@@ -85096,7 +85081,7 @@
 /obj/effect/spawner/random/structure/closet_private,
 /obj/effect/landmark/start/hangover,
 /obj/structure/sign/poster/official/random/directional/north,
-/turf/open/floor/pod/dark,
+/turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room3)
 "xYR" = (
 /obj/machinery/camera/directional/north{
@@ -104211,7 +104196,7 @@ qye
 tta
 ipo
 nzR
-uvs
+eAU
 vLY
 wVG
 ksZ
