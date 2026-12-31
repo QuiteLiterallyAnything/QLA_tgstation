@@ -237,7 +237,7 @@
 			owner.add_mood_event("[id]_lost", /datum/mood_event/crimson_curse/separated/low)
 
 		if(3)
-			to_chat(owner, span_hypnophrase("No! The cleaver! How will I satiate myself now?!"))
+			to_chat(owner, span_hypnophrase("No! The cleaver! How will I sate myself now?!"))
 			owner.add_mood_event("[id]_lost", /datum/mood_event/crimson_curse/separated/medium)
 
 		if(4)

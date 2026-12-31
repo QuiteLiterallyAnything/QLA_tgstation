@@ -1,21 +1,21 @@
 /// Renders you unable to see people who were heretics at the time that this organ is gained
 /obj/item/organ/eyes/corrupt
 	name = "corrupt orbs"
-	desc = "These eyes have seen something they shouldn't have."
+	desc = "These eyes have seen something. They yearn to see nothing at all."
 	icon_state = "eyes_voidwalker"
 	iris_overlay = null
 	eye_color_left = COLOR_VOID_PURPLE
 	eye_color_right = COLOR_VOID_PURPLE
 	organ_flags = parent_type::organ_flags | ORGAN_HAZARDOUS
 	pupils_name = span_hypnophrase("pierced realities") //teeny tiny mansus portals, IN YOUR EYEBALLS (known to cause cancer in the state of california)
-	penlight_message = "ARE THE LOCK, THE LIGHT IS THE KEY! THE HIGHER I RISE, THE MORE I-"
+	penlight_message = "ARE THE LOCK, THE LIGHT IS THE KEY! THE HIGHER I RISE THE MORE I-"
 	/// The override images we are applying
 	var/list/hallucinations
 
 /obj/item/organ/eyes/corrupt/Initialize(mapload)
 	. = ..()
 	AddElement(/datum/element/corrupted_organ, FALSE)
-	AddElement(/datum/element/noticable_organ, "%PRONOUN_Their eyes have wide dilated pupils, and no iris. Something is moving in the darkness.", BODY_ZONE_PRECISE_EYES)
+	AddElement(/datum/element/noticable_organ, "%PRONOUN_Their eyes have wide dilated pupils. And no iris. Something has been revealed to move in its absence.", BODY_ZONE_PRECISE_EYES)
 
 /obj/item/organ/eyes/corrupt/on_mob_insert(mob/living/carbon/organ_owner, special, movement_flags)
 	. = ..()
@@ -44,7 +44,7 @@
 /obj/item/organ/eyes/corrupt/penlight_examine(mob/living/viewer, obj/item/examtool)
 	viewer.playsound_local(src, 'sound/effects/magic/magic_block_mind.ogg', 75, FALSE)
 	if(!viewer.is_blind() && !IS_HERETIC_OR_MONSTER(viewer))
-		to_chat(viewer, span_danger("Your eyes sizzle in their sockets as eldritch energies assault them!"))
+		to_chat(viewer, span_danger("Your eyes sizzle in their sockets, but you cannot cease to witness."))
 		viewer.emote("scream")
 		viewer.add_mood_event("gates_of_mansus", /datum/mood_event/gates_of_mansus)
 		viewer.adjust_timed_status_effect(15 SECONDS, /datum/status_effect/speech/slurring/heretic)
@@ -75,7 +75,7 @@
 /// Randomly secretes alcohol or hallucinogens when you're drinking something
 /obj/item/organ/liver/corrupt
 	name = "corrupt liver"
-	desc = "After what you've seen you could really go for a drink."
+	desc = "Some sights should sometimes say, \"I grant you leave, have a bit more.\""
 	organ_flags = parent_type::organ_flags | ORGAN_HAZARDOUS
 	/// How much extra ingredients to add?
 	var/amount_added = 5
@@ -115,13 +115,13 @@
 	extra_reagents.add_reagent(pick(extra_ingredients), amount_added)
 	extra_reagents.trans_to(human, amount_added, transferred_by = src, methods = INJECT)
 	if (prob(20))
-		to_chat(human, span_warning("As you take a sip, you feel something bubbling in your stomach..."))
+		to_chat(human, span_warning("As you take a sip, you feel something bubbling within..."))
 
 
 /// Rapidly become hungry if you are not digesting blood
 /obj/item/organ/stomach/corrupt
 	name = "corrupt stomach"
-	desc = "This parasite demands an unwholesome diet in order to be satisfied."
+	desc = "A dry and red-riddled thing that does not belong to its mouth."
 	organ_flags = parent_type::organ_flags | ORGAN_HAZARDOUS
 	/// Do we have an unholy thirst?
 	var/thirst_satiated = FALSE
@@ -175,9 +175,9 @@
 		"The blood...",
 		"There's an emptiness in you that only blood can fill.",
 		"You could really go for some blood right now.",
-		"You feel the blood rushing through your veins.",
+		"You consider the blood rushing through your veins.",
 		"You think about biting someone's throat.",
-		"Your stomach growls and you feel a metallic taste in your mouth.",
+		"Your stomach pushes up and your tongue detects a hint of copper.",
 	)
 	to_chat(human, span_cult_italic(pick(blood_messages)))
 
@@ -186,8 +186,10 @@
 /// Occasionally bombards you with spooky hands and lets everyone hear your pulse.
 /obj/item/organ/heart/corrupt
 	name = "corrupt heart"
-	desc = "What corruption is this spreading along with the blood?"
-	beat_noise = "THE THUMPTHUMPTHUMPING OF THE CHISEL ON THE GLASS. OPEN THE FUTURE SHATTER THE-"
+	desc = "It beats. It adds something. It beats. It adds something. It beats. It adds something."
+	// The last word of the first sentence in the below description should never
+	// itself be "glass" unless comedic undertones are desired.
+	beat_noise = "THE THUMP-THUMP-THUMPING OF CHISEL ON MASS. OPEN THE FUTURE SHATTER THE-"
 	organ_flags = parent_type::organ_flags | ORGAN_HAZARDOUS
 	cell_line = CELL_LINE_ORGAN_HEART_CURSED
 	cells_minimum = 2 //guarantees we always get sacred heart and corrupted heart cells
@@ -261,7 +263,7 @@
 /// It's full of worms
 /obj/item/organ/appendix/corrupt
 	name = "corrupt appendix"
-	desc = "What kind of dark, cosmic force is even going to bother to corrupt an appendix?"
+	desc = "What kind of dark, cosmic force is even going to bother with corrupting an appendix?"
 	organ_flags = parent_type::organ_flags | ORGAN_HAZARDOUS
 	/// How likely are we to spawn worms?
 	var/worm_chance = 2

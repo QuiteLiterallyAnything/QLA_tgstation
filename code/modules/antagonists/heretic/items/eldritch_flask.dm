@@ -2,7 +2,7 @@
 // Heals heretics, harms non-heretics. Pretty much identical.
 /obj/item/reagent_containers/cup/beaker/eldritch
 	name = "flask of eldritch essence"
-	desc = "Toxic to the closed minded, yet refreshing to those with knowledge of the beyond."
+	desc = "Toxic to the closed minded, yet refreshing to those with dreams of the beyond."
 	icon = 'icons/obj/antags/eldritch.dmi'
 	icon_state = "eldritch_flask"
 	list_reagents = list(/datum/reagent/eldritch = 50)
@@ -67,7 +67,7 @@
 // Funny potion that is basically an aheal. The downside is that it puts you to sleep for a minute.
 /obj/item/ether
 	name = "ether of the newborn"
-	desc = "A flask of nausea-inducing, thick green liquid. Restores your body completely, then places you into an enhanced sleep for a full minute."
+	desc = "A flask of nausea-inducing, thick green liquid."
 	icon = 'icons/obj/antags/eldritch.dmi'
 	icon_state = "poison_flask"
 
@@ -80,6 +80,15 @@
 	user.apply_status_effect(/datum/status_effect/eldritch_sleep)
 	user.SetSleeping(60 SECONDS)
 	qdel(src)
+
+/obj/item/ether/examine(mob/user)
+	. = ..()
+
+	if(!IS_HERETIC(user))
+		return
+
+	. += span_notice("Restores your body completely, but forces you into a suspended rest for a full minute.")
+
 
 /datum/status_effect/eldritch_sleep
 	id = "eldritch_sleep"

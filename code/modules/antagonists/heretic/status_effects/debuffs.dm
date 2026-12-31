@@ -317,6 +317,8 @@
 
 	owner.cause_hallucination(/datum/hallucination/delusion/preset/heretic, "Caused by The Weeping status effect")
 	owner.add_mood_event("eldritch_weeping", /datum/mood_event/eldritch_painting/weeping)
+	if(prob(2)) // Not yet tested if this comment remains.
+		owner.emote("cry")
 
 /atom/movable/screen/alert/status_effect/eldritch_painting/weeping
 	name = "The Sister and He Who Wept"

@@ -34,6 +34,12 @@
 		var/static/list/connections = list(COMSIG_ATOM_ENTERED = PROC_REF(apply_status_effect))
 		AddComponent(/datum/component/connect_range, tracked = src, connections = connections, range = range, works_in_containers = FALSE)
 
+/obj/structure/sign/painting/eldritch/examine(mob/user)
+	. = ..()
+	// /obj/structure/sign/painting already has this examine hint, but only on objects
+	// with current_canvas. Heretic paintings do not make use of current_canvas.
+	. += span_notice("Removable with [EXAMINE_HINT("wirecutters")].")
+
 /obj/structure/sign/painting/eldritch/proc/apply_status_effect(datum/source, mob/living/carbon/viewer)
 	SIGNAL_HANDLER
 	if(!isliving(viewer) || !can_see(viewer, src, range))
@@ -72,6 +78,7 @@
 	addtimer(TRAIT_CALLBACK_REMOVE(user, TRAIT_ELDRITCH_PAINTING_EXAMINE, REF(src)), 3 MINUTES)
 	addtimer(CALLBACK(src, PROC_REF(examine_effects), user), 0.2 SECONDS)
 
+/// The special examine interaction for this painting
 /obj/structure/sign/painting/eldritch/proc/examine_effects(mob/living/carbon/examiner)
 	if(IS_HERETIC(examiner))
 		to_chat(examiner, span_notice("What an engrossing painting!"))
@@ -81,20 +88,20 @@
 // The Sister and He Who Wept eldritch painting
 /obj/item/wallframe/painting/eldritch/weeping
 	name = "\improper The Sister and He Who Wept"
-	desc = "A beautiful painting depicting a fair lady sitting beside Him. He weeps. You will see him again."
+	desc = "A beautiful painting depicting a fair lady sitting beside Him. He weeps. You will see Him again."
 	icon_state = "eldritch_painting_weeping"
 	result_path = /obj/structure/sign/painting/eldritch/weeping
 
 /obj/structure/sign/painting/eldritch/weeping
 	name = "\improper The Sister and He Who Wept"
-	desc = "A beautiful painting depicting a fair lady sitting beside Him. He weeps. You will see him again. Removable with wirecutters."
+	desc = "A beautiful painting depicting a fair lady sitting beside Him. He weeps. You will see Him again."
 	icon_state = "eldritch_painting_weeping"
 	applied_status_effect = /datum/status_effect/eldritch_painting/weeping
 	text_to_display = "Such beauty! Such sorrow!"
 
 /obj/structure/sign/painting/eldritch/weeping/examine_effects(mob/living/carbon/examiner)
 	if(!IS_HERETIC(examiner))
-		to_chat(examiner, span_hypnophrase("Respite, for now...."))
+		to_chat(examiner, span_hypnophrase("Respite, for now..."))
 		examiner.mob_mood.mood_events.Remove("eldritch_weeping")
 		examiner.add_mood_event("weeping_withdrawal", /datum/mood_event/eldritch_painting/weeping_withdrawal)
 		return
@@ -106,25 +113,23 @@
 // The First Desire painting, using a lot of the painting/eldritch framework
 /obj/item/wallframe/painting/eldritch/desire
 	name = "\improper The Feast of Desire"
-	desc = "A painting of an elaborate feast. Despite being made entirely of rotting meat and decaying organs, the food looks very appetising."
+	desc = "A painting of an elaborate feast. Despite being made entirely of rotting meat and decaying organs, it looks very appetising."
 	icon_state = "eldritch_painting_desire"
 	result_path = /obj/structure/sign/painting/eldritch/desire
 
 /obj/structure/sign/painting/eldritch/desire
 	name = "\improper The Feast of Desire"
-	desc = "A painting of an elaborate feast. Despite being made entirely of rotting meat and decaying organs, the food looks very appetising. Removable with wirecutters."
+	desc = "A painting of an elaborate feast. Despite being made entirely of rotting meat and decaying organs, it looks very appetising."
 	icon_state = "eldritch_painting_desire"
 	applied_status_effect = /datum/status_effect/eldritch_painting/desire
 	text_to_display = "Just looking at this painting makes me hungry..."
 
-// The special examine interaction for this painting
 /obj/structure/sign/painting/eldritch/desire/examine_effects(mob/living/carbon/examiner)
 	if(!IS_HERETIC(examiner))
 		// Gives them some nutrition
 		examiner.adjust_nutrition(50)
-		to_chat(examiner, span_warning("You feel a searing pain in your stomach!"))
+		to_chat(examiner, span_warning("A sudden wave of hunger overcomes you, but with great pain it immediately subsides!"))
 		examiner.adjust_organ_loss(ORGAN_SLOT_STOMACH, 5)
-		to_chat(examiner, span_notice("You feel less hungry."))
 		to_chat(examiner, span_warning("You should stockpile raw meat and organs, before you get hungry again."))
 		examiner.add_mood_event("respite_eldritch_hunger", /datum/mood_event/eldritch_painting/desire_examine)
 		return
@@ -147,20 +152,19 @@
 	var/organ_or_bodypart_to_spawn = pick(random_bodypart_or_organ)
 	new organ_or_bodypart_to_spawn(drop_location())
 	to_chat(examiner, span_notice("A piece of flesh crawls out of the painting and flops onto the floor."))
-	to_chat(examiner, span_warning("The void screams!"))
 	// Adds a negative mood event to our heretic
 	examiner.add_mood_event("heretic_eldritch_hunger", /datum/mood_event/eldritch_painting/desire_heretic)
 
 // Great chaparral over rolling hills, this one doesn't have the sensor type
 /obj/item/wallframe/painting/eldritch/vines
 	name = "\improper Great Chaparral Over Rolling Hills"
-	desc = "A painting depicting a massive thicket. This painting teems with life, and seems to strain against its frame."
+	desc = "A painting depicting a massive thicket. The painting teems with life, and seems to strain against its frame."
 	icon_state = "eldritch_painting_vines"
 	result_path = /obj/structure/sign/painting/eldritch/vines
 
 /obj/structure/sign/painting/eldritch/vines
 	name = "\improper Great Chaparral Over Rolling Hills"
-	desc = "A painting depicting a massive thicket. This painting teems with life, and seems to strain against its frame. Removable with wirecutters."
+	desc = "A painting depicting a massive thicket. The painting teems with life, and seems to strain against its frame."
 	icon_state = "eldritch_painting_vines"
 	applied_status_effect = null
 	// A static list of 5 pretty strong mutations, simple to expand for any admins
@@ -205,14 +209,13 @@
 
 /obj/structure/sign/painting/eldritch/beauty
 	name = "\improper Lady of the Gate"
-	desc = "A painting of an otherworldly being. Its thin, porcelain-coloured skin is stretched tight over its strange bone structure. It has an odd beauty. Removable with wirecutters."
+	desc = "A painting of an otherworldly being. Its thin, porcelain-coloured skin is stretched tight over its strange bone structure. It has an odd beauty."
 	icon_state = "eldritch_painting_beauty"
 	applied_status_effect = /datum/status_effect/eldritch_painting/beauty
 	text_to_display = "A beacon of purity, the real world seems so mundane and imperfect in comparison..."
 	/// List of reagents to add to heretics on examine, set to mutadone by default to remove mutations
 	var/list/reagents_to_add = list(/datum/reagent/medicine/mutadone = 5)
 
-// The special examine interaction for this painting
 /obj/structure/sign/painting/eldritch/beauty/examine_effects(mob/living/carbon/examiner)
 	. = ..()
 	if(!examiner.has_dna())
@@ -235,12 +238,11 @@
 
 /obj/structure/sign/painting/eldritch/rust
 	name = "\improper Master of the Rusted Mountain"
-	desc = "A painting of a strange being climbing a rust-coloured mountain. The brushwork is unnatural and unnerving. Removable with wirecutters."
+	desc = "A painting of a strange being climbing a rust-coloured mountain. The brushwork is unnatural and unnerving."
 	icon_state = "eldritch_painting_rust"
 	applied_status_effect = /datum/status_effect/eldritch_painting/rusting
 	text_to_display = "The rust decays. The master climbs. It calls. You answer..."
 
-// The special examine interaction for this painting
 /obj/structure/sign/painting/eldritch/rust/examine_effects(mob/living/carbon/examiner)
 	. = ..()
 

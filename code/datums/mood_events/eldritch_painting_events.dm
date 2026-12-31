@@ -3,12 +3,12 @@
 
 // Mood applied for ripping the painting
 /datum/mood_event/eldritch_painting
-	description = "I've been hearing weird laughter since cutting down that painting..."
+	description = "A harmonic, half-oiled guffaw has followed me ever since I cut down that painting..."
 	mood_change = -6
 	timeout = 3 MINUTES
 
 /datum/mood_event/eldritch_painting/weeping
-	description = "He is here!"
+	description = span_slightly_larger("He is here!") // If this comment remains then I have forgotten to test this.
 	mood_change = -3
 	timeout = 11 SECONDS
 
@@ -23,7 +23,7 @@
 	timeout = 3 MINUTES
 
 /datum/mood_event/eldritch_painting/desire_heretic
-	description = "The void screams."
+	description = "In return for a moment's contemplation: flesh and the pain of its removal."
 	mood_change = -2
 	timeout = 3 MINUTES
 
@@ -38,11 +38,11 @@
 	timeout = 3 MINUTES
 
 /datum/mood_event/eldritch_painting/rust_examine
-	description = "That painting really creeped me out."
+	description = "All is broken. Nothing can be fixed. Creation is pending destruction."
 	mood_change = -2
 	timeout = 3 MINUTES
 
 /datum/mood_event/eldritch_painting/rust_heretic_examine
-	description = "Climb. Decay. Rust."
+	description = "I will climb like air with a wet grasp upon metal. The Hills are everywhere."
 	mood_change = 6
 	timeout = 3 MINUTES
