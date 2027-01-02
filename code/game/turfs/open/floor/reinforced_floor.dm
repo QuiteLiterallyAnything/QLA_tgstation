@@ -227,6 +227,10 @@
 /turf/open/floor/engine/telecomms
 	initial_gas_mix = TCOMMS_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/engine/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/engine/insulation
 	name = "hyper-insulated floor"
 	desc = "Sturdy and completely heat-proof."

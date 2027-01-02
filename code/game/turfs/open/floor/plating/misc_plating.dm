@@ -14,6 +14,11 @@
 	icon_state = "plating"
 	initial_gas_mix = ICEMOON_DEFAULT_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/plating/outpost
+	icon_state = "plating"
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/plating/abductor
 	name = "alien floor"
 	icon_state = "alienpod1"
@@ -27,6 +32,10 @@
 
 /turf/open/floor/plating/abductor/break_tile()
 	return FALSE
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/plating/abductor/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/floor/plating/abductor2
 	name = "alien plating"
@@ -99,6 +108,10 @@
 
 /turf/open/floor/plating/snowed/smoothed/icemoon
 	initial_gas_mix = ICEMOON_DEFAULT_ATMOS
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/plating/snowed/smoothed/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/floor/plating/lavaland_atmos
 	planetary_atmos = TRUE

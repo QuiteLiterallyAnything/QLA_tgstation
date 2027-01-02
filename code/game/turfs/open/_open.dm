@@ -494,6 +494,10 @@
 /turf/open/indestructible/meat/airless
 	initial_gas_mix = AIRLESS_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/indestructible/meat/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/indestructible/vault
 	icon_state = "rockvault"
 

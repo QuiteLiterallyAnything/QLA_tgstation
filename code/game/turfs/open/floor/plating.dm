@@ -353,6 +353,10 @@
 /turf/open/floor/plating/reinforced/airless
 	initial_gas_mix = AIRLESS_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/plating/reinforced/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 ///not an actual turf its used just for rcd ui purposes
 /turf/open/floor/plating/rcd
 	name = "Floor/Wall"

@@ -261,6 +261,10 @@
 	custom_materials = list(/datum/material/alloy/alien = SHEET_MATERIAL_AMOUNT*2)
 	rust_resistance = RUST_RESISTANCE_ORGANIC
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/closed/wall/mineral/abductor/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /////////////////////Titanium walls/////////////////////
 
 /turf/closed/wall/mineral/titanium //has to use this path due to how building walls works

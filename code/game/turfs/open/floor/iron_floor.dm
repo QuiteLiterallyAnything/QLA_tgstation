@@ -50,6 +50,10 @@
 /turf/open/floor/iron/icemoon
 	initial_gas_mix = ICEMOON_DEFAULT_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/iron/lavaland
 	initial_gas_mix = LAVALAND_DEFAULT_ATMOS
 
@@ -464,6 +468,9 @@
 /turf/open/floor/iron/solarpanel/airless
 	initial_gas_mix = AIRLESS_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/solarpanel/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/floor/iron/freezer
 	icon_state = "freezer"

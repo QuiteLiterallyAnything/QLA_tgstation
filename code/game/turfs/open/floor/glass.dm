@@ -80,6 +80,10 @@
 /turf/open/floor/glass/reinforced/icemoon
 	initial_gas_mix = ICEMOON_DEFAULT_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/glass/reinforced/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/glass/reinforced/airless
 	initial_gas_mix = AIRLESS_ATMOS
 

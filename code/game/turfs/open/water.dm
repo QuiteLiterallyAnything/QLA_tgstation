@@ -319,3 +319,7 @@
 
 /turf/open/water/hot_spring/lavaland_atmos
 	initial_gas_mix = LAVALAND_DEFAULT_ATMOS
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/water/hot_spring/outpost_atmos
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS

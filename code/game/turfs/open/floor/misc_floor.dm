@@ -281,6 +281,10 @@
 /turf/open/floor/plating/rust/airless
 	initial_gas_mix = AIRLESS_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/plating/rust/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/plating/heretic_rust
 	color = COLOR_GREEN_GRAY
 
