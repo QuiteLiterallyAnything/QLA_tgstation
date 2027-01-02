@@ -227,6 +227,13 @@ GLOBAL_LIST_EMPTY(dug_up_basalt)
 		if("basalt5", "basalt9")
 			set_light(BASALT_LIGHT_RANGE_DIM, BASALT_LIGHT_POWER, LIGHT_COLOR_LAVA) //barely anything!
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/misc/asteroid/basalt/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+	planetary_atmos = TRUE
+	baseturfs = /turf/open/lava/plasma/outpost
+	skip_minimap_rendering = TRUE
+
 ///////Surface. The surface is warm, but survivable without a suit. Internals are required. The floors break to chasms, which drop you into the underground.
 
 /turf/open/misc/asteroid/basalt/lava_land_surface
@@ -275,6 +282,12 @@ GLOBAL_LIST_EMPTY(dug_up_basalt)
 /turf/open/misc/asteroid/basalt/lava_land_surface/biome_replace/normal_atmos
 	initial_gas_mix = OPENTURF_DEFAULT_ATMOS
 	planetary_atmos = FALSE
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/misc/asteroid/basalt/outpost
+	baseturfs = /turf/open/openspace/icemoon/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+	planetary_atmos = TRUE
 
 /turf/open/misc/asteroid/lowpressure
 	initial_gas_mix = OPENTURF_LOW_PRESSURE
@@ -511,9 +524,21 @@ GLOBAL_LIST_EMPTY(dug_up_basalt)
 	flags_1 = CAN_BE_DIRTY_1
 	turf_flags = IS_SOLID | NO_RUST | NO_CLEARING
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/misc/asteroid/snow/outpost
+	baseturfs = /turf/open/openspace/icemoon/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+	slowdown = 0
+
 /turf/open/lava/plasma/ice_moon
 	initial_gas_mix = ICEMOON_DEFAULT_ATMOS
 	baseturfs = /turf/open/lava/plasma/ice_moon
+	planetary_atmos = TRUE
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/lava/plasma/outpost
+	baseturfs = /turf/open/openspace/icemoon/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 	planetary_atmos = TRUE
 
 /turf/open/misc/asteroid/snow/ice
@@ -540,6 +565,13 @@ GLOBAL_LIST_EMPTY(dug_up_basalt)
 /turf/open/misc/asteroid/snow/ice/icemoon
 	baseturfs = /turf/open/misc/asteroid/snow/ice/icemoon
 	initial_gas_mix = ICEMOON_DEFAULT_ATMOS
+	planetary_atmos = TRUE
+	slowdown = 0
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/misc/asteroid/snow/ice/outpost
+	baseturfs = /turf/open/misc/asteroid/snow/ice/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 	planetary_atmos = TRUE
 	slowdown = 0
 

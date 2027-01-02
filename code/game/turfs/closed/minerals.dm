@@ -609,6 +609,13 @@
 		/turf/closed/mineral/gibtonite/volcanic = 2,
 	)
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/closed/mineral/random/volcanic/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+	turf_type = /turf/open/misc/asteroid/basalt/outpost
+	baseturfs = /turf/open/misc/asteroid/basalt/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/closed/mineral/random/volcanic/red_rock
 	name = "siderite"
 	icon = MAP_SWITCH('icons/turf/walls/red_rock.dmi', 'icons/turf/mining.dmi')
@@ -1013,6 +1020,12 @@
 	turf_type = /turf/open/misc/asteroid/snow/icemoon/do_not_scrape
 	baseturfs = /turf/open/misc/asteroid/snow/icemoon/do_not_scrape
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/closed/mineral/snowmountain/outpost
+	turf_type = /turf/open/misc/asteroid/snow/outpost
+	baseturfs = /turf/open/misc/asteroid/snow/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/closed/mineral/snowmountain/cavern
 	name = "ice cavern rock"
 	icon = MAP_SWITCH('icons/turf/walls/icerock_wall.dmi', 'icons/turf/mining.dmi')
@@ -1026,6 +1039,12 @@
 	baseturfs = /turf/open/misc/asteroid/snow/ice/icemoon
 	turf_type = /turf/open/misc/asteroid/snow/ice/icemoon
 	initial_gas_mix = ICEMOON_DEFAULT_ATMOS
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/closed/mineral/snowmountain/cavern/outpost
+	baseturfs = /turf/open/misc/asteroid/snow/ice/outpost
+	turf_type = /turf/open/misc/asteroid/snow/ice/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 //For when you want genuine, real snowy mountainside in your kitchen's cold room.
 /turf/closed/mineral/snowmountain/coldroom

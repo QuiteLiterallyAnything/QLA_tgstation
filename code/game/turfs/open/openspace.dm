@@ -244,6 +244,10 @@
 /turf/open/openspace/icemoon/keep_below
 	drill_below = FALSE
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/openspace/icemoon/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/openspace/xenobio
 	name = "xenobio bz air"
 	initial_gas_mix = XENOBIO_BZ

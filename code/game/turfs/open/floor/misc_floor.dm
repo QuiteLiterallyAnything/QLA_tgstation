@@ -383,3 +383,9 @@
 
 /turf/open/floor/asphalt/lavaland/outdoors
 	planetary_atmos = TRUE
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/asphalt/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+	baseturfs = /turf/open/misc/asteroid/snow/outpost
+	planetary_atmos = TRUE

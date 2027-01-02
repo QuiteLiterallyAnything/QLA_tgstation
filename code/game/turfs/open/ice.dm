@@ -95,6 +95,12 @@
 	. = ..()
 	spawn_hole()
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/misc/ice/outpost
+	baseturfs = /turf/open/openspace/icemoon/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+	slowdown = 0
+
 /turf/open/misc/ice/temperate
 	baseturfs = /turf/open/misc/ice/temperate
 	desc = "Somehow, it is not melting under these conditions. Must be some very thick ice. Just as slippery too."
