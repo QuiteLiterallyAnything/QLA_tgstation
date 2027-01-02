@@ -50,6 +50,11 @@ map kilostation
 	maxplayers 40
 endmap
 
+map outpost13
+    minplayers 35
+    votable
+endmap
+
 # Debug-only maps.
 
 map gateway_test
