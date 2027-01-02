@@ -124,7 +124,7 @@
 /turf/open/floor/iron/smooth,
 /area/station/engineering/break_room)
 "abM" = (
-/turf/open/floor/iron/solarpanel/airless,
+/turf/open/floor/iron/solarpanel/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "abU" = (
 /obj/structure/table/wood,
@@ -342,7 +342,7 @@
 /obj/structure/broken_flooring/pile/directional/south,
 /obj/machinery/light/small/broken/directional/south,
 /obj/structure/table_frame,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "aeW" = (
 /obj/machinery/light/small/red/dim/directional/north,
@@ -369,7 +369,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 10
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "afM" = (
 /obj/structure/table/wood,
@@ -382,7 +382,7 @@
 /area/station/service/chapel)
 "afS" = (
 /obj/structure/cable,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "afT" = (
 /obj/structure/shipping_container/nanotrasen,
@@ -481,7 +481,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 1
 	},
-/turf/open/floor/iron/dark/textured_edge/airless{
+/turf/open/floor/iron/dark/textured_edge/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -993,7 +993,7 @@
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/structure/closet/crate/preopen,
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 8
 	},
 /area/icemoon/underground/explored)
@@ -1173,7 +1173,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 8
 	},
-/turf/open/floor/iron/dark/textured_edge/airless{
+/turf/open/floor/iron/dark/textured_edge/outpost{
 	dir = 8
 	},
 /area/icemoon/underground/explored)
@@ -1279,7 +1279,7 @@
 /obj/effect/decal/cleanable/glass,
 /obj/structure/table,
 /obj/item/radio,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "asI" = (
 /obj/machinery/atmospherics/components/unary/passive_vent{
@@ -1289,7 +1289,7 @@
 /area/mine/abandoned)
 "asK" = (
 /obj/machinery/light/small/red/dim/directional/north,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "asO" = (
 /obj/structure/closet/crate/grave,
@@ -1384,7 +1384,7 @@
 /area/station/engineering/supermatter)
 "atQ" = (
 /obj/effect/mapping_helpers/broken_floor,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "aub" = (
 /obj/structure/cable,
@@ -1641,7 +1641,7 @@
 /obj/effect/spawner/structure/window/ice,
 /obj/structure/barricade/wooden/crude/snow,
 /obj/effect/turf_decal/weather/snow/corner,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/command/corporate_dock)
 "axs" = (
 /obj/effect/turf_decal/tile/neutral/fourcorners,
@@ -1680,6 +1680,9 @@
 	},
 /turf/open/floor/plating,
 /area/station/engineering/atmos)
+"axD" = (
+/turf/open/floor/plating/outpost,
+/area/mine/abandoned)
 "axE" = (
 /obj/machinery/door/window/left/directional/north{
 	req_access = list("ordnance")
@@ -1884,7 +1887,7 @@
 	dir = 8
 	},
 /obj/structure/barricade/wooden/crude/snow,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "aBk" = (
 /obj/effect/turf_decal/trimline/blue/line{
@@ -1950,7 +1953,7 @@
 /turf/open/floor/iron/smooth_large,
 /area/ruin/space/has_grav)
 "aBY" = (
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "aCd" = (
 /obj/effect/decal/remains/human,
@@ -2413,7 +2416,7 @@
 /area/station/engineering/atmos)
 "aIb" = (
 /obj/machinery/power/smes/engineering,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "aIg" = (
 /obj/structure/cable,
@@ -3012,7 +3015,7 @@
 	dir = 9
 	},
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/atmos/storage)
 "aQl" = (
 /obj/structure/chair/office/light{
@@ -3102,7 +3105,7 @@
 /area/station/ai/satellite/uppersouth)
 "aRu" = (
 /obj/structure/water_source/puddle,
-/turf/open/misc/dirt/outpost,
+/turf/open/misc/dirt,
 /area/station/service/hydroponics/garden)
 "aRy" = (
 /obj/effect/spawner/random/engineering/canister,
@@ -3191,7 +3194,7 @@
 /area/station/command/corporate_suite)
 "aUc" = (
 /obj/effect/spawner/random/structure/crate_abandoned,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/command/corporate_dock)
 "aUf" = (
 /obj/structure/chair/plastic{
@@ -3276,6 +3279,15 @@
 /obj/structure/cable,
 /turf/open/floor/iron/smooth,
 /area/station/cargo/office)
+"aVz" = (
+/obj/effect/turf_decal/weather/dirt{
+	dir = 9
+	},
+/obj/effect/turf_decal/weather/dirt{
+	dir = 10
+	},
+/turf/open/floor/wood/outpost,
+/area/icemoon/underground/explored)
 "aVD" = (
 /obj/effect/turf_decal/siding/dark,
 /obj/machinery/holopad/secure,
@@ -3315,7 +3327,7 @@
 /obj/machinery/computer/terminal/sulaco/overwatch/main{
 	dir = 4
 	},
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "aWe" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -3579,9 +3591,7 @@
 "aZU" = (
 /obj/structure/lattice/catwalk,
 /obj/machinery/light/small/red/dim/directional/south,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "aZW" = (
 /obj/structure/cable,
@@ -3613,7 +3623,7 @@
 	},
 /area/station/science/ordnance)
 "bap" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/engineering/main)
 "baE" = (
 /obj/effect/turf_decal/stripes/line{
@@ -3688,7 +3698,7 @@
 /area/station/engineering/supermatter)
 "bbW" = (
 /obj/effect/decal/cleanable/glass,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/command/corporate_dock)
 "bcj" = (
 /obj/effect/turf_decal/box/white/corners{
@@ -3958,6 +3968,10 @@
 	},
 /turf/open/floor/plating,
 /area/station/maintenance/radshelter/service)
+"beR" = (
+/obj/effect/decal/cleanable/rubble,
+/turf/open/floor/wood/outpost,
+/area/icemoon/underground/explored)
 "beU" = (
 /obj/machinery/door/airlock/command{
 	name = "Captain's Upstairs Balcony"
@@ -4027,7 +4041,7 @@
 	dir = 8
 	},
 /obj/machinery/light/red/dim/directional/east,
-/turf/open/floor/plating,
+/turf/open/openspace,
 /area/station/engineering/main)
 "bgc" = (
 /obj/machinery/atmospherics/pipe/color_adapter{
@@ -4118,6 +4132,10 @@
 /obj/machinery/light/cold/directional/north,
 /turf/open/floor/circuit/telecomms/server,
 /area/station/science/server)
+"bhC" = (
+/obj/effect/spawner/random/structure/crate,
+/turf/open/floor/iron/outpost,
+/area/station/command/corporate_dock)
 "bhD" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -4395,6 +4413,10 @@
 /obj/machinery/portable_atmospherics/canister/air,
 /turf/open/floor/plating,
 /area/station/ai/satellite/maintenance/storage)
+"bkU" = (
+/obj/machinery/space_heater,
+/turf/open/floor/plating/outpost,
+/area/station/engineering/main)
 "bkV" = (
 /obj/structure/railing{
 	dir = 6
@@ -4417,7 +4439,7 @@
 /obj/machinery/power/apc/worn_out/directional/east,
 /obj/effect/mapping_helpers/apc/no_charge,
 /obj/effect/mapping_helpers/apc/away_general_access,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "blt" = (
 /obj/structure/chair/plastic{
@@ -4748,6 +4770,10 @@
 /obj/structure/cable,
 /turf/open/floor/plating/snowed/outpost,
 /area/station/cargo/miningoffice)
+"bqh" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/plating/outpost,
+/area/mine/abandoned)
 "bqt" = (
 /obj/machinery/power/apc/auto_name/directional/west,
 /obj/structure/cable,
@@ -5049,7 +5075,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 10
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "buB" = (
 /obj/item/clothing/shoes/workboots,
@@ -5736,7 +5762,7 @@
 /turf/open/floor/iron,
 /area/station/engineering/hallway)
 "bCw" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace/icemoon,
 /area/station/security/checkpoint/supply)
 "bCI" = (
 /obj/machinery/vending/engivend,
@@ -5844,7 +5870,7 @@
 /turf/open/floor/plating,
 /area/station/medical/abandoned)
 "bDF" = (
-/turf/open/floor/iron/tgmcemblem,
+/turf/open/floor/iron/tgmcemblem/outpost,
 /area/icemoon/underground/explored)
 "bDM" = (
 /obj/structure/table/wood,
@@ -6329,7 +6355,7 @@
 	},
 /obj/structure/lattice/catwalk,
 /obj/structure/railing,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "bKZ" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -7198,7 +7224,7 @@
 /area/ruin/space/has_grav)
 "bWF" = (
 /obj/effect/turf_decal/sand/plating/volcanic,
-/turf/open/floor/plating/lavaland_atmos,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "bWR" = (
 /obj/structure/fake_stairs/directional/north,
@@ -7363,8 +7389,8 @@
 	},
 /obj/effect/turf_decal/weather/snow/corner,
 /obj/effect/decal/cleanable/plasma,
-/turf/open/floor/plating,
-/area/space)
+/turf/open/floor/plating/outpost,
+/area/icemoon/surface/outdoors/nospawn)
 "bZT" = (
 /obj/effect/landmark/start/clown,
 /obj/effect/turf_decal/siding/wood{
@@ -7402,9 +7428,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/blood/old,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "cac" = (
 /obj/machinery/duct,
@@ -7579,6 +7603,7 @@
 	name = "Cargo Garage Door";
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/open/floor/plating,
 /area/station/cargo/drone_bay)
 "ccK" = (
@@ -7695,7 +7720,7 @@
 	dir = 1
 	},
 /obj/item/clothing/mask/gas/atmos/centcom,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "ceC" = (
 /obj/effect/turf_decal/weather/dirt,
@@ -7775,7 +7800,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "cgc" = (
 /obj/machinery/smartfridge/chemistry/preloaded,
@@ -7963,7 +7988,7 @@
 /area/station/security/brig/entrance)
 "cjb" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "cjc" = (
 /obj/effect/decal/cleanable/rubble,
@@ -8179,9 +8204,7 @@
 /obj/structure/sink/kitchen/directional/east,
 /obj/effect/decal/cleanable/dirt,
 /mob/living/basic/living_floor,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "clE" = (
 /mob/living/basic/crab/coffee,
@@ -8228,7 +8251,7 @@
 	id = "engiatmoshallwadoorlock";
 	dir = 4
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "cmC" = (
 /obj/effect/turf_decal/siding/dark{
@@ -8253,7 +8276,7 @@
 /area/icemoon/surface/outdoors/nospawn)
 "cmW" = (
 /obj/machinery/washing_machine,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "cmZ" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -8299,7 +8322,7 @@
 /obj/effect/decal/cleanable/fuel_pool,
 /obj/effect/decal/cleanable/plasma,
 /obj/effect/decal/cleanable/plasma,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "cnB" = (
 /obj/effect/turf_decal/delivery,
@@ -8472,9 +8495,7 @@
 "cqr" = (
 /obj/structure/sign/warning/biohazard/directional/north,
 /obj/structure/fluff/oldturret,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "cqw" = (
 /obj/machinery/atmospherics/pipe/smart/simple/yellow/visible{
@@ -8551,7 +8572,7 @@
 /obj/structure/chair/sofa/bench{
 	dir = 1
 	},
-/turf/open/floor/iron/dark,
+/turf/open/floor/iron/dark/outpost,
 /area/station/ai/satellite/exterior)
 "crj" = (
 /obj/effect/spawner/random/trash,
@@ -8784,7 +8805,7 @@
 	dir = 8
 	},
 /obj/structure/lattice/catwalk,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "ctC" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/siphon{
@@ -8865,7 +8886,7 @@
 /obj/effect/decal/remains/human{
 	pixel_y = 6
 	},
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/icemoon/underground/explored)
 "cuQ" = (
 /obj/effect/turf_decal/weather/snow/corner,
@@ -8943,7 +8964,7 @@
 "cwl" = (
 /obj/effect/spawner/surgery_tray/full,
 /obj/structure/table/reinforced,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "cwt" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -9038,7 +9059,7 @@
 /turf/open/openspace/icemoon/outpost,
 /area/ruin/comms_agent)
 "cxG" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "cxH" = (
 /obj/structure/railing{
@@ -9363,7 +9384,7 @@
 /obj/effect/decal/remains/human{
 	pixel_y = 6
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "cBW" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -9380,7 +9401,7 @@
 /obj/machinery/hydroponics/soil,
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/misc/dirt/outpost,
+/turf/open/misc/dirt,
 /area/station/service/hydroponics/garden)
 "cCd" = (
 /obj/structure/window/reinforced/spawner/directional/south,
@@ -9499,7 +9520,7 @@
 	dir = 1
 	},
 /obj/effect/turf_decal/sand/plating/volcanic,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "cDC" = (
 /obj/machinery/atmospherics/components/binary/pump{
@@ -9653,9 +9674,7 @@
 /area/station/commons/dorms/room2)
 "cGo" = (
 /obj/structure/fluff/empty_cryostasis_sleeper,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "cGs" = (
 /obj/effect/spawner/random/vending/snackvend,
@@ -10309,6 +10328,11 @@
 	},
 /turf/open/floor/plating/rust/outpost,
 /area/station/engineering/supermatter/waste)
+"cOv" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/bed/maint,
+/turf/open/floor/iron/outpost,
+/area/mine/abandoned)
 "cOx" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -10408,7 +10432,7 @@
 /obj/structure/broken_flooring/plating/directional/west,
 /obj/effect/mapping_helpers/broken_floor,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "cPY" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
@@ -10539,6 +10563,10 @@
 	color = ss
 	},
 /area/station/engineering/supermatter/waste)
+"cRN" = (
+/obj/structure/table_frame,
+/turf/open/floor/plating/outpost,
+/area/mine/abandoned)
 "cRQ" = (
 /obj/structure/lattice/catwalk,
 /obj/structure/railing{
@@ -10556,7 +10584,7 @@
 	dir = 1
 	},
 /obj/structure/sign/directions/lavaland/directional/south,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "cSq" = (
 /obj/machinery/vending/wardrobe/bar_wardrobe,
@@ -10686,14 +10714,14 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "cUb" = (
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 10
 	},
 /obj/effect/decal/cleanable/ash,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "cUe" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -10706,7 +10734,7 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "cUi" = (
 /obj/structure/window/reinforced/spawner/directional/west,
@@ -10825,7 +10853,7 @@
 /obj/effect/turf_decal/tile/blue{
 	dir = 4
 	},
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "cVG" = (
 /obj/item/reagent_containers/blood/random,
@@ -10868,6 +10896,10 @@
 	},
 /turf/open/floor/iron/smooth_large,
 /area/station/command/heads_quarters/hop)
+"cWq" = (
+/obj/structure/broken_flooring/pile/directional/north,
+/turf/open/floor/plating/outpost,
+/area/station/command/corporate_dock)
 "cWI" = (
 /obj/structure/cable,
 /obj/structure/lattice/catwalk,
@@ -11063,7 +11095,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 6
 	},
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "cYx" = (
 /obj/effect/spawner/random/structure/closet_empty/crate,
@@ -11465,8 +11497,12 @@
 	pixel_y = 7
 	},
 /obj/structure/cable,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/security/prison/workout)
+"deQ" = (
+/obj/structure/broken_flooring/singular/directional/south,
+/turf/open/floor/plating/outpost,
+/area/station/command/corporate_dock)
 "deS" = (
 /obj/effect/turf_decal/box/white{
 	color = "#9FED58"
@@ -11730,7 +11766,7 @@
 "diW" = (
 /obj/structure/window/reinforced/spawner/directional/north,
 /obj/structure/window/reinforced/spawner/directional/east,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "diX" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -11807,9 +11843,7 @@
 /area/station/engineering/atmos)
 "djT" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/layer4,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "djX" = (
 /obj/machinery/atmospherics/components/trinary/mixer{
@@ -11865,7 +11899,7 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/layer4{
 	dir = 8
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "dkR" = (
 /obj/effect/turf_decal/siding/dark/corner{
@@ -11950,7 +11984,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 10
 	},
-/turf/open/floor/iron/dark/textured_edge/airless,
+/turf/open/floor/iron/dark/textured_edge/outpost,
 /area/icemoon/underground/explored)
 "dmp" = (
 /obj/effect/spawner/random/food_or_drink/donkpockets{
@@ -12396,7 +12430,7 @@
 "dsL" = (
 /obj/structure/railing,
 /obj/effect/turf_decal/sand/plating/volcanic,
-/turf/open/floor/plating/lavaland_atmos,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "dsO" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -12538,7 +12572,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 9
 	},
-/turf/open/floor/iron/dark/textured_corner/airless,
+/turf/open/floor/iron/dark/textured_corner/outpost,
 /area/icemoon/underground/explored)
 "dvx" = (
 /obj/item/radio/intercom/prison/directional/east,
@@ -12653,7 +12687,7 @@
 	pixel_x = -4;
 	pixel_y = 5
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "dwD" = (
 /obj/structure/tank_holder/extinguisher,
@@ -12715,7 +12749,7 @@
 /area/station/security/medical)
 "dxh" = (
 /obj/structure/fluff/iced_abductor,
-/turf/open/floor/engine,
+/turf/open/floor/engine/outpost,
 /area/station/science/research/abandoned)
 "dxo" = (
 /obj/effect/mapping_helpers/burnt_floor,
@@ -12811,7 +12845,7 @@
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/decal/cleanable/glass,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "dyB" = (
 /obj/effect/spawner/structure/window/reinforced,
@@ -12835,7 +12869,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 9
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "dyS" = (
 /obj/item/lighter{
@@ -12858,7 +12892,7 @@
 "dza" = (
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/structure/frame/machine,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "dzl" = (
 /obj/structure/railing{
@@ -12928,7 +12962,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 5
 	},
-/turf/open/floor/iron/solarpanel/airless,
+/turf/open/floor/iron/solarpanel/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "dAo" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -12973,7 +13007,7 @@
 "dAW" = (
 /obj/structure/broken_flooring/pile,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "dBb" = (
 /obj/structure/cable,
@@ -13205,7 +13239,7 @@
 "dEG" = (
 /obj/effect/spawner/random/vending/snackvend,
 /obj/machinery/light/small/red/dim/directional/east,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "dEJ" = (
 /obj/machinery/light/directional/south,
@@ -13701,7 +13735,7 @@
 "dMz" = (
 /obj/machinery/power/port_gen/pacman/super,
 /obj/structure/cable,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "dMB" = (
 /obj/machinery/light/small/directional/south,
@@ -13807,7 +13841,7 @@
 	dir = 6
 	},
 /obj/machinery/light/floor,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/ai/upload/chamber)
 "dOT" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
@@ -14220,7 +14254,7 @@
 /area/station/medical/abandoned)
 "dVF" = (
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 8
 	},
 /area/icemoon/underground/explored)
@@ -14761,7 +14795,7 @@
 /turf/open/floor/iron/smooth_large,
 /area/station/cargo/office)
 "edV" = (
-/turf/open/water/no_planet_atmos,
+/turf/open/water/no_planet_atmos/outpost,
 /area/icemoon/underground/explored)
 "edW" = (
 /obj/effect/spawner/random/structure/closet_maintenance,
@@ -14857,7 +14891,7 @@
 	},
 /obj/machinery/portable_atmospherics/pump,
 /obj/structure/sign/poster/official/wtf_is_co2/directional/north,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "efs" = (
 /obj/structure/table/reinforced/rglass,
@@ -15111,6 +15145,13 @@
 	},
 /turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
+"eiv" = (
+/obj/effect/turf_decal/siding/thinplating_new/dark{
+	dir = 9
+	},
+/obj/structure/fans/tiny,
+/turf/open/floor/plating,
+/area/station/security/mechbay)
 "eiC" = (
 /obj/structure/sign/warning/pods/directional/east,
 /obj/machinery/space_heater,
@@ -15271,9 +15312,7 @@
 /obj/effect/turf_decal/bot,
 /obj/structure/lattice/catwalk,
 /obj/structure/barricade/wooden/snowed,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "eki" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -15314,6 +15353,9 @@
 /obj/machinery/door/firedoor/border_only,
 /turf/open/floor/iron/smooth,
 /area/ruin/space/has_grav)
+"ekN" = (
+/turf/open/floor/iron/smooth/outpost,
+/area/station/engineering/main)
 "ekQ" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/lattice/catwalk,
@@ -15681,7 +15723,7 @@
 	dir = 9
 	},
 /obj/structure/sign/directions/lavaland/directional/south,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "erc" = (
 /obj/effect/spawner/structure/window/reinforced/tinted,
@@ -15778,7 +15820,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 6
 	},
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "esX" = (
 /obj/effect/turf_decal/weather/snow,
@@ -16052,7 +16094,7 @@
 /obj/structure/railing/corner{
 	dir = 8
 	},
-/turf/open/floor/catwalk_floor/titanium,
+/turf/open/floor/catwalk_floor/titanium/outpost,
 /area/station/tcommsat/server)
 "ewG" = (
 /turf/open/indestructible/meat/outpost,
@@ -16081,7 +16123,7 @@
 /obj/structure/cable,
 /obj/structure/lattice/catwalk,
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/atmos/storage)
 "exK" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -16207,7 +16249,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/lattice/catwalk,
 /obj/structure/extinguisher_cabinet/directional/north,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "ezp" = (
 /obj/effect/landmark/start/chemist,
@@ -16289,7 +16331,7 @@
 	id = "engiatmoshallwadoorlock";
 	dir = 8
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "eAs" = (
 /obj/item/kirbyplants/random,
@@ -16442,7 +16484,7 @@
 "eBI" = (
 /mob/living/basic/living_floor,
 /obj/machinery/light/small/red/dim/directional/west,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "eCh" = (
 /obj/machinery/atmospherics/pipe/smart/simple/scrubbers/visible{
@@ -16687,7 +16729,7 @@
 /turf/open/misc/asteroid/basalt/outpost,
 /area/icemoon/underground/explored)
 "eFh" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/maintenance/radshelter)
 "eFD" = (
 /obj/structure/cable,
@@ -16711,7 +16753,7 @@
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "eFQ" = (
 /obj/effect/turf_decal/siding/dark_green{
@@ -17626,7 +17668,7 @@
 /turf/open/floor/iron/dark,
 /area/station/security/eva)
 "eVr" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/security/checkpoint/science/research)
 "eVt" = (
 /obj/structure/cable,
@@ -17738,6 +17780,7 @@
 	name = "Cargo Garage Door";
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/open/floor/plating,
 /area/station/cargo/drone_bay)
 "eXd" = (
@@ -17758,7 +17801,7 @@
 /turf/open/floor/iron/dark,
 /area/station/security/lockers)
 "eXo" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/maintenance/radshelter/service)
 "eXs" = (
 /obj/structure/flora/bush/snow/style_random,
@@ -17898,7 +17941,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/lattice/catwalk,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/orange/hidden,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "eZF" = (
 /turf/open/floor/plating/snowed/outpost,
@@ -18062,7 +18105,7 @@
 	dir = 8
 	},
 /obj/effect/turf_decal/weather/dirt,
-/turf/open/floor/iron/dark/textured_edge/airless,
+/turf/open/floor/iron/dark/textured_edge/outpost,
 /area/icemoon/underground/explored)
 "fca" = (
 /obj/effect/decal/cleanable/dirt,
@@ -18169,6 +18212,9 @@
 /obj/effect/mapping_helpers/airlock/access/any/supply/maintenance,
 /turf/open/floor/plating,
 /area/station/maintenance/radshelter/cargo)
+"fdb" = (
+/turf/open/floor/iron/outpost,
+/area/station/command/corporate_dock)
 "fde" = (
 /obj/machinery/status_display/ai/directional/south,
 /obj/structure/closet/radiation,
@@ -18470,7 +18516,7 @@
 /obj/effect/decal/cleanable/blood/old,
 /obj/item/clothing/suit/armor/vest/marine/sulaco,
 /obj/item/clothing/head/helmet/marine/sulaco,
-/turf/open/floor/plating/abductor,
+/turf/open/floor/plating/abductor/outpost,
 /area/station/science/research/abandoned)
 "fhV" = (
 /obj/effect/turf_decal/stripes/line{
@@ -18586,7 +18632,7 @@
 	storedinfo = list("\[00:02\]This is Commander North of the Nanotrasen Investigation Team November.","\[00:07\]I believe my time here is soon to come to a end.","\[00:011\]All I can say is now that we messed up...","\[00:14\]We royally fucked up.","\[00:018\]This was supposed to be a simple drop and investigate but everything went wrong so fast I couldn't do anything to stop it.","\[00:25\]If anyone finds this recording please do everything you can to ensure what we released doesn't escape.","\[00:29\]To think I promised my wife that I would be back after a month away on some special assignment...","\[00:33\]God... I'd do anything just to get to say goodbye to her... I'd give up anything just to get...","\[00:38\]One last goodbye.");
 	name = "Frozen Commander's Log"
 	},
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "fjg" = (
 /obj/machinery/atmospherics/pipe/smart/simple/purple/visible{
@@ -18646,7 +18692,7 @@
 /area/station/cargo/miningoffice)
 "fkl" = (
 /obj/structure/cable/multilayer/multiz,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "fkp" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -19445,7 +19491,7 @@
 "fuR" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "fuS" = (
 /obj/effect/turf_decal/siding/dark{
@@ -19463,7 +19509,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/lattice/catwalk,
 /obj/effect/spawner/random/engineering/material_cheap,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "fuY" = (
 /obj/structure/railing{
@@ -19600,7 +19646,7 @@
 "fwt" = (
 /obj/effect/turf_decal/weather/snow/corner,
 /obj/structure/marker_beacon/burgundy,
-/turf/open/floor/plating/snowed/outpost,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "fwB" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -19644,7 +19690,7 @@
 /obj/structure/broken_flooring/plating/directional/east,
 /obj/effect/mapping_helpers/broken_floor,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "fxK" = (
 /obj/machinery/hydroponics/soil,
@@ -20079,7 +20125,7 @@
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4
 	},
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 4
 	},
 /area/icemoon/underground/explored)
@@ -20152,7 +20198,7 @@
 	light_color = "#B0E0E6";
 	color = "#0000FF"
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "fEh" = (
 /obj/item/clothing/head/cone{
@@ -20179,7 +20225,7 @@
 /area/station/cargo/miningoffice)
 "fEH" = (
 /obj/effect/decal/cleanable/plasma,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "fEI" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
@@ -20189,9 +20235,7 @@
 /area/station/engineering/atmospherics_engine)
 "fEL" = (
 /obj/structure/table/reinforced,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "fEX" = (
 /obj/structure/reagent_dispensers/fueltank,
@@ -20435,9 +20479,7 @@
 /obj/machinery/atmospherics/components/unary/vent_scrubber/layer2{
 	dir = 4
 	},
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "fIB" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -20471,7 +20513,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 6
 	},
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "fIY" = (
 /obj/structure/chair{
@@ -20627,7 +20669,7 @@
 /turf/open/misc/asteroid/snow/outpost,
 /area/ruin/space/has_grav)
 "fMa" = (
-/turf/open/floor/iron/smooth_corner{
+/turf/open/floor/iron/smooth_corner/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -20729,6 +20771,9 @@
 /obj/item/solar_assembly,
 /turf/open/floor/iron/solarpanel/outpost,
 /area/mine/abandoned)
+"fOn" = (
+/turf/open/floor/wood/outpost,
+/area/icemoon/underground/explored)
 "fOt" = (
 /obj/effect/spawner/random/contraband/prison,
 /turf/open/floor/asphalt/outpost,
@@ -20839,14 +20884,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/dark,
 /area/station/security/brig/entrance)
-"fQi" = (
-/obj/structure/fake_stairs/directional/west,
-/obj/structure/railing{
-	dir = 1
-	},
-/obj/structure/railing,
-/turf/open/floor/plating/snowed/outpost,
-/area/ruin/space/has_grav)
 "fQj" = (
 /obj/machinery/door/airlock/security{
 	name = "Customs Desk"
@@ -21059,7 +21096,7 @@
 "fTt" = (
 /obj/structure/cable,
 /obj/structure/table,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "fTu" = (
 /obj/effect/turf_decal/tile/yellow/half/contrasted{
@@ -21149,6 +21186,10 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
+"fUR" = (
+/obj/structure/frame/machine/secured,
+/turf/open/floor/plating/outpost,
+/area/mine/abandoned)
 "fVi" = (
 /obj/machinery/atmospherics/components/binary/pump{
 	name = "Fuel Pipe to Incinerator";
@@ -21374,7 +21415,7 @@
 	dir = 1
 	},
 /obj/effect/turf_decal/sand/plating/volcanic,
-/turf/open/floor/plating/lavaland_atmos,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "fXS" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -21636,9 +21677,7 @@
 "gbw" = (
 /obj/effect/spawner/random/medical/patient_stretcher,
 /obj/machinery/light/small/red/dim/directional/west,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "gbU" = (
 /obj/effect/spawner/structure/window/reinforced,
@@ -21886,7 +21925,7 @@
 /turf/open/floor/iron/kitchen,
 /area/station/service/kitchen)
 "ggF" = (
-/turf/open/floor/plating/abductor,
+/turf/open/floor/plating/abductor/outpost,
 /area/station/science/research/abandoned)
 "ggV" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -22001,7 +22040,7 @@
 /turf/open/floor/plating/snowed/outpost,
 /area/station/tcommsat)
 "gif" = (
-/turf/open/water/no_planet_atmos/deep,
+/turf/open/water/no_planet_atmos/deep/outpost,
 /area/icemoon/underground/explored)
 "gih" = (
 /obj/structure/fluff/tram_rail,
@@ -22611,7 +22650,7 @@
 /obj/structure/window/reinforced/spawner/directional/west,
 /obj/structure/window/reinforced/spawner/directional/south,
 /obj/structure/table/reinforced,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "gqE" = (
 /obj/structure/water_source/puddle,
@@ -22760,7 +22799,7 @@
 /obj/structure/chair/sofa/bench/right{
 	dir = 1
 	},
-/turf/open/floor/iron/dark,
+/turf/open/floor/iron/dark/outpost,
 /area/station/ai/satellite/exterior)
 "gsL" = (
 /obj/structure/lattice,
@@ -22914,9 +22953,7 @@
 /area/station/security/prison/garden)
 "guL" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "guM" = (
 /obj/structure/railing{
@@ -23028,7 +23065,7 @@
 	pixel_y = -26
 	},
 /obj/structure/cable,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "gwU" = (
 /obj/structure/fence,
@@ -23233,7 +23270,7 @@
 /turf/open/floor/iron,
 /area/mine/abandoned)
 "gzb" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/security/tram)
 "gzq" = (
 /obj/structure/railing{
@@ -23260,7 +23297,7 @@
 	},
 /area/mine/abandoned)
 "gzH" = (
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 4
 	},
 /area/icemoon/underground/explored)
@@ -23288,7 +23325,7 @@
 /obj/structure/railing{
 	dir = 6
 	},
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "gAt" = (
 /turf/open/floor/wood/cold,
@@ -23327,7 +23364,7 @@
 /obj/structure/grille,
 /obj/structure/window/reinforced/fulltile/ice,
 /obj/structure/barricade/wooden/crude/snow,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "gBm" = (
 /obj/structure/cable,
@@ -23528,7 +23565,7 @@
 	dir = 1
 	},
 /obj/item/taperecorder/empty,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "gEv" = (
 /obj/structure/table,
@@ -23992,7 +24029,7 @@
 "gMd" = (
 /obj/structure/closet/cardboard,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "gMi" = (
 /obj/structure/window/reinforced/spawner/directional/west,
@@ -24103,7 +24140,7 @@
 	pixel_y = 5
 	},
 /obj/item/clothing/suit/armor/vest/marine/sulaco,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "gOi" = (
 /obj/machinery/power/apc/auto_name/directional/south,
@@ -24216,9 +24253,7 @@
 "gPL" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/components/unary/vent_pump/layer4,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "gPN" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -24455,7 +24490,7 @@
 /turf/open/floor/plating,
 /area/station/service/hydroponics/garden/abandoned)
 "gTi" = (
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "gTs" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/general/visible,
@@ -24766,7 +24801,7 @@
 	pixel_y = 5
 	},
 /obj/item/clothing/suit/armor/vest/marine/sulaco,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "gXo" = (
 /obj/effect/turf_decal/stripes/line{
@@ -24794,7 +24829,7 @@
 /turf/open/floor/iron/dark,
 /area/station/security/brig/lower)
 "gXy" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/command/corporate_suite)
 "gXE" = (
 /obj/effect/turf_decal/weather/snow,
@@ -24996,7 +25031,7 @@
 /area/station/engineering/supermatter/room)
 "hbJ" = (
 /obj/structure/bed,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "hbK" = (
 /obj/machinery/microwave/hell{
@@ -25118,9 +25153,7 @@
 /obj/structure/broken_flooring/corner,
 /obj/effect/mapping_helpers/broken_floor,
 /obj/item/clothing/suit/utility/radiation,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "hdu" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -25366,7 +25399,7 @@
 	dir = 8
 	},
 /obj/structure/chair/sofa/bench/right,
-/turf/open/floor/iron/dark,
+/turf/open/floor/iron/dark/outpost,
 /area/station/ai/satellite/exterior)
 "hhf" = (
 /obj/structure/cable,
@@ -25450,7 +25483,7 @@
 /obj/machinery/shower/directional/south,
 /obj/effect/decal/cleanable/dirt,
 /obj/item/clothing/head/utility/radiation,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "hiI" = (
 /obj/machinery/power/energy_accumulator/tesla_coil/anchored,
@@ -25617,7 +25650,7 @@
 	},
 /obj/machinery/porta_turret/ai,
 /obj/effect/turf_decal/trimline/red/filled/warning,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/ai/upload/chamber)
 "hkJ" = (
 /obj/effect/turf_decal/weather/snow/corner,
@@ -25747,7 +25780,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 5
 	},
-/turf/open/floor/iron/dark/textured_edge/airless{
+/turf/open/floor/iron/dark/textured_edge/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -25872,7 +25905,7 @@
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4
 	},
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "hoT" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -25951,7 +25984,7 @@
 "hpY" = (
 /obj/machinery/hydroponics/soil,
 /obj/effect/decal/cleanable/dirt,
-/turf/open/misc/dirt/outpost,
+/turf/open/misc/dirt,
 /area/station/service/hydroponics/garden)
 "hqc" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -26116,8 +26149,8 @@
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4
 	},
-/turf/open/floor/iron/smooth_edge{
-	dir = 1
+/turf/open/floor/iron/smooth_corner/outpost{
+	dir = 8
 	},
 /area/icemoon/underground/explored)
 "hsR" = (
@@ -26196,7 +26229,7 @@
 	id = "engiatmoshallwadoorlock";
 	dir = 8
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "htG" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -26689,7 +26722,7 @@
 	},
 /area/mine/eva)
 "hAl" = (
-/turf/open/floor/iron/smooth_corner{
+/turf/open/floor/iron/smooth_corner/outpost{
 	dir = 4
 	},
 /area/icemoon/underground/explored)
@@ -26726,7 +26759,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 5
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/ruin/space/has_grav)
 "hAR" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -26817,7 +26850,7 @@
 /turf/open/floor/plating/snowed/outpost,
 /area/station/tcommsat)
 "hCw" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/security/holding_cell)
 "hCH" = (
 /obj/structure/curtain/cloth{
@@ -26900,7 +26933,7 @@
 /obj/structure/railing,
 /obj/effect/turf_decal/sand/plating/volcanic,
 /obj/structure/table/reinforced/plastitaniumglass,
-/turf/open/floor/plating/lavaland_atmos,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "hDQ" = (
 /turf/closed/mineral/snowmountain/cavern/outpost,
@@ -27224,7 +27257,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 8
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "hIi" = (
 /obj/effect/turf_decal/siding/dark_blue,
@@ -27568,7 +27601,7 @@
 /area/icemoon/underground/explored)
 "hNW" = (
 /obj/structure/window/reinforced/fulltile/ice,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "hOr" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -27784,6 +27817,12 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/siphon/monitored/oxygen_output,
 /turf/open/floor/engine/o2,
 /area/station/engineering/atmos)
+"hRP" = (
+/obj/structure/window/reinforced/fulltile/ice,
+/obj/structure/grille,
+/obj/structure/barricade/wooden/crude/snow,
+/turf/open/floor/plating/outpost,
+/area/station/science/research/abandoned)
 "hRU" = (
 /obj/item/banner/cargo/mundane{
 	pixel_x = -15;
@@ -27815,7 +27854,7 @@
 /area/station/science/ordnance)
 "hSd" = (
 /obj/structure/broken_flooring/singular/always_floorplane/directional/west,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "hSi" = (
 /obj/structure/cable,
@@ -27840,7 +27879,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 4
 	},
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "hTa" = (
 /obj/effect/spawner/structure/window/reinforced,
@@ -27887,8 +27926,12 @@
 	dir = 6
 	},
 /obj/effect/decal/cleanable/rubble,
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
+"hTP" = (
+/obj/structure/cable,
+/turf/open/floor/iron/smooth/outpost,
+/area/station/engineering/main)
 "hTW" = (
 /obj/machinery/duct,
 /obj/effect/turf_decal/siding/yellow{
@@ -28007,7 +28050,9 @@
 /obj/effect/decal/remains/human{
 	pixel_y = 6
 	},
-/turf/open/floor/iron/smooth_edge,
+/turf/open/floor/iron/smooth_edge/outpost{
+	dir = 2
+	},
 /area/icemoon/underground/explored)
 "hVn" = (
 /obj/structure/lattice/catwalk,
@@ -28136,7 +28181,7 @@
 /area/ruin/comms_agent/maint)
 "hWM" = (
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "hWN" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -28474,7 +28519,7 @@
 "ibL" = (
 /obj/machinery/hydroponics/soil,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/misc/dirt/outpost,
+/turf/open/misc/dirt,
 /area/station/service/hydroponics/garden)
 "ibV" = (
 /obj/machinery/door/airlock/public{
@@ -28513,7 +28558,7 @@
 "ich" = (
 /obj/effect/turf_decal/tile/neutral/fourcorners,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/general/hidden,
-/turf/open/floor/iron/dark,
+/turf/open/floor/iron/dark/telecomms,
 /area/station/science/server)
 "ico" = (
 /obj/effect/landmark/start/hangover,
@@ -28798,9 +28843,7 @@
 "ifd" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/sign/poster/official/terragov/directional/north,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "ifg" = (
 /obj/structure/cable,
@@ -28818,7 +28861,7 @@
 /area/station/engineering/atmos)
 "ifj" = (
 /obj/structure/table/abductor,
-/turf/open/floor/plating/abductor,
+/turf/open/floor/plating/abductor/outpost,
 /area/station/science/research/abandoned)
 "ifl" = (
 /obj/machinery/computer/crew{
@@ -29170,9 +29213,7 @@
 "ika" = (
 /obj/structure/lattice/catwalk,
 /obj/effect/spawner/random/maintenance,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "ikm" = (
 /obj/machinery/light/small/dim/directional/east,
@@ -29481,7 +29522,7 @@
 "ioR" = (
 /obj/structure/moisture_trap,
 /obj/structure/railing,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "ipc" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -29998,7 +30039,7 @@
 /turf/open/floor/iron/dark,
 /area/station/security/holding_cell)
 "ivP" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/command/corporate_showroom)
 "ivS" = (
 /obj/machinery/atmospherics/pipe/bridge_pipe/yellow/visible{
@@ -30067,7 +30108,7 @@
 /area/station/engineering/atmos)
 "iwG" = (
 /obj/machinery/suit_storage_unit/industrial,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "iwJ" = (
 /obj/structure/moisture_trap,
@@ -30113,6 +30154,12 @@
 	},
 /turf/open/floor/iron/dark,
 /area/station/ai/satellite/exterior)
+"ixk" = (
+/obj/effect/turf_decal/weather/dirt{
+	dir = 10
+	},
+/turf/open/floor/wood/outpost,
+/area/icemoon/underground/explored)
 "ixo" = (
 /obj/structure/chair/pew/left{
 	dir = 1
@@ -30272,7 +30319,7 @@
 "iAl" = (
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/turf_decal/weather/dirt,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "iAq" = (
 /obj/structure/fence,
@@ -30773,7 +30820,7 @@
 "iIm" = (
 /obj/structure/table/reinforced,
 /obj/machinery/light/small/red/dim/directional/east,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "iIo" = (
 /turf/open/floor/iron/smooth_edge,
@@ -30838,7 +30885,7 @@
 "iJi" = (
 /obj/structure/broken_flooring/pile/always_floorplane/directional/south,
 /obj/machinery/light/small/dim/directional/north,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "iJl" = (
 /obj/structure/table,
@@ -30935,7 +30982,7 @@
 /obj/effect/turf_decal/tile/blue{
 	dir = 4
 	},
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "iKI" = (
 /obj/effect/landmark/start/hangover,
@@ -31185,7 +31232,7 @@
 /obj/structure/grille/broken,
 /obj/effect/decal/cleanable/glass,
 /obj/effect/turf_decal/weather/snow/corner,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/command/corporate_dock)
 "iNX" = (
 /obj/structure/lattice/catwalk,
@@ -31242,7 +31289,7 @@
 "iOJ" = (
 /obj/effect/turf_decal/weather/snow/corner,
 /obj/effect/decal/cleanable/plasma,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "iOL" = (
 /obj/effect/turf_decal/weather/dirt{
@@ -31515,7 +31562,7 @@
 "iTD" = (
 /obj/structure/table/reinforced,
 /obj/item/clothing/suit/jacket/miljacket,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "iTM" = (
 /obj/structure/table/wood,
@@ -31527,7 +31574,7 @@
 /area/icemoon/underground/explored)
 "iTQ" = (
 /obj/machinery/light/directional/north,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/ai/satellite/hallway)
 "iUa" = (
 /obj/effect/turf_decal/tile/neutral/fourcorners,
@@ -31695,7 +31742,7 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "iVW" = (
 /obj/structure/cable,
@@ -31779,7 +31826,7 @@
 /obj/effect/decal/cleanable/glass,
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/effect/spawner/random/trash/mess,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "iXf" = (
 /obj/machinery/airalarm/directional/south,
@@ -32093,7 +32140,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /obj/effect/spawner/random/maintenance/no_decals,
 /obj/machinery/light/small/red/dim/directional/north,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "jdd" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
@@ -32173,7 +32220,7 @@
 "jes" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "jeu" = (
 /obj/machinery/door/poddoor{
@@ -32837,9 +32884,7 @@
 "joR" = (
 /obj/machinery/shower/directional/south,
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "joS" = (
 /obj/effect/turf_decal/tile/dark_blue/diagonal_edge,
@@ -33090,9 +33135,7 @@
 /obj/effect/mapping_helpers/broken_floor,
 /obj/structure/lattice/catwalk,
 /obj/structure/barricade/wooden/snowed,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "jsS" = (
 /obj/structure/window/reinforced/plasma/spawner/directional/south,
@@ -33131,9 +33174,7 @@
 /obj/effect/decal/cleanable/blood/splatter{
 	color = "#370404"
 	},
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "jtn" = (
 /obj/machinery/smartfridge/organ,
@@ -33814,7 +33855,7 @@
 "jCD" = (
 /obj/effect/turf_decal/siding/wideplating/dark,
 /obj/effect/turf_decal/weather/dirt,
-/turf/open/floor/iron/dark/textured_edge/airless,
+/turf/open/floor/iron/dark/textured_edge/outpost,
 /area/icemoon/underground/explored)
 "jCE" = (
 /obj/effect/decal/cleanable/dirt,
@@ -34192,7 +34233,7 @@
 /obj/machinery/atmospherics/components/unary/vent_scrubber/layer2{
 	dir = 8
 	},
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "jIq" = (
 /obj/effect/mapping_helpers/airlock/unres/delayed,
@@ -34284,12 +34325,12 @@
 /obj/effect/decal/cleanable/dirt,
 /obj/item/clothing/under/rank/rnd/scientist,
 /obj/effect/mob_spawn/cockroach,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "jJN" = (
 /obj/structure/cable,
 /obj/machinery/light/red/dim/directional/south,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/main)
 "jJS" = (
 /obj/structure/cable,
@@ -34303,9 +34344,7 @@
 /obj/item/bedsheet/centcom{
 	dir = 1
 	},
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "jKj" = (
 /obj/structure/fence/end{
@@ -34354,7 +34393,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 9
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/ruin/space/has_grav)
 "jKN" = (
 /obj/structure/cable,
@@ -34376,7 +34415,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "jLJ" = (
 /obj/machinery/portable_atmospherics/canister/oxygen,
@@ -34428,7 +34467,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 1
 	},
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "jMJ" = (
 /obj/structure/table,
@@ -34474,12 +34513,6 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/waste)
-"jNR" = (
-/obj/effect/mob_spawn/cockroach,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
-/area/station/science/research/abandoned)
 "jNZ" = (
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 10
@@ -34566,7 +34599,7 @@
 /area/icemoon/surface/outdoors/nospawn)
 "jPq" = (
 /obj/machinery/light/small/red/dim/directional/south,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "jPs" = (
 /obj/effect/spawner/structure/electrified_grille,
@@ -34664,7 +34697,7 @@
 /obj/structure/frame/computer{
 	dir = 1
 	},
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "jRv" = (
 /obj/machinery/door/firedoor,
@@ -34751,7 +34784,7 @@
 "jSS" = (
 /obj/machinery/space_heater,
 /obj/machinery/light/directional/south,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "jSV" = (
 /obj/effect/turf_decal/weather/dirt{
@@ -34885,6 +34918,10 @@
 /obj/structure/marker_beacon/indigo,
 /turf/open/floor/plating/snowed/outpost,
 /area/station/command)
+"jUY" = (
+/obj/effect/decal/cleanable/garbage,
+/turf/open/floor/plating/outpost,
+/area/mine/abandoned)
 "jVc" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt/dust,
@@ -34899,7 +34936,7 @@
 /turf/open/floor/iron/smooth_large,
 /area/station/service/hydroponics/garden)
 "jVd" = (
-/turf/open/floor/iron/smooth_corner,
+/turf/open/floor/iron/smooth_corner/outpost,
 /area/icemoon/underground/explored)
 "jVf" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -35385,7 +35422,7 @@
 /obj/structure/table/reinforced,
 /obj/effect/spawner/random/maintenance/no_decals,
 /obj/machinery/light/small/red/dim/directional/east,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "kch" = (
 /obj/machinery/atmospherics/pipe/smart/simple/cyan/visible/layer5,
@@ -35450,7 +35487,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 4
 	},
-/turf/open/floor/iron/smooth_corner{
+/turf/open/floor/iron/smooth_corner/outpost{
 	dir = 8
 	},
 /area/icemoon/underground/explored)
@@ -35470,7 +35507,7 @@
 /obj/structure/broken_flooring/plating/directional/south,
 /obj/effect/mapping_helpers/broken_floor,
 /obj/item/clothing/head/utility/radiation,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "kdN" = (
 /obj/effect/turf_decal/weather/dirt{
@@ -36074,7 +36111,7 @@
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4
 	},
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 4
 	},
 /area/icemoon/underground/explored)
@@ -36132,7 +36169,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "kmW" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -36266,7 +36303,7 @@
 /turf/open/floor/plating,
 /area/station/science/research/abandoned)
 "koX" = (
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "kpf" = (
 /obj/machinery/light/small/broken/directional/west,
@@ -36278,7 +36315,7 @@
 /area/station/engineering/main)
 "kpo" = (
 /obj/structure/platform/rusty,
-/turf/open/floor/engine,
+/turf/open/floor/engine/outpost,
 /area/station/science/research/abandoned)
 "kpt" = (
 /obj/effect/turf_decal/weather/dirt{
@@ -36402,8 +36439,8 @@
 /obj/structure/lattice/catwalk,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/visible/layer2,
 /obj/effect/decal/cleanable/plasma,
-/turf/open/floor/plating,
-/area/space)
+/turf/open/floor/plating/outpost,
+/area/icemoon/surface/outdoors/nospawn)
 "kqN" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 5
@@ -36466,6 +36503,13 @@
 /obj/structure/cable,
 /turf/open/floor/plating/snowed/outpost,
 /area/station/science/research/abandoned)
+"krp" = (
+/obj/machinery/camera/directional/north{
+	network = list("ss13","rd","xeno");
+	c_tag = "Xenobiology Lab"
+	},
+/turf/open/misc/asteroid/snow/outpost,
+/area/icemoon/surface/outdoors/nospawn)
 "krt" = (
 /obj/effect/turf_decal/sand/volcanic,
 /turf/open/floor/plating/snowed/outpost,
@@ -36485,7 +36529,9 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 10
 	},
-/turf/open/floor/iron/dark/textured_edge/airless,
+/turf/open/floor/iron/dark/textured_edge/outpost{
+	dir = 2
+	},
 /area/icemoon/underground/explored)
 "krw" = (
 /turf/open/floor/iron/stairs,
@@ -37198,9 +37244,7 @@
 /obj/effect/mapping_helpers/airlock/welded,
 /obj/effect/mapping_helpers/airlock/locked,
 /obj/structure/barricade/wooden/crude/snow,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "kCi" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/green/visible,
@@ -37532,7 +37576,7 @@
 "kGT" = (
 /obj/structure/broken_flooring/plating/always_floorplane/directional,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "kGY" = (
 /obj/machinery/light/small/dim/directional/east,
@@ -37581,7 +37625,7 @@
 /obj/effect/decal/cleanable/glass,
 /obj/structure/grille,
 /obj/effect/turf_decal/weather/snow/corner,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/command/corporate_dock)
 "kHv" = (
 /obj/structure/sign/warning/no_smoking,
@@ -37656,9 +37700,7 @@
 "kIy" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/item/clothing/suit/utility/radiation,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "kIF" = (
 /obj/effect/turf_decal/weather/dirt{
@@ -38246,7 +38288,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 10
 	},
-/turf/open/floor/iron/solarpanel/airless,
+/turf/open/floor/iron/solarpanel/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "kRo" = (
 /obj/structure/fluff/tram_rail/end{
@@ -38360,9 +38402,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 1
 	},
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "kSr" = (
 /obj/structure/window/reinforced/tinted/spawner/directional/north,
@@ -38406,7 +38446,7 @@
 /obj/structure/lattice/catwalk,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/orange/hidden,
 /obj/effect/spawner/random/maintenance,
-/turf/open/floor/plating,
+/turf/open/openspace,
 /area/station/engineering/main)
 "kSG" = (
 /turf/open/floor/plating/snowed/outpost,
@@ -38475,7 +38515,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/lattice/catwalk,
 /obj/machinery/light_switch/directional/north,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "kTk" = (
 /obj/machinery/light_switch/directional/north,
@@ -38549,7 +38589,7 @@
 	id = "engiatmoshallwadoorlock";
 	dir = 4
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "kUD" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -38663,7 +38703,7 @@
 /obj/effect/turf_decal/tile/blue{
 	dir = 4
 	},
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "kWo" = (
 /obj/effect/spawner/structure/window/reinforced/plasma,
@@ -38829,7 +38869,7 @@
 /obj/structure/frame/computer{
 	dir = 1
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "kYo" = (
 /obj/effect/spawner/structure/window/reinforced,
@@ -38916,7 +38956,7 @@
 /area/ruin/comms_agent/maint)
 "kZQ" = (
 /obj/machinery/light/directional/south,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/ai/satellite/uppernorth)
 "laa" = (
 /turf/closed/mineral/snowmountain/outpost,
@@ -39219,7 +39259,7 @@
 	pixel_x = -1;
 	pixel_y = -7
 	},
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "ldY" = (
 /obj/effect/turf_decal/bot_white,
@@ -39296,6 +39336,10 @@
 	},
 /turf/open/floor/plating/snowed/outpost,
 /area/station/ai/satellite/exterior)
+"lfm" = (
+/obj/structure/broken_flooring/corner/directional/west,
+/turf/open/floor/plating/outpost,
+/area/station/command/corporate_dock)
 "lfp" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
@@ -39367,7 +39411,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 4
 	},
-/turf/open/floor/iron/solarpanel/airless,
+/turf/open/floor/iron/solarpanel/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "lgo" = (
 /obj/effect/turf_decal/siding/blue{
@@ -39591,7 +39635,7 @@
 /area/station/security/brig)
 "ljp" = (
 /obj/structure/lattice,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "ljs" = (
 /obj/structure/cable,
@@ -39626,8 +39670,8 @@
 	},
 /obj/structure/lattice/catwalk,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/visible/layer2,
-/turf/open/floor/plating,
-/area/space)
+/turf/open/floor/plating/outpost,
+/area/icemoon/surface/outdoors/nospawn)
 "ljW" = (
 /obj/structure/table/wood,
 /obj/structure/tipjar/prefilled,
@@ -39816,7 +39860,7 @@
 "lnF" = (
 /obj/structure/broken_flooring/side/directional/west,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "lnN" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
@@ -39928,7 +39972,7 @@
 /turf/open/floor/wood/cold,
 /area/icemoon/underground/explored)
 "lpj" = (
-/turf/open/floor/iron/dark/textured_large/airless,
+/turf/open/floor/iron/dark/textured_large/outpost,
 /area/icemoon/underground/explored)
 "lpk" = (
 /turf/closed/wall,
@@ -39976,7 +40020,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "lpB" = (
 /obj/machinery/holopad/secure,
@@ -40371,7 +40415,7 @@
 /area/station/commons/dorms/room4)
 "luq" = (
 /obj/effect/turf_decal/weather/dirt,
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "lus" = (
 /turf/closed/wall,
@@ -40524,7 +40568,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 1
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "lvX" = (
 /obj/structure/closet/secure_closet/medical1,
@@ -40978,7 +41022,9 @@
 /area/station/security/checkpoint/science/research)
 "lCn" = (
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/iron/smooth_edge,
+/turf/open/floor/iron/smooth_edge/outpost{
+	dir = 2
+	},
 /area/icemoon/underground/explored)
 "lCp" = (
 /obj/structure/closet{
@@ -41067,7 +41113,7 @@
 /area/station/engineering/supermatter/waste)
 "lEm" = (
 /obj/machinery/door/airlock/grunge,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/command/corporate_dock)
 "lEw" = (
 /obj/effect/turf_decal/siding/dark_red/corner{
@@ -41221,7 +41267,7 @@
 /area/station/engineering/atmos)
 "lGw" = (
 /obj/effect/turf_decal/siding/wideplating/dark,
-/turf/open/floor/iron/dark/textured_edge/airless,
+/turf/open/floor/iron/dark/textured_edge/outpost,
 /area/icemoon/underground/explored)
 "lGx" = (
 /obj/effect/turf_decal/siding/dark_blue{
@@ -41332,7 +41378,7 @@
 /obj/structure/chair/plastic{
 	dir = 1
 	},
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "lHx" = (
 /obj/effect/mob_spawn/ghost_role/human/skeleton{
@@ -41706,7 +41752,7 @@
 	name = "Researcher Norman Kiev"
 	},
 /obj/machinery/atmospherics/components/unary/vent_scrubber/layer2,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "lLL" = (
 /obj/structure/table/reinforced,
@@ -41888,7 +41934,7 @@
 /area/station/commons/dorms)
 "lOw" = (
 /obj/machinery/vending/cola/pwr_game,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "lOC" = (
 /obj/item/food/grown/banana,
@@ -42031,9 +42077,7 @@
 /area/ruin/space/has_grav)
 "lQX" = (
 /obj/machinery/light/small/red/dim/directional/east,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "lQY" = (
 /turf/closed/wall/r_wall,
@@ -42826,7 +42870,7 @@
 /obj/effect/turf_decal/siding/thinplating_new/end{
 	dir = 1
 	},
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/service/janitor)
 "mdn" = (
 /obj/structure/fence,
@@ -43209,7 +43253,7 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "mjM" = (
 /obj/structure/cable,
@@ -43304,7 +43348,7 @@
 "mlc" = (
 /obj/effect/spawner/random/maintenance,
 /obj/structure/cable,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "mli" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
@@ -43704,7 +43748,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 10
 	},
-/turf/open/floor/iron/dark/textured_corner/airless{
+/turf/open/floor/iron/dark/textured_corner/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -43763,7 +43807,7 @@
 /obj/structure/cable,
 /obj/structure/broken_flooring/plating/directional/south,
 /obj/structure/broken_flooring/plating/directional/east,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "msy" = (
 /obj/machinery/duct,
@@ -43787,7 +43831,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 9
 	},
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "msQ" = (
 /obj/structure/cable,
@@ -43823,7 +43867,7 @@
 /area/station/command/meeting_room)
 "mtA" = (
 /obj/effect/turf_decal/weather/dirt,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "mtD" = (
 /obj/machinery/light/red/dim/directional/south,
@@ -43923,7 +43967,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/plasma,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "mvk" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -44507,9 +44551,7 @@
 /obj/machinery/power/floodlight{
 	anchored = 1
 	},
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "mFh" = (
 /obj/structure/stairs/south,
@@ -44582,7 +44624,7 @@
 /obj/structure/window/reinforced/spawner/directional/north,
 /obj/structure/window/reinforced/spawner/directional/west,
 /obj/structure/table/reinforced,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "mGo" = (
 /obj/machinery/power/turbine/turbine_outlet{
@@ -44786,7 +44828,7 @@
 "mJs" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "mJu" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
@@ -44852,7 +44894,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/lattice/catwalk,
 /obj/effect/spawner/random/maintenance,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "mJZ" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -44864,7 +44906,7 @@
 "mKd" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/frame/computer,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "mKn" = (
 /obj/structure/table/wood,
@@ -44923,7 +44965,7 @@
 /area/station/engineering/atmos/pumproom)
 "mKL" = (
 /obj/effect/spawner/random/trash/moisture_trap,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "mKM" = (
 /obj/machinery/power/floodlight{
@@ -44932,7 +44974,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 4
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "mKN" = (
 /obj/structure/railing{
@@ -44965,6 +45007,10 @@
 	},
 /turf/open/floor/iron/smooth,
 /area/station/engineering/main)
+"mKZ" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/outpost,
+/area/mine/abandoned)
 "mLm" = (
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 5
@@ -45644,7 +45690,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 9
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "mWL" = (
 /obj/machinery/atmospherics/pipe/smart/simple/yellow/visible{
@@ -45902,7 +45948,7 @@
 "mZY" = (
 /obj/effect/turf_decal/weather/snow/corner,
 /obj/structure/mineral_door/wood,
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "nae" = (
 /obj/machinery/atmospherics/pipe/smart/manifold/yellow/visible{
@@ -46538,7 +46584,7 @@
 /obj/effect/turf_decal/sand/plating/volcanic,
 /obj/structure/table/reinforced/plastitaniumglass,
 /obj/item/binoculars,
-/turf/open/floor/plating/lavaland_atmos,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "niC" = (
 /obj/machinery/atmospherics/pipe/smart/simple/supply/hidden,
@@ -47023,7 +47069,7 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/layer4{
 	dir = 1
 	},
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "nqH" = (
 /obj/structure/fence,
@@ -47385,7 +47431,7 @@
 "nvx" = (
 /obj/effect/decal/cleanable/garbage,
 /obj/effect/decal/cleanable/glass,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "nvz" = (
 /obj/structure/cable,
@@ -47510,7 +47556,7 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/layer4{
 	dir = 4
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "nxQ" = (
 /obj/effect/turf_decal/weather/dirt{
@@ -47542,7 +47588,7 @@
 /obj/effect/decal/cleanable/ash,
 /obj/effect/decal/cleanable/plasma,
 /obj/effect/decal/cleanable/plasma,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "nyi" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -47625,7 +47671,7 @@
 /obj/item/banner/engineering/mundane{
 	anchored = 1
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "nzG" = (
 /obj/machinery/sheetifier,
@@ -47931,6 +47977,7 @@
 /obj/machinery/door/firedoor/border_only{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/open/floor/iron/smooth_large,
 /area/station/cargo/lobby)
 "nDh" = (
@@ -47965,7 +48012,7 @@
 "nDz" = (
 /obj/machinery/atmospherics/pipe/smart/manifold/cyan/visible,
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/atmos/storage)
 "nDF" = (
 /obj/machinery/vending/boozeomat,
@@ -48265,7 +48312,7 @@
 /obj/item/banner/cargo/mundane{
 	anchored = 1
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "nIh" = (
 /obj/machinery/duct,
@@ -48278,13 +48325,6 @@
 /obj/effect/turf_decal/siding/dark_blue,
 /turf/open/floor/iron/smooth,
 /area/ruin/space/has_grav)
-"nIk" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/structure/lattice/catwalk,
-/obj/structure/cable,
-/turf/open/floor/plating,
-/area/station/science/research/abandoned)
 "nIx" = (
 /obj/effect/turf_decal/siding/red{
 	dir = 8
@@ -48637,7 +48677,7 @@
 	},
 /obj/effect/turf_decal/sand/plating/volcanic,
 /obj/structure/marker_beacon/burgundy,
-/turf/open/floor/plating/lavaland_atmos,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "nOb" = (
 /obj/effect/mapping_helpers/broken_floor,
@@ -48915,6 +48955,10 @@
 /obj/effect/turf_decal/weather/snow/corner,
 /turf/open/misc/dirt/outpost,
 /area/station/commons/dorms/room1)
+"nRW" = (
+/obj/effect/decal/cleanable/glass,
+/turf/open/floor/plating/outpost,
+/area/mine/abandoned)
 "nSa" = (
 /obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
@@ -49070,7 +49114,7 @@
 "nUz" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/misc/dirt/outpost,
+/turf/open/misc/dirt,
 /area/station/service/hydroponics/garden)
 "nUA" = (
 /obj/machinery/light/small/dim/directional/north,
@@ -49092,7 +49136,7 @@
 	},
 /obj/structure/showcase/machinery/tv/broken,
 /obj/machinery/light/small/red/dim/directional/east,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "nVe" = (
 /obj/structure/chair{
@@ -49376,7 +49420,7 @@
 	pixel_x = 3;
 	pixel_y = 3
 	},
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "nZT" = (
 /obj/structure/fence,
@@ -49597,9 +49641,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 8
 	},
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "oci" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -49662,7 +49704,7 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "odc" = (
 /obj/structure/table/wood/poker,
@@ -49699,7 +49741,7 @@
 /obj/item/chair/greyscale{
 	dir = 8
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "oec" = (
 /obj/structure/table/glass,
@@ -49912,7 +49954,7 @@
 /obj/structure/broken_flooring/corner/directional/south,
 /obj/effect/decal/cleanable/glass,
 /obj/effect/decal/cleanable/glass,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/command/corporate_dock)
 "ogw" = (
 /obj/structure/table/reinforced,
@@ -49937,6 +49979,12 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/smooth_large,
 /area/station/cargo/lobby)
+"ogJ" = (
+/obj/effect/turf_decal/weather/dirt{
+	dir = 9
+	},
+/turf/open/floor/wood/outpost,
+/area/icemoon/underground/explored)
 "ogL" = (
 /obj/machinery/atmospherics/pipe/smart/simple/orange/visible,
 /obj/effect/decal/cleanable/dirt/dust,
@@ -50128,7 +50176,7 @@
 	},
 /area/station/command/heads_quarters/hop)
 "ojC" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/maintenance/radshelter/medical)
 "ojG" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -50196,7 +50244,7 @@
 /area/station/command/heads_quarters/ce)
 "okJ" = (
 /obj/structure/closet/crate/preopen,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "okL" = (
 /obj/machinery/computer/crew{
@@ -50267,7 +50315,7 @@
 /obj/structure/table_frame,
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/cable,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "olY" = (
 /obj/machinery/light/floor,
@@ -50368,7 +50416,7 @@
 "onZ" = (
 /obj/effect/turf_decal/sand/plating/volcanic,
 /obj/structure/table/reinforced/plastitaniumglass,
-/turf/open/floor/plating/lavaland_atmos,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "ooa" = (
 /obj/structure/rack,
@@ -50399,7 +50447,7 @@
 /obj/structure/lattice/catwalk,
 /obj/effect/spawner/random/maintenance,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "ook" = (
 /obj/structure/cable,
@@ -50725,7 +50773,7 @@
 /obj/effect/decal/cleanable/generic,
 /obj/structure/broken_flooring/plating/directional/west,
 /obj/structure/broken_flooring/plating/directional/south,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "osT" = (
 /obj/structure/sink/kitchen/directional/west{
@@ -50787,7 +50835,7 @@
 "otY" = (
 /obj/structure/window/reinforced/spawner/directional/south,
 /obj/structure/window/reinforced/spawner/directional/east,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "otZ" = (
 /obj/structure/table,
@@ -50953,7 +51001,7 @@
 /area/station/cargo/drone_bay)
 "ovG" = (
 /obj/machinery/vending/cola/space_up,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "owk" = (
 /obj/structure/chair/office,
@@ -50963,7 +51011,7 @@
 "owm" = (
 /obj/structure/lattice,
 /obj/effect/spawner/random/maintenance,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/engineering/main)
 "oww" = (
 /obj/effect/turf_decal/siding/dark_blue{
@@ -51074,7 +51122,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 10
 	},
-/turf/open/floor/iron/dark/textured_corner/airless{
+/turf/open/floor/iron/dark/textured_corner/outpost{
 	dir = 4
 	},
 /area/icemoon/underground/explored)
@@ -51217,7 +51265,7 @@
 /turf/open/floor/iron/dark,
 /area/station/science/robotics/mechbay)
 "ozY" = (
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -51251,6 +51299,10 @@
 /obj/machinery/light_switch/directional/west,
 /turf/open/floor/iron/smooth_large,
 /area/station/science/cytology)
+"oAe" = (
+/obj/structure/cable,
+/turf/open/floor/plating/outpost,
+/area/mine/abandoned)
 "oAf" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/engineering/glass{
@@ -51306,9 +51358,7 @@
 "oAT" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "oBd" = (
 /obj/structure/table,
@@ -51342,7 +51392,7 @@
 /area/station/commons/dorms)
 "oBE" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/misc/dirt/outpost,
+/turf/open/misc/dirt,
 /area/station/service/hydroponics/garden)
 "oBO" = (
 /obj/structure/cable,
@@ -51436,11 +51486,11 @@
 "oDg" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/railing,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "oDh" = (
 /obj/machinery/light/directional/north,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/ai/satellite/uppernorth)
 "oDj" = (
 /turf/open/floor/iron/smooth_edge,
@@ -51610,7 +51660,7 @@
 "oFT" = (
 /obj/structure/sign/warning/secure_area/directional/west,
 /obj/structure/cable,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/main)
 "oFY" = (
 /obj/structure/closet/crate/trashcart,
@@ -51814,10 +51864,6 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron/smooth_large,
 /area/station/command/bridge)
-"oIC" = (
-/obj/effect/turf_decal/weather/snow,
-/turf/open/floor/plating/reinforced,
-/area/station/ai/satellite/exterior)
 "oIJ" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/plating,
@@ -51899,7 +51945,7 @@
 	dir = 4
 	},
 /obj/structure/table,
-/turf/open/floor/iron/dark,
+/turf/open/floor/iron/dark/outpost,
 /area/station/ai/satellite/exterior)
 "oJO" = (
 /obj/effect/decal/cleanable/glass/plasma,
@@ -51924,7 +51970,7 @@
 	dir = 8
 	},
 /obj/structure/table,
-/turf/open/floor/iron/dark,
+/turf/open/floor/iron/dark/outpost,
 /area/station/ai/satellite/exterior)
 "oJX" = (
 /obj/structure/table,
@@ -52071,7 +52117,7 @@
 /turf/open/floor/iron/smooth,
 /area/ruin/space/has_grav)
 "oMJ" = (
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "oMO" = (
 /obj/effect/landmark/start/botanist,
@@ -52084,7 +52130,7 @@
 	},
 /obj/machinery/space_heater,
 /obj/machinery/light/directional/north,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "oNa" = (
 /obj/effect/spawner/random/vending/snackvend,
@@ -52103,12 +52149,13 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/fans/tiny,
 /turf/open/floor/iron/smooth_large,
 /area/station/cargo/lobby)
 "oNh" = (
 /obj/structure/railing,
 /obj/machinery/space_heater,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "oNq" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -52462,7 +52509,7 @@
 "oSe" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/cobweb/cobweb2,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "oSi" = (
 /obj/structure/lattice/catwalk,
@@ -52539,7 +52586,7 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/open/floor/catwalk_floor/titanium,
+/turf/open/floor/catwalk_floor/titanium/outpost,
 /area/station/tcommsat/server)
 "oTn" = (
 /obj/effect/turf_decal/siding/dark{
@@ -52622,12 +52669,6 @@
 	},
 /turf/open/floor/iron/dark,
 /area/station/security/brig)
-"oTL" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
-/area/station/science/research/abandoned)
 "oTP" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -52738,7 +52779,7 @@
 /area/station/command/heads_quarters/captain)
 "oUN" = (
 /obj/structure/chair/sofa/bench,
-/turf/open/floor/iron/dark,
+/turf/open/floor/iron/dark/outpost,
 /area/station/ai/satellite/exterior)
 "oUQ" = (
 /obj/effect/turf_decal/tile/neutral/fourcorners,
@@ -52829,7 +52870,7 @@
 "oWu" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/cable,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "oWv" = (
 /obj/machinery/airalarm/directional/south,
@@ -52970,7 +53011,7 @@
 /turf/open/floor/iron/smooth,
 /area/station/cargo/lobby)
 "oYl" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/security/warden)
 "oYm" = (
 /obj/machinery/space_heater,
@@ -53206,7 +53247,7 @@
 /area/station/security/detectives_office)
 "pbl" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "pbv" = (
 /obj/machinery/atmospherics/pipe/heat_exchanging/simple{
@@ -53293,7 +53334,7 @@
 /turf/open/floor/plating/snowed/outpost,
 /area/station/science/research/abandoned)
 "pcM" = (
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 8
 	},
 /area/icemoon/underground/explored)
@@ -53448,7 +53489,7 @@
 "peC" = (
 /obj/structure/marker_beacon/burgundy,
 /obj/structure/flatpack_cart,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "peS" = (
 /obj/effect/turf_decal/sand/volcanic,
@@ -53610,7 +53651,7 @@
 /area/station/service/library)
 "phM" = (
 /obj/machinery/light/small/dim/directional/south,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "phQ" = (
 /obj/structure/table/reinforced,
@@ -54074,7 +54115,7 @@
 	id = "engiatmoshallwadoorlock";
 	dir = 4
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "pnS" = (
 /obj/effect/mapping_helpers/wall_dent/impact,
@@ -54221,7 +54262,7 @@
 "ppV" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "ppZ" = (
 /obj/structure/fence/corner{
@@ -54231,7 +54272,7 @@
 /area/mine/abandoned)
 "pqd" = (
 /obj/effect/decal/cleanable/glass,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/command/corporate_dock)
 "pqg" = (
 /obj/machinery/camera/directional/east{
@@ -54387,7 +54428,7 @@
 /obj/structure/table,
 /obj/effect/spawner/random/maintenance,
 /obj/structure/railing,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "psg" = (
 /obj/effect/turf_decal/tile/dark_blue/anticorner/contrasted{
@@ -54436,7 +54477,7 @@
 /area/station/medical/medbay/central)
 "psN" = (
 /obj/structure/railing,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "psR" = (
 /obj/structure/window/reinforced/tinted/spawner/directional/north,
@@ -54634,7 +54675,7 @@
 /obj/machinery/atmospherics/components/unary/vent_scrubber/layer2{
 	dir = 4
 	},
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "pwv" = (
 /obj/machinery/door/airlock/highsecurity,
@@ -54910,7 +54951,7 @@
 /obj/structure/window/reinforced{
 	dir = 8
 	},
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "pyQ" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -55031,13 +55072,16 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 4
 	},
-/turf/open/floor/iron/solarpanel/airless,
+/turf/open/floor/iron/solarpanel/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "pAK" = (
 /obj/machinery/newscaster/directional/west,
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/smooth_large,
 /area/station/hallway/secondary/entry)
+"pAM" = (
+/turf/open/floor/plating/outpost,
+/area/station/science/research/abandoned)
 "pAN" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -55098,7 +55142,7 @@
 /obj/effect/turf_decal/tile/blue{
 	dir = 4
 	},
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "pBM" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -55394,7 +55438,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 1
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/ruin/space/has_grav)
 "pFk" = (
 /obj/machinery/atmospherics/pipe/smart/simple/dark/visible,
@@ -55439,9 +55483,7 @@
 /obj/structure/broken_flooring/pile/always_floorplane/directional/west,
 /obj/machinery/shower/directional/south,
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "pGu" = (
 /obj/machinery/vending/wardrobe/medi_wardrobe,
@@ -55461,6 +55503,12 @@
 	},
 /turf/open/floor/iron/dark,
 /area/station/command/heads_quarters/rd)
+"pGL" = (
+/obj/effect/turf_decal/weather/dirt{
+	dir = 8
+	},
+/turf/open/floor/wood/outpost,
+/area/icemoon/underground/explored)
 "pGT" = (
 /obj/machinery/power/terminal{
 	dir = 8
@@ -55641,7 +55689,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 9
 	},
-/turf/open/floor/iron/solarpanel/airless,
+/turf/open/floor/iron/solarpanel/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "pLh" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -55663,7 +55711,7 @@
 "pLx" = (
 /obj/structure/window/reinforced/spawner/directional/north,
 /obj/machinery/computer/terminal/sulaco/map,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "pLA" = (
 /obj/effect/turf_decal/siding/dark{
@@ -56026,7 +56074,7 @@
 /area/station/science/circuits)
 "pPT" = (
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "pQb" = (
 /obj/machinery/porta_turret/syndicate{
@@ -56049,7 +56097,7 @@
 /obj/structure/chair/sofa/bench/left{
 	dir = 1
 	},
-/turf/open/floor/iron/dark,
+/turf/open/floor/iron/dark/outpost,
 /area/station/ai/satellite/exterior)
 "pQf" = (
 /obj/machinery/computer/station_alert{
@@ -56164,7 +56212,7 @@
 /obj/effect/spawner/random/maintenance,
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/structure/railing,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "pSu" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -56354,7 +56402,7 @@
 /turf/open/floor/iron/dark,
 /area/station/security/range)
 "pVi" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/command/heads_quarters/captain)
 "pVk" = (
 /obj/structure/table/reinforced/plastitaniumglass,
@@ -56411,7 +56459,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 10
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "pVN" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -56539,7 +56587,7 @@
 	dir = 10
 	},
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/atmos/storage)
 "pXd" = (
 /obj/effect/turf_decal/tile/dark_green/anticorner{
@@ -56686,6 +56734,12 @@
 	},
 /turf/open/floor/iron/white,
 /area/icemoon/surface/outdoors/nospawn)
+"pZx" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/obj/structure/cable,
+/obj/effect/decal/cleanable/glass,
+/turf/open/floor/plating/outpost,
+/area/mine/abandoned)
 "pZy" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/lattice/catwalk,
@@ -56760,7 +56814,7 @@
 	dir = 1
 	},
 /obj/structure/cable,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "qaA" = (
 /turf/open/floor/iron/smooth,
@@ -57048,7 +57102,7 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "qed" = (
 /obj/machinery/wall_healer/directional/north,
@@ -57146,7 +57200,7 @@
 /obj/docking_port/stationary/mining_home{
 	dir = 4
 	},
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "qfh" = (
 /obj/structure/sign/poster/random/directional/north,
@@ -57232,7 +57286,7 @@
 /turf/open/floor/plating,
 /area/station/maintenance/radshelter/service)
 "qgn" = (
-/turf/open/floor/iron/tgmcemblem{
+/turf/open/floor/iron/tgmcemblem/outpost{
 	dir = 6
 	},
 /area/icemoon/underground/explored)
@@ -57332,7 +57386,7 @@
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4
 	},
-/turf/open/floor/iron/smooth_corner{
+/turf/open/floor/iron/smooth_corner/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -57386,7 +57440,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 1
 	},
-/turf/open/floor/iron/solarpanel/airless,
+/turf/open/floor/iron/solarpanel/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "qiq" = (
 /obj/structure/cable,
@@ -57533,9 +57587,7 @@
 /obj/effect/mapping_helpers/broken_floor,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /mob/living/basic/living_floor,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "qkt" = (
 /obj/item/storage/pill_bottle/epinephrine{
@@ -57855,7 +57907,7 @@
 /obj/structure/window/reinforced,
 /obj/structure/sign/warning/secure_area/directional/west,
 /obj/machinery/light/directional/west,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "qpO" = (
 /obj/effect/turf_decal/tile/dark_red{
@@ -57890,7 +57942,7 @@
 /turf/closed/wall/r_wall,
 /area/station/security/holding_cell)
 "qqq" = (
-/turf/open/floor/iron/tgmcemblem{
+/turf/open/floor/iron/tgmcemblem/outpost{
 	dir = 9
 	},
 /area/icemoon/underground/explored)
@@ -57923,7 +57975,7 @@
 /area/ruin/space/has_grav)
 "qrj" = (
 /obj/effect/mob_spawn/corpse/human/assistant,
-/turf/open/floor/carpet/donk,
+/turf/open/floor/carpet/donk/outpost,
 /area/ruin/space/has_grav)
 "qrn" = (
 /obj/machinery/atmospherics/pipe/smart/simple/yellow/visible,
@@ -58281,6 +58333,7 @@
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 5
 	},
+/obj/structure/fans/tiny,
 /turf/open/floor/plating,
 /area/station/security/mechbay)
 "qxI" = (
@@ -58337,7 +58390,7 @@
 /area/station/cargo/lobby)
 "qyq" = (
 /obj/effect/decal/cleanable/ash,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "qyD" = (
 /obj/effect/decal/cleanable/dirt,
@@ -58362,7 +58415,7 @@
 "qzj" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "qzl" = (
 /obj/effect/turf_decal/trimline/dark_red/filled/line{
@@ -58542,7 +58595,7 @@
 /obj/effect/turf_decal/tile/blue{
 	dir = 4
 	},
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "qBA" = (
 /obj/machinery/door/airlock/research{
@@ -58659,7 +58712,7 @@
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 8
 	},
 /area/icemoon/underground/explored)
@@ -58671,7 +58724,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/lattice/catwalk,
 /obj/structure/cable,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "qDG" = (
 /obj/effect/spawner/structure/window/reinforced,
@@ -58911,7 +58964,7 @@
 /obj/structure/lattice/catwalk,
 /obj/machinery/light/small/red/dim/directional/east,
 /obj/machinery/light_switch/directional/west,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "qIq" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -59004,9 +59057,7 @@
 /area/station/command/heads_quarters/hop)
 "qJr" = (
 /obj/effect/decal/cleanable/cobweb/cobweb2,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "qJA" = (
 /obj/machinery/power/apc/auto_name/directional/south,
@@ -59099,7 +59150,7 @@
 "qKO" = (
 /obj/machinery/shower/directional/south,
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "qKU" = (
 /obj/structure/table,
@@ -59199,7 +59250,7 @@
 "qLR" = (
 /obj/structure/cable,
 /obj/structure/sign/poster/official/moth_hardhat/directional/west,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/main)
 "qLV" = (
 /obj/machinery/door/airlock/atmos{
@@ -59217,7 +59268,7 @@
 	},
 /obj/structure/barricade/wooden/crude/snow,
 /obj/effect/mapping_helpers/damaged_window,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "qMc" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
@@ -59239,6 +59290,9 @@
 	},
 /turf/open/floor/iron/dark,
 /area/station/command/gateway)
+"qMh" = (
+/turf/open/floor/plating/outpost,
+/area/station/command/corporate_dock)
 "qMn" = (
 /obj/machinery/door/window/brigdoor/right/directional/east{
 	name = "Tertiary AI Core Access";
@@ -59311,9 +59365,7 @@
 /area/station/security/tram)
 "qNu" = (
 /mob/living/basic/living_floor,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "qNw" = (
 /obj/structure/table,
@@ -59584,7 +59636,7 @@
 "qRb" = (
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "qRs" = (
 /obj/structure/cable/multilayer/multiz,
@@ -59708,7 +59760,7 @@
 /obj/effect/decal/remains/human{
 	pixel_y = 6
 	},
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "qSO" = (
 /obj/machinery/atmospherics/components/unary/portables_connector/visible{
@@ -59775,7 +59827,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/lattice/catwalk,
 /obj/effect/spawner/random/maintenance,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "qTq" = (
 /obj/effect/turf_decal/tile/neutral/fourcorners,
@@ -59910,7 +59962,7 @@
 	dir = 4
 	},
 /obj/structure/chair/sofa/bench/left,
-/turf/open/floor/iron/dark,
+/turf/open/floor/iron/dark/outpost,
 /area/station/ai/satellite/exterior)
 "qVj" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/visible,
@@ -60057,7 +60109,7 @@
 /obj/effect/turf_decal/tile/blue{
 	dir = 4
 	},
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "qXQ" = (
 /turf/closed/wall/rust,
@@ -60623,9 +60675,7 @@
 /obj/structure/mirror/broken/directional/west,
 /obj/structure/sink/kitchen/directional/east,
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "rgk" = (
 /obj/structure/disposalpipe/segment,
@@ -61368,7 +61418,7 @@
 /obj/machinery/atmospherics/components/unary/vent_scrubber/layer2{
 	dir = 4
 	},
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "rrU" = (
 /obj/structure/table,
@@ -61937,7 +61987,7 @@
 /area/station/medical/abandoned)
 "rBn" = (
 /obj/machinery/vending/games,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "rBr" = (
 /obj/effect/decal/cleanable/dirt,
@@ -62075,7 +62125,7 @@
 /obj/effect/decal/cleanable/glass,
 /obj/structure/barricade/wooden/snowed,
 /obj/effect/turf_decal/weather/snow/corner,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/command/corporate_dock)
 "rCU" = (
 /obj/structure/table,
@@ -62336,7 +62386,7 @@
 /obj/effect/decal/cleanable/generic,
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "rHD" = (
 /obj/structure/chair/plastic{
@@ -62381,7 +62431,7 @@
 	},
 /obj/machinery/portable_atmospherics/scrubber,
 /obj/structure/window/reinforced,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "rIx" = (
 /obj/structure/table/wood/poker,
@@ -62702,7 +62752,7 @@
 "rMN" = (
 /obj/machinery/firealarm/directional/north,
 /obj/machinery/space_heater,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "rMY" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -62937,7 +62987,7 @@
 "rQN" = (
 /obj/effect/spawner/random/mod/maint,
 /obj/structure/railing,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "rQS" = (
 /obj/effect/decal/cleanable/blood/tracks{
@@ -62967,7 +63017,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/effect/decal/cleanable/glass,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "rRh" = (
 /obj/effect/turf_decal/tile/blue/half/contrasted{
@@ -63036,7 +63086,7 @@
 /area/station/security/tram)
 "rSN" = (
 /obj/effect/decal/cleanable/dirt,
-/turf/open/misc/dirt/outpost,
+/turf/open/misc/dirt,
 /area/station/service/hydroponics/garden)
 "rSR" = (
 /obj/effect/spawner/random/maintenance/no_decals,
@@ -63052,7 +63102,7 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "rTb" = (
 /obj/structure/table/glass,
@@ -63130,7 +63180,7 @@
 "rUp" = (
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 8
 	},
 /area/icemoon/underground/explored)
@@ -63326,7 +63376,7 @@
 "rXj" = (
 /obj/structure/cable,
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/atmos/storage)
 "rXl" = (
 /obj/structure/cable,
@@ -63456,7 +63506,7 @@
 /obj/effect/decal/cleanable/fuel_pool,
 /obj/effect/decal/cleanable/plasma,
 /obj/effect/decal/cleanable/plasma,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "rZa" = (
 /obj/effect/turf_decal/weather/dirt{
@@ -63885,7 +63935,7 @@
 /obj/item/card/id/away{
 	name = "Commander Vincent North"
 	},
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "sfW" = (
 /obj/structure/railing{
@@ -63893,7 +63943,7 @@
 	},
 /obj/effect/turf_decal/sand/plating/volcanic,
 /obj/structure/table/reinforced/plastitaniumglass,
-/turf/open/floor/plating/lavaland_atmos,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "sgg" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
@@ -64025,8 +64075,8 @@
 /obj/effect/decal/cleanable/ash,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/visible/layer2,
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
-/area/space)
+/turf/open/floor/plating/outpost,
+/area/icemoon/surface/outdoors/nospawn)
 "shD" = (
 /obj/effect/spawner/structure/window/reinforced,
 /turf/open/floor/plating,
@@ -64494,7 +64544,7 @@
 	dir = 5
 	},
 /obj/effect/decal/cleanable/plasma,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "snY" = (
 /obj/effect/spawner/structure/window/ice,
@@ -64881,7 +64931,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "ssW" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -64936,6 +64986,10 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/smooth_large,
 /area/station/service/hydroponics)
+"sty" = (
+/obj/structure/fans/tiny,
+/turf/open/floor/iron/dark,
+/area/station/security/execution/education)
 "stA" = (
 /obj/structure/window/spawner/directional/north,
 /obj/effect/turf_decal/siding/thinplating_new{
@@ -65206,7 +65260,7 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "sxw" = (
 /obj/structure/broken_flooring/singular/directional/west,
@@ -65347,7 +65401,7 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/item/banner/cargo/mundane,
 /obj/structure/cable,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/mine/abandoned)
 "szw" = (
 /obj/effect/landmark/start/clown,
@@ -65386,7 +65440,7 @@
 /area/icemoon/underground/explored)
 "szT" = (
 /obj/structure/table,
-/turf/open/floor/iron/dark,
+/turf/open/floor/iron/dark/outpost,
 /area/station/ai/satellite/exterior)
 "szX" = (
 /turf/open/floor/iron/smooth_edge{
@@ -65417,7 +65471,7 @@
 	dir = 1
 	},
 /obj/effect/turf_decal/weather/dirt,
-/turf/open/floor/iron/dark/textured_edge/airless,
+/turf/open/floor/iron/dark/textured_edge/outpost,
 /area/icemoon/underground/explored)
 "sAI" = (
 /obj/effect/decal/cleanable/glass,
@@ -65564,7 +65618,7 @@
 /turf/open/floor/iron/smooth,
 /area/station/engineering/atmos)
 "sDf" = (
-/turf/open/floor/catwalk_floor/titanium,
+/turf/open/floor/catwalk_floor/titanium/outpost,
 /area/station/tcommsat/server/upper)
 "sDi" = (
 /obj/structure/cable,
@@ -65588,6 +65642,9 @@
 /obj/effect/decal/cleanable/dirt/dust,
 /turf/open/floor/iron/smooth,
 /area/station/cargo/warehouse)
+"sDF" = (
+/turf/open/floor/iron/smooth_large/outpost,
+/area/station/cargo/miningoffice)
 "sDK" = (
 /obj/structure/fence/corner{
 	dir = 9
@@ -65650,7 +65707,7 @@
 "sEO" = (
 /obj/effect/decal/cleanable/plasma,
 /obj/effect/decal/cleanable/plasma,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "sES" = (
 /obj/structure/cable/multilayer/multiz,
@@ -65821,6 +65878,11 @@
 /obj/effect/turf_decal/weather/snow,
 /turf/open/floor/plating/snowed/outpost,
 /area/station/cargo)
+"sHp" = (
+/obj/structure/table,
+/obj/effect/spawner/random/maintenance,
+/turf/open/floor/plating/outpost,
+/area/mine/abandoned)
 "sHy" = (
 /obj/structure/table/wood,
 /obj/item/folder,
@@ -65861,7 +65923,7 @@
 	pixel_x = 1;
 	pixel_y = -7
 	},
-/turf/open/floor/catwalk_floor/titanium,
+/turf/open/floor/catwalk_floor/titanium/outpost,
 /area/station/tcommsat/server)
 "sIn" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -65977,7 +66039,7 @@
 /turf/open/floor/iron/textured,
 /area/station/ai/satellite/atmos)
 "sKg" = (
-/turf/open/floor/iron/tgmcemblem/center{
+/turf/open/floor/iron/tgmcemblem/center/outpost{
 	dir = 8
 	},
 /area/icemoon/underground/explored)
@@ -66116,7 +66178,7 @@
 /area/station/tcommsat/server)
 "sMf" = (
 /obj/effect/mob_spawn/cockroach,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "sMh" = (
 /obj/effect/turf_decal/siding/dark_red/inner_corner{
@@ -66355,6 +66417,10 @@
 /obj/effect/turf_decal/stripes/corner,
 /turf/open/floor/iron/smooth,
 /area/station/cargo/miningoffice)
+"sPU" = (
+/obj/effect/spawner/random/structure/crate_abandoned,
+/turf/open/floor/iron/outpost,
+/area/station/command/corporate_dock)
 "sQb" = (
 /obj/structure/extinguisher_cabinet/directional/east,
 /obj/structure/table,
@@ -66578,7 +66644,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 5
 	},
-/turf/open/floor/plating/snowed/outpost,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "sSU" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -66592,7 +66658,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "sTj" = (
 /turf/open/floor/plating,
@@ -66632,7 +66698,7 @@
 "sTX" = (
 /obj/structure/broken_flooring/side,
 /obj/effect/decal/cleanable/glass,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/command/corporate_dock)
 "sUc" = (
 /obj/structure/disposalpipe/segment,
@@ -66863,7 +66929,7 @@
 /turf/open/floor/iron/dark,
 /area/station/ai/upload/foyer)
 "sWY" = (
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "sXa" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -67137,7 +67203,7 @@
 	network = list("ss13","rd","xeno");
 	c_tag = "Xenobiology Lab"
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "sZQ" = (
 /obj/structure/cable,
@@ -67458,7 +67524,7 @@
 /area/station/cargo/lobby)
 "teo" = (
 /obj/effect/spawner/random/vending/colavend,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "tet" = (
 /obj/structure/cable,
@@ -67484,7 +67550,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "teT" = (
 /obj/effect/spawner/random/engineering/material_cheap,
@@ -67549,7 +67615,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 5
 	},
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "tfR" = (
 /obj/structure/shipping_container/gas/nthi,
@@ -67668,7 +67734,7 @@
 /obj/effect/turf_decal/stripes/line{
 	dir = 1
 	},
-/turf/open/floor/plating/outpost,
+/turf/open/floor/plating,
 /area/station/science/ordnance/testlab)
 "thU" = (
 /obj/machinery/light/directional/west,
@@ -67821,6 +67887,9 @@
 /obj/structure/chair/office/light,
 /turf/open/floor/iron/smooth,
 /area/station/command/heads_quarters/rd)
+"tkl" = (
+/turf/open/openspace,
+/area/icemoon/surface/outdoors/nospawn)
 "tku" = (
 /obj/machinery/camera/directional/north{
 	network = list("ss13","rd","xeno");
@@ -67864,7 +67933,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/lattice/catwalk,
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "tkU" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -67975,6 +68044,10 @@
 /obj/effect/spawner/random/maintenance,
 /turf/open/floor/iron,
 /area/station/engineering/hallway)
+"tmS" = (
+/obj/effect/spawner/random/structure/furniture_parts,
+/turf/open/floor/iron/outpost,
+/area/station/command/corporate_dock)
 "tmW" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -67987,7 +68060,7 @@
 "tmY" = (
 /obj/effect/decal/cleanable/glass,
 /obj/effect/spawner/random/structure/furniture_parts,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/command/corporate_dock)
 "tnc" = (
 /obj/effect/spawner/random/engineering/tracking_beacon,
@@ -68034,7 +68107,7 @@
 /obj/effect/decal/cleanable/glass,
 /obj/structure/grille/broken,
 /obj/structure/barricade/wooden/snowed,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "tok" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -68332,7 +68405,7 @@
 "ttn" = (
 /obj/structure/ore_box,
 /obj/structure/railing,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "ttp" = (
 /turf/closed/wall/r_wall,
@@ -68347,7 +68420,7 @@
 /obj/structure/cable,
 /obj/structure/lattice/catwalk,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/orange/hidden,
-/turf/open/floor/plating,
+/turf/open/openspace,
 /area/station/engineering/main)
 "ttD" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -68496,7 +68569,7 @@
 "tvF" = (
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/structure/frame/machine,
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "tvK" = (
 /obj/machinery/atmospherics/pipe/layer_manifold/cyan/visible{
@@ -68651,7 +68724,7 @@
 "txE" = (
 /obj/structure/broken_flooring/side/directional/west,
 /obj/effect/spawner/random/structure/crate_abandoned,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "txM" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -68723,7 +68796,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 1
 	},
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "tyr" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -69450,7 +69523,7 @@
 /turf/open/floor/iron/terracotta,
 /area/station/service/kitchen/diner)
 "tJN" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/security/checkpoint/engineering)
 "tJQ" = (
 /obj/structure/flora/bush/fullgrass/style_random,
@@ -69590,7 +69663,7 @@
 /obj/structure/chair/office{
 	dir = 8
 	},
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "tLK" = (
 /obj/structure/table/wood,
@@ -69696,7 +69769,7 @@
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4
 	},
-/turf/open/floor/mineral/plastitanium/pod/light,
+/turf/open/floor/mineral/plastitanium/pod/light/outpost,
 /area/icemoon/underground/explored)
 "tNi" = (
 /obj/structure/cable,
@@ -69727,7 +69800,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 1
 	},
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "tNv" = (
 /obj/structure/chair/wood{
@@ -69858,7 +69931,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 1
 	},
-/turf/open/floor/iron/dark/textured_corner/airless{
+/turf/open/floor/iron/dark/textured_corner/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -69869,9 +69942,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 8
 	},
-/turf/open/floor/iron/dark/textured_corner/airless{
-	dir = 8
-	},
+/turf/open/floor/iron/dark/textured_corner/outpost,
 /area/icemoon/underground/explored)
 "tQq" = (
 /obj/machinery/door/poddoor/preopen{
@@ -70259,7 +70330,7 @@
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/structure/frame/machine/secured,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "tWf" = (
 /obj/effect/turf_decal/siding/yellow{
@@ -70312,7 +70383,7 @@
 "tWB" = (
 /obj/structure/ladder,
 /obj/structure/lattice/catwalk,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/command)
 "tWM" = (
 /obj/structure/chair/comfy/brown{
@@ -70451,7 +70522,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/lattice/catwalk,
 /obj/machinery/light/small/red/dim/directional/east,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "tXC" = (
 /obj/machinery/button/door/directional/west{
@@ -70866,7 +70937,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "udN" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/general/hidden,
@@ -70912,7 +70983,7 @@
 /area/station/engineering/atmos)
 "ueC" = (
 /obj/structure/cable,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "ueJ" = (
 /obj/machinery/door/window/left/directional/north{
@@ -70979,9 +71050,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/lattice/catwalk,
 /obj/structure/cable,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "ufs" = (
 /turf/closed/wall/r_wall,
@@ -71096,7 +71165,7 @@
 /turf/open/floor/plating/outpost,
 /area/station/science/ordnance/bomb)
 "ugE" = (
-/turf/open/floor/carpet/donk,
+/turf/open/floor/carpet/donk/outpost,
 /area/ruin/space/has_grav)
 "ugF" = (
 /obj/machinery/door/firedoor,
@@ -71305,7 +71374,7 @@
 /obj/effect/mapping_helpers/broken_floor,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "uiX" = (
 /obj/machinery/door/airlock/mining{
@@ -71633,9 +71702,7 @@
 /turf/open/floor/iron,
 /area/mine/abandoned)
 "unf" = (
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "unn" = (
 /obj/structure/table/reinforced/plasmarglass,
@@ -71706,7 +71773,7 @@
 	},
 /obj/item/clothing/under/rank/centcom/commander,
 /obj/machinery/light/small/red/dim/directional/south,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "uoF" = (
 /obj/structure/lattice,
@@ -71831,7 +71898,7 @@
 /obj/machinery/door/poddoor/shutters/preopen{
 	dir = 4
 	},
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 4
 	},
 /area/icemoon/underground/explored)
@@ -71893,7 +71960,7 @@
 /area/station/security/prison/mess)
 "urL" = (
 /obj/machinery/vending/snack/orange,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "urZ" = (
 /obj/effect/turf_decal/weather/snow/corner,
@@ -72104,7 +72171,7 @@
 /turf/open/floor/iron,
 /area/station/security/range)
 "uuE" = (
-/turf/open/misc/dirt/outpost,
+/turf/open/misc/dirt,
 /area/station/service/hydroponics/garden)
 "uuL" = (
 /obj/structure/disposalpipe/segment{
@@ -72156,7 +72223,7 @@
 /area/station/service/bar/backroom)
 "uvM" = (
 /obj/structure/table/reinforced,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "uvO" = (
 /obj/effect/mapping_helpers/burnt_floor,
@@ -72234,7 +72301,7 @@
 /area/station/engineering/hallway)
 "uxz" = (
 /obj/effect/turf_decal/weather/dirt,
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -72590,7 +72657,7 @@
 /area/station/security/checkpoint/supply)
 "uCm" = (
 /obj/structure/fluff/minepost,
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "uCo" = (
 /obj/structure/window/reinforced/tinted/spawner/directional/west,
@@ -72700,7 +72767,7 @@
 /obj/effect/turf_decal/sand/plating/volcanic,
 /obj/structure/table/reinforced/plastitaniumglass,
 /obj/item/binoculars,
-/turf/open/floor/plating/lavaland_atmos,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "uEg" = (
 /obj/effect/turf_decal/stripes/line{
@@ -72755,9 +72822,7 @@
 /area/ruin/comms_agent)
 "uFh" = (
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "uFi" = (
 /obj/effect/turf_decal/weather/dirt{
@@ -72794,7 +72859,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/lattice/catwalk,
 /obj/machinery/light_switch/directional/east,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/cargo/miningoffice)
 "uFK" = (
 /obj/machinery/light/floor,
@@ -72971,6 +73036,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/open/floor/plating,
 /area/station/cargo/drone_bay)
 "uIR" = (
@@ -73082,7 +73148,7 @@
 	dir = 1;
 	pixel_y = -7
 	},
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "uKj" = (
 /obj/effect/landmark/start/depsec,
@@ -73090,7 +73156,7 @@
 /area/station/security/checkpoint/arrivals)
 "uKp" = (
 /obj/structure/frame/machine,
-/turf/open/floor/iron/smooth_edge{
+/turf/open/floor/iron/smooth_edge/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -73175,7 +73241,7 @@
 "uLq" = (
 /obj/structure/lattice/catwalk,
 /obj/structure/cable,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "uLz" = (
 /obj/effect/turf_decal/stripes,
@@ -73300,9 +73366,7 @@
 "uNt" = (
 /obj/structure/cable,
 /obj/machinery/light/small/red/dim/directional/west,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "uNu" = (
 /obj/machinery/light_switch/directional/south,
@@ -73315,7 +73379,7 @@
 /obj/structure/chair/plastic{
 	dir = 1
 	},
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "uNO" = (
 /obj/effect/spawner/random/engineering/tracking_beacon,
@@ -73400,7 +73464,7 @@
 	pixel_x = -3;
 	pixel_y = 2
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "uOL" = (
 /obj/machinery/light/directional/north,
@@ -73523,7 +73587,7 @@
 /obj/structure/railing,
 /obj/effect/turf_decal/sand/plating/volcanic,
 /obj/structure/marker_beacon/burgundy,
-/turf/open/floor/plating/lavaland_atmos,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "uQC" = (
 /obj/effect/turf_decal/siding/dark_red/corner{
@@ -73538,7 +73602,7 @@
 /turf/open/floor/iron/dark,
 /area/station/security/armory/upper)
 "uQG" = (
-/turf/open/floor/iron/tgmcemblem{
+/turf/open/floor/iron/tgmcemblem/outpost{
 	dir = 8
 	},
 /area/icemoon/underground/explored)
@@ -73716,7 +73780,7 @@
 /area/station/commons/dorms/room1)
 "uSy" = (
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/iron/smooth_corner{
+/turf/open/floor/iron/smooth_corner/outpost{
 	dir = 4
 	},
 /area/icemoon/underground/explored)
@@ -74047,7 +74111,7 @@
 /turf/open/floor/iron/smooth_large,
 /area/station/cargo/storage)
 "uWW" = (
-/turf/open/floor/catwalk_floor/titanium,
+/turf/open/floor/catwalk_floor/titanium/outpost,
 /area/station/tcommsat/server)
 "uXb" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
@@ -74290,7 +74354,7 @@
 /area/icemoon/surface/outdoors/nospawn)
 "uZM" = (
 /obj/structure/lattice,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/engineering/main)
 "uZN" = (
 /obj/effect/spawner/structure/window/ice,
@@ -74472,7 +74536,7 @@
 /obj/machinery/computer/camera_advanced/abductor{
 	team_number = 3
 	},
-/turf/open/floor/plating/abductor,
+/turf/open/floor/plating/abductor/outpost,
 /area/station/science/research/abandoned)
 "vdF" = (
 /obj/structure/table,
@@ -74639,9 +74703,7 @@
 "vfC" = (
 /obj/effect/spawner/random/maintenance,
 /obj/machinery/atmospherics/components/unary/vent_scrubber/layer2,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "vfG" = (
 /obj/item/cigbutt{
@@ -75320,7 +75382,7 @@
 /obj/structure/table/reinforced,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /obj/item/flashlight/flare,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "vnR" = (
 /obj/effect/spawner/structure/window/reinforced,
@@ -75501,7 +75563,7 @@
 /obj/effect/turf_decal/siding/wideplating/dark{
 	dir = 8
 	},
-/turf/open/floor/iron/dark/textured_edge/airless{
+/turf/open/floor/iron/dark/textured_edge/outpost{
 	dir = 8
 	},
 /area/icemoon/underground/explored)
@@ -75699,13 +75761,13 @@
 /turf/open/floor/iron/smooth,
 /area/ruin/space/has_grav)
 "vtq" = (
-/turf/open/floor/iron/tgmcemblem{
+/turf/open/floor/iron/tgmcemblem/outpost{
 	dir = 10
 	},
 /area/icemoon/underground/explored)
 "vtL" = (
 /obj/machinery/light/directional/south,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/engineering/main)
 "vtN" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/general/visible,
@@ -75852,9 +75914,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/cyan/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "vwL" = (
 /obj/structure/disposalpipe/segment{
@@ -75906,7 +75966,7 @@
 /obj/structure/fans/tiny,
 /obj/effect/mapping_helpers/airlock/cyclelink_helper,
 /obj/effect/turf_decal/sand/plating/volcanic,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/ruin/comms_agent)
 "vxq" = (
 /obj/effect/turf_decal/siding/dark_red/end,
@@ -76407,7 +76467,7 @@
 /turf/open/floor/mineral/plastitanium/pod/dark,
 /area/station/commons/dorms/room1)
 "vFV" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/ai/satellite/hallway)
 "vFY" = (
 /obj/structure/lattice,
@@ -76587,12 +76647,13 @@
 /turf/open/lava/plasma/outpost,
 /area/ruin/space/has_grav)
 "vHZ" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/maintenance/radshelter/sci)
 "vIa" = (
 /obj/effect/turf_decal/siding/thinplating_new/dark{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/open/floor/plating,
 /area/station/security/mechbay)
 "vId" = (
@@ -76659,7 +76720,7 @@
 /area/station/cargo/warehouse)
 "vII" = (
 /obj/structure/marker_beacon/burgundy,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "vIU" = (
 /obj/structure/chair,
@@ -76762,7 +76823,7 @@
 /obj/effect/turf_decal/tile/blue{
 	dir = 4
 	},
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "vJZ" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
@@ -76835,12 +76896,12 @@
 	pixel_x = -1;
 	pixel_y = -7
 	},
-/turf/open/floor/catwalk_floor/titanium,
+/turf/open/floor/catwalk_floor/titanium/outpost,
 /area/station/tcommsat/server)
 "vLe" = (
 /obj/machinery/firealarm/directional/west,
 /obj/structure/cable,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/main)
 "vLj" = (
 /obj/effect/turf_decal/weather/snow/corner,
@@ -76913,7 +76974,7 @@
 "vLP" = (
 /obj/machinery/space_heater,
 /obj/structure/railing,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "vLQ" = (
 /obj/effect/turf_decal/weather/snow/corner{
@@ -77424,7 +77485,7 @@
 "vTd" = (
 /obj/structure/fluff/empty_cryostasis_sleeper,
 /obj/machinery/light/small/red/dim/directional/west,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "vTk" = (
 /obj/structure/cable,
@@ -77589,7 +77650,7 @@
 /turf/open/floor/iron/dark,
 /area/station/science/lab)
 "vVd" = (
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/ai/satellite/uppernorth)
 "vVf" = (
 /obj/effect/turf_decal/siding/wideplating/dark{
@@ -77601,7 +77662,7 @@
 /obj/effect/turf_decal/weather/dirt{
 	dir = 1
 	},
-/turf/open/floor/iron/dark/textured_edge/airless{
+/turf/open/floor/iron/dark/textured_edge/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -77651,7 +77712,7 @@
 "vVH" = (
 /obj/effect/decal/cleanable/dirt/dust,
 /obj/effect/landmark/start/botanist,
-/turf/open/misc/dirt/outpost,
+/turf/open/misc/dirt,
 /area/station/service/hydroponics/garden)
 "vVR" = (
 /obj/structure/cable,
@@ -77999,7 +78060,7 @@
 /obj/structure/window/reinforced{
 	dir = 8
 	},
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "waH" = (
 /obj/effect/spawner/structure/window/reinforced,
@@ -78254,7 +78315,7 @@
 	dir = 8
 	},
 /obj/machinery/light/small/red/dim/directional/south,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "wfl" = (
 /obj/effect/turf_decal/siding/dark_blue,
@@ -78317,7 +78378,7 @@
 /obj/effect/turf_decal/tile/blue{
 	dir = 4
 	},
-/turf/open/floor/iron/white/airless,
+/turf/open/floor/iron/white,
 /area/ruin/space/has_grav)
 "wfY" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -78745,7 +78806,7 @@
 /obj/item/food/donkpocket,
 /obj/item/food/donkpocket,
 /obj/item/food/donkpocket,
-/turf/open/floor/carpet/donk,
+/turf/open/floor/carpet/donk/outpost,
 /area/ruin/space/has_grav)
 "wkO" = (
 /obj/structure/chair{
@@ -78851,9 +78912,7 @@
 /area/station/engineering/supermatter/waste)
 "wmb" = (
 /obj/structure/cable,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "wmi" = (
 /obj/machinery/duct,
@@ -78953,7 +79012,7 @@
 /area/station/ai/upload/foyer)
 "wnw" = (
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "wny" = (
 /obj/effect/decal/cleanable/dirt,
@@ -79397,7 +79456,7 @@
 /obj/item/card/id/away{
 	name = "Seargent N. Perry"
 	},
-/turf/open/floor/plating/abductor,
+/turf/open/floor/plating/abductor/outpost,
 /area/station/science/research/abandoned)
 "wui" = (
 /obj/item/toy/figure/ian{
@@ -79553,7 +79612,7 @@
 "wwB" = (
 /obj/effect/mapping_helpers/burnt_floor,
 /obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/icemoon/underground/explored)
 "wwV" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -79570,7 +79629,7 @@
 "wxl" = (
 /obj/structure/broken_flooring/plating/directional/north,
 /obj/effect/mapping_helpers/broken_floor,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "wxr" = (
 /obj/structure/closet/secure_closet/atmospherics,
@@ -79876,7 +79935,7 @@
 "wBK" = (
 /obj/effect/decal/cleanable/fuel_pool,
 /obj/effect/decal/cleanable/plasma,
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "wBQ" = (
 /obj/structure/cable,
@@ -80535,7 +80594,7 @@
 	},
 /obj/structure/lattice/catwalk,
 /obj/structure/railing/corner,
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "wKD" = (
 /turf/open/floor/carpet/black,
@@ -80636,7 +80695,7 @@
 /area/station/hallway/secondary/entry)
 "wMl" = (
 /obj/effect/spawner/random/structure/tank_holder,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "wMm" = (
 /obj/effect/turf_decal/tile/dark_blue/opposingcorners,
@@ -81081,7 +81140,7 @@
 "wRW" = (
 /obj/structure/table/wood,
 /obj/effect/spawner/random/decoration/glowstick/on,
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "wSx" = (
 /obj/machinery/airalarm/directional/north,
@@ -81312,7 +81371,7 @@
 	dir = 10
 	},
 /obj/machinery/light/floor,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/ai/upload/chamber)
 "wVS" = (
 /obj/structure/table,
@@ -81418,10 +81477,10 @@
 	pixel_x = 1;
 	pixel_y = -7
 	},
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "wYq" = (
-/turf/open/floor/iron/tgmcemblem{
+/turf/open/floor/iron/tgmcemblem/outpost{
 	dir = 1
 	},
 /area/icemoon/underground/explored)
@@ -81849,7 +81908,7 @@
 /area/station/science/cytology)
 "xdN" = (
 /obj/machinery/jukebox,
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "xdQ" = (
 /obj/structure/table/reinforced,
@@ -82064,7 +82123,7 @@
 	dir = 1
 	},
 /obj/effect/decal/cleanable/rubble,
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "xhg" = (
 /obj/machinery/light/dim/directional/north,
@@ -82090,7 +82149,7 @@
 /obj/structure/chair/plastic{
 	dir = 1
 	},
-/turf/open/floor/wood/cold,
+/turf/open/floor/wood/outpost,
 /area/icemoon/underground/explored)
 "xhx" = (
 /obj/effect/turf_decal/weather/snow/corner,
@@ -82256,7 +82315,7 @@
 /obj/structure/sign/warning/secure_area/directional/west,
 /obj/machinery/portable_atmospherics/pump,
 /obj/machinery/light/directional/west,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "xkl" = (
 /obj/structure/sign/departments/science/directional/west,
@@ -82377,7 +82436,7 @@
 "xlt" = (
 /obj/structure/table/reinforced,
 /obj/effect/spawner/random/medical/medkit,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "xlu" = (
 /obj/effect/turf_decal/tile/dark_green/half{
@@ -82561,7 +82620,7 @@
 /turf/open/floor/iron/smooth,
 /area/ruin/space/has_grav)
 "xpg" = (
-/turf/open/floor/iron/tgmcemblem{
+/turf/open/floor/iron/tgmcemblem/outpost{
 	dir = 4
 	},
 /area/icemoon/underground/explored)
@@ -83364,7 +83423,7 @@
 /obj/item/card/id/away{
 	name = "Private Giles Westley"
 	},
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "xBb" = (
 /obj/machinery/door/airlock/wood{
@@ -83480,7 +83539,7 @@
 /area/station/maintenance/radshelter)
 "xDA" = (
 /obj/effect/decal/cleanable/cobweb,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/science/research/abandoned)
 "xDG" = (
 /obj/machinery/light/small/directional/south,
@@ -83523,6 +83582,10 @@
 	},
 /turf/open/floor/iron/dark,
 /area/ruin/comms_agent)
+"xEb" = (
+/obj/effect/decal/cleanable/dirt/dust,
+/turf/open/floor/iron/smooth/outpost,
+/area/station/engineering/main)
 "xEd" = (
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 4
@@ -83600,7 +83663,7 @@
 	dir = 1
 	},
 /obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/atmos/storage)
 "xFE" = (
 /obj/structure/window/reinforced/spawner/directional/west,
@@ -83714,7 +83777,7 @@
 /turf/open/floor/iron/dark,
 /area/station/ai/satellite/uppernorth)
 "xGz" = (
-/turf/open/floor/iron/tgmcemblem{
+/turf/open/floor/iron/tgmcemblem/outpost{
 	dir = 5
 	},
 /area/icemoon/underground/explored)
@@ -83751,7 +83814,7 @@
 /obj/structure/railing/corner{
 	dir = 8
 	},
-/turf/open/openspace/icemoon/outpost,
+/turf/open/openspace,
 /area/station/cargo/miningdock)
 "xGR" = (
 /obj/machinery/door/firedoor,
@@ -84065,7 +84128,7 @@
 /area/ruin/space/has_grav)
 "xKz" = (
 /obj/structure/fluff/beach_umbrella/syndi,
-/turf/open/floor/carpet/donk,
+/turf/open/floor/carpet/donk/outpost,
 /area/ruin/space/has_grav)
 "xKG" = (
 /obj/machinery/space_heater,
@@ -84243,7 +84306,7 @@
 /area/station/science/lobby)
 "xNX" = (
 /obj/effect/decal/cleanable/dirt/dust,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "xOw" = (
 /obj/effect/turf_decal/lunar_sand,
@@ -84252,7 +84315,7 @@
 /area/station/cargo/miningdock)
 "xOE" = (
 /obj/structure/broken_flooring/pile/directional/west,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "xOK" = (
 /obj/structure/railing{
@@ -84272,6 +84335,10 @@
 /obj/structure/ladder,
 /turf/open/floor/plating/snowed/outpost,
 /area/icemoon/surface/outdoors/nospawn)
+"xOU" = (
+/obj/effect/spawner/random/structure/crate,
+/turf/open/floor/plating/outpost,
+/area/mine/abandoned)
 "xOZ" = (
 /obj/machinery/door/airlock/external,
 /obj/effect/mapping_helpers/airlock/access/all/command,
@@ -84367,9 +84434,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 1
 	},
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "xQV" = (
 /obj/machinery/atmospherics/components/binary/pump{
@@ -84381,7 +84446,7 @@
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 8
 	},
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "xRc" = (
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
@@ -84872,7 +84937,7 @@
 "xYH" = (
 /obj/machinery/incident_display/delam/directional/north,
 /obj/structure/cable,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/main)
 "xYK" = (
 /obj/structure/cable,
@@ -84960,13 +85025,11 @@
 /area/station/security/prison/workout)
 "xZV" = (
 /obj/effect/spawner/random/structure/crate,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "yaf" = (
 /obj/structure/fluff/empty_cryostasis_sleeper,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "yas" = (
 /obj/structure/table/glass,
@@ -85062,7 +85125,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/effect/decal/cleanable/glass,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/mine/abandoned)
 "ybp" = (
 /obj/effect/decal/cleanable/dirt/dust,
@@ -85088,7 +85151,7 @@
 /obj/structure/table/reinforced,
 /obj/effect/spawner/random/maintenance/no_decals,
 /obj/machinery/light/small/red/dim/directional/west,
-/turf/open/floor/iron,
+/turf/open/floor/iron/outpost,
 /area/station/science/research/abandoned)
 "ybH" = (
 /obj/structure/table,
@@ -85124,7 +85187,9 @@
 /turf/open/misc/asteroid/snow/outpost,
 /area/icemoon/underground/explored)
 "ybR" = (
-/turf/open/floor/iron/smooth_edge,
+/turf/open/floor/iron/smooth_edge/outpost{
+	dir = 2
+	},
 /area/icemoon/underground/explored)
 "ybY" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -85287,9 +85352,7 @@
 /area/station/engineering/supermatter/room)
 "yef" = (
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating/rust{
-	color = ss
-	},
+/turf/open/floor/plating/rust/outpost,
 /area/station/science/research/abandoned)
 "yej" = (
 /obj/machinery/atmospherics/components/binary/pump{
@@ -85341,11 +85404,11 @@
 "yeH" = (
 /obj/machinery/firealarm/directional/south,
 /obj/machinery/space_heater,
-/turf/open/floor/plating,
+/turf/open/floor/plating/outpost,
 /area/station/engineering/main)
 "yeK" = (
 /obj/machinery/vending/coffee,
-/turf/open/floor/iron/smooth_large,
+/turf/open/floor/iron/smooth_large/outpost,
 /area/station/cargo/miningoffice)
 "yeL" = (
 /obj/machinery/computer/accounting{
@@ -85544,7 +85607,7 @@
 /area/station/science/explab)
 "yiV" = (
 /obj/machinery/hydroponics/soil,
-/turf/open/misc/dirt/outpost,
+/turf/open/misc/dirt,
 /area/station/service/hydroponics/garden)
 "yjc" = (
 /obj/structure/cable,
@@ -85589,7 +85652,7 @@
 /obj/effect/turf_decal/weather/snow/corner{
 	dir = 10
 	},
-/turf/open/misc/dirt/jungle/wasteland,
+/turf/open/misc/dirt/jungle/wasteland/outpost,
 /area/icemoon/surface/outdoors/nospawn)
 "yjE" = (
 /turf/open/misc/asteroid/snow/outpost,
@@ -85682,7 +85745,7 @@
 /obj/structure/cable,
 /obj/structure/table,
 /obj/machinery/light_switch/directional/north,
-/turf/open/floor/iron/smooth,
+/turf/open/floor/iron/smooth/outpost,
 /area/station/engineering/atmos/storage)
 "ymi" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -113163,7 +113226,7 @@ gtJ
 lYE
 gtJ
 gtJ
-gtJ
+sty
 pQS
 pQS
 pQS
@@ -113420,7 +113483,7 @@ gtJ
 gtJ
 gtJ
 gtJ
-gtJ
+sty
 pQS
 pQS
 pQS
@@ -113677,7 +113740,7 @@ gtJ
 lYE
 gtJ
 gtJ
-gtJ
+sty
 pQS
 pQS
 pQS
@@ -125480,10 +125543,10 @@ jcv
 lCy
 xoE
 oJD
-qZu
-qZu
-qZu
-waq
+fUR
+fUR
+fUR
+cRN
 bMG
 pQS
 pQS
@@ -125737,7 +125800,7 @@ jcv
 lCy
 dmu
 peC
-cda
+mKZ
 msp
 qav
 gwA
@@ -125993,8 +126056,8 @@ eyP
 jec
 bMG
 odU
-pjF
-mhA
+xOU
+cOv
 szv
 nvx
 asx
@@ -126254,7 +126317,7 @@ osN
 jes
 mjx
 iWZ
-qWj
+sHp
 bMG
 pQS
 pQS
@@ -126767,8 +126830,8 @@ rlO
 olW
 dwA
 dyy
-kSY
-wZN
+pZx
+oAe
 hUV
 lJD
 fFK
@@ -127021,7 +127084,7 @@ wUa
 wUa
 nWG
 xGs
-npe
+bqh
 mKd
 rTa
 ybh
@@ -127281,7 +127344,7 @@ xGs
 odZ
 kYl
 rHp
-mfv
+nRW
 aeS
 bMG
 bMG
@@ -127535,10 +127598,10 @@ dco
 byR
 bMG
 iJi
-rUX
+jUY
 uOK
 gMd
-hii
+axD
 kYl
 vbI
 pQS
@@ -127791,7 +127854,7 @@ eLs
 xGs
 umN
 bMG
-hii
+axD
 vII
 xOE
 xQX
@@ -128049,8 +128112,8 @@ uhV
 umN
 vbI
 nIe
-hii
-qWj
+axD
+sHp
 gsT
 fcy
 lHO
@@ -155316,7 +155379,7 @@ aZY
 aqj
 bbP
 iNc
-xIy
+krp
 lSg
 lSg
 lSg
@@ -162740,9 +162803,9 @@ vSE
 vSE
 bMs
 bMs
-bOk
+bkU
 afS
-bOk
+bkU
 bMs
 bMs
 qcL
@@ -163768,9 +163831,9 @@ yeF
 yeF
 yeF
 bMs
-bOk
+bkU
 afS
-bOk
+bkU
 bMs
 bMs
 vnR
@@ -164001,7 +164064,7 @@ xYH
 qLR
 vLe
 oFT
-qiq
+hTP
 oFT
 bMs
 pNj
@@ -164254,11 +164317,11 @@ hBQ
 mEp
 nIh
 hBQ
-qiq
-moB
-moB
-cGv
-moB
+hTP
+ekN
+ekN
+xEb
+ekN
 jJN
 bMs
 iDd
@@ -172242,7 +172305,7 @@ rfY
 rfY
 rfY
 sMp
-xeV
+eiv
 gyO
 fmX
 boM
@@ -172437,7 +172500,7 @@ hwG
 ejz
 swR
 orQ
-fQi
+bWC
 hzS
 ejz
 ezW
@@ -181850,7 +181913,7 @@ oru
 aiH
 xQT
 unf
-egq
+pAM
 tFq
 jfn
 jfn
@@ -182358,13 +182421,13 @@ duY
 hru
 xDA
 mJS
-oTL
+vwH
 vwH
 ufl
 aIb
 qXQ
 xvF
-egq
+pAM
 ajt
 jfn
 jfn
@@ -182612,11 +182675,11 @@ jfn
 jfn
 oHu
 jfn
-hFa
+hRP
 dMz
 dkQ
-jNR
-unf
+sMf
+pAM
 ufl
 weU
 qXQ
@@ -182874,7 +182937,7 @@ dMz
 uLq
 uLq
 vfC
-nIk
+ufl
 ppV
 mli
 juF
@@ -194869,7 +194932,7 @@ yfx
 jAF
 yeK
 teF
-hfp
+sDF
 sCx
 wmF
 hsl
@@ -195126,7 +195189,7 @@ xdJ
 jAF
 lOw
 udr
-hfp
+sDF
 sCx
 orc
 fEE
@@ -196411,7 +196474,7 @@ oUU
 jAF
 ovG
 teF
-hfp
+sDF
 sCx
 orc
 sCx
@@ -196668,7 +196731,7 @@ jAF
 vfk
 hsl
 fuV
-hfp
+sDF
 sCx
 kZl
 cgG
@@ -197953,7 +198016,7 @@ gdU
 eGE
 hsl
 tkT
-hfp
+sDF
 sCx
 kZl
 cgG
@@ -198210,7 +198273,7 @@ pDZ
 fpE
 hsl
 teF
-hfp
+sDF
 sCx
 pCu
 hsl
@@ -204921,8 +204984,8 @@ gif
 gif
 gif
 xhr
-gAt
-gAt
+fOn
+fOn
 mZY
 pQS
 pQS
@@ -205178,8 +205241,8 @@ gif
 gif
 gif
 xhr
-gAt
-gAt
+fOn
+fOn
 mZY
 pQS
 pQS
@@ -206457,8 +206520,8 @@ gif
 gif
 gif
 gif
-qlF
-bnw
+ogJ
+ixk
 gif
 gif
 gif
@@ -206972,8 +207035,8 @@ gif
 gif
 gif
 tyq
-eCR
-bnw
+beR
+ixk
 gif
 gif
 gif
@@ -207226,10 +207289,10 @@ edV
 edV
 edV
 gif
-jwD
+aVz
 gif
 tyq
-gAt
+fOn
 luq
 gif
 gif
@@ -207482,11 +207545,11 @@ pQS
 edV
 edV
 edV
-qlF
-gAt
-kIW
-gAt
-gAt
+ogJ
+fOn
+pGL
+fOn
+fOn
 cYw
 gif
 gif
@@ -207740,8 +207803,8 @@ edV
 edV
 edV
 tyq
-eCR
-gAt
+beR
+fOn
 hSz
 luq
 gif
@@ -211197,10 +211260,10 @@ mmY
 mmY
 mmY
 oma
-npa
-npa
-npa
-npa
+qMh
+qMh
+qMh
+qMh
 oma
 wie
 wie
@@ -211454,9 +211517,9 @@ mmY
 mmY
 mmY
 oma
-npa
-qSx
-npa
+qMh
+deQ
+qMh
 tmY
 iNQ
 jjv
@@ -211712,7 +211775,7 @@ oma
 oma
 oma
 aUc
-npa
+qMh
 sTX
 pqd
 iNQ
@@ -211968,9 +212031,9 @@ jLC
 npa
 lBJ
 oma
-pNf
-npa
-uOx
+cWq
+qMh
+fdb
 ogv
 iNQ
 jjv
@@ -212225,9 +212288,9 @@ iMF
 uOx
 npa
 oma
-npa
-npa
-uOx
+qMh
+qMh
+fdb
 bbW
 kHi
 jjv
@@ -212482,10 +212545,10 @@ wiF
 uOx
 qSx
 oma
-npa
-npa
-srv
-uOx
+qMh
+qMh
+bhC
+fdb
 rCT
 wie
 wie
@@ -212739,10 +212802,10 @@ wiF
 iwY
 npa
 oma
-npa
-uOx
-uOx
-uOx
+qMh
+fdb
+fdb
+fdb
 axp
 wie
 wie
@@ -212996,10 +213059,10 @@ wiF
 uOx
 tdM
 hCn
-jLC
-iWn
-ftp
-uOx
+lfm
+tmS
+sPU
+fdb
 axp
 wie
 wie
@@ -213253,10 +213316,10 @@ wiF
 npa
 uOx
 oma
-uOx
-uOx
-uOx
-uOx
+fdb
+fdb
+fdb
+fdb
 axp
 jjv
 wie
@@ -213510,10 +213573,10 @@ wiF
 uOx
 uOx
 hCn
-uOx
-uOx
-uOx
-uOx
+fdb
+fdb
+fdb
+fdb
 oma
 wie
 wie
@@ -217639,7 +217702,7 @@ fGk
 fGk
 fGk
 fGk
-fGk
+ift
 kcw
 kcw
 kcw
@@ -217895,7 +217958,7 @@ fGk
 fGk
 fGk
 fGk
-fGk
+ift
 kcw
 kcw
 tww
@@ -219443,8 +219506,8 @@ fih
 fih
 fih
 fih
-fih
-fih
+kcw
+kcw
 ljZ
 ljZ
 ljZ
@@ -219700,8 +219763,8 @@ fih
 fih
 fih
 fih
-fih
-fih
+kcw
+kcw
 ljZ
 ljZ
 ljZ
@@ -219957,10 +220020,10 @@ fih
 fih
 fih
 fih
-fih
-fih
-fih
-fih
+kcw
+kcw
+kcw
+kcw
 fih
 oHt
 fih
@@ -220475,10 +220538,10 @@ fih
 fih
 fih
 fih
-fih
-oHt
-oHt
-oHt
+kcw
+kcw
+kcw
+kcw
 fih
 fih
 kcw
@@ -220732,10 +220795,10 @@ fih
 fih
 fih
 fih
-fih
-fih
-fih
-oHt
+kcw
+kcw
+kcw
+kcw
 fih
 fih
 kcw
@@ -220989,10 +221052,10 @@ fih
 fih
 fih
 fih
-fih
-fih
-fih
-oHt
+kcw
+kcw
+kcw
+kcw
 fih
 fih
 kcw
@@ -228732,8 +228795,8 @@ cqn
 cqn
 tww
 kcw
-fGk
-fGk
+ift
+ift
 kcw
 kcw
 kcw
@@ -228989,8 +229052,8 @@ cqn
 cqn
 tww
 kcw
-fGk
-fGk
+ift
+ift
 kcw
 kcw
 kcw
@@ -235920,7 +235983,7 @@ wYR
 tFa
 tFa
 mQY
-fGk
+tkl
 qlZ
 nvo
 fGk
@@ -236176,8 +236239,8 @@ qlZ
 tFa
 tFa
 tFa
-fGk
-fGk
+tkl
+tkl
 qlZ
 nvo
 fGk
@@ -241062,8 +241125,8 @@ iLk
 iLk
 iLk
 iLk
-fGk
-fGk
+ift
+ift
 fGk
 fGk
 fGk
@@ -241319,8 +241382,8 @@ iLk
 iLk
 iLk
 iLk
-fGk
-fGk
+ift
+ift
 fGk
 fGk
 fGk
@@ -241576,8 +241639,8 @@ iLk
 iLk
 iLk
 iLk
-fGk
-fGk
+ift
+ift
 fGk
 fGk
 fGk
@@ -241833,8 +241896,8 @@ iLk
 iLk
 iLk
 iLk
-fGk
-fGk
+ift
+ift
 fGk
 fGk
 fGk
@@ -242090,8 +242153,8 @@ iLk
 iLk
 iLk
 iLk
-fGk
-fGk
+ift
+ift
 fGk
 fGk
 fGk
@@ -242347,8 +242410,8 @@ iLk
 iLk
 iLk
 iLk
-fGk
-fGk
+ift
+ift
 fGk
 fGk
 fGk
@@ -242575,8 +242638,8 @@ ePw
 ePw
 ePw
 efU
-fGk
-fGk
+tkl
+tkl
 rAo
 bJt
 dsB
@@ -242832,8 +242895,8 @@ dsB
 dsB
 maN
 nOh
-fGk
-fGk
+tkl
+tkl
 rAo
 dsB
 dsB
@@ -243089,8 +243152,8 @@ uEs
 ego
 car
 sCG
-fGk
-fGk
+tkl
+tkl
 rAo
 dsB
 dsB
@@ -244644,9 +244707,9 @@ gOL
 qlZ
 jqX
 qQA
-fGk
-fGk
-fGk
+tkl
+tkl
+tkl
 nCM
 fJd
 xIZ
@@ -244901,9 +244964,9 @@ gOL
 svL
 fzV
 qQA
-fGk
-fGk
-fGk
+tkl
+tkl
+tkl
 nCM
 fJd
 xIZ
@@ -245158,9 +245221,9 @@ gOL
 qlZ
 uVI
 qQA
-fGk
-fGk
-fGk
+tkl
+tkl
+tkl
 nCM
 fJd
 xIZ
@@ -246184,8 +246247,8 @@ xZe
 gOL
 gOL
 qlZ
-fGk
-fGk
+tkl
+tkl
 rAo
 fNT
 xGr
@@ -295427,12 +295490,12 @@ wie
 wie
 fGk
 fGk
-oIC
-oIC
-oIC
-oIC
-oIC
-oIC
+upJ
+upJ
+upJ
+upJ
+upJ
+upJ
 fGk
 fGk
 fGk
@@ -295690,9 +295753,9 @@ upJ
 upJ
 upJ
 upJ
-oIC
-oIC
-oIC
+upJ
+upJ
+upJ
 fGk
 fGk
 fGk
@@ -299802,9 +299865,9 @@ upJ
 upJ
 upJ
 upJ
-oIC
-oIC
-oIC
+upJ
+upJ
+upJ
 fGk
 fGk
 fGk
@@ -300053,12 +300116,12 @@ wie
 wie
 wie
 wie
-oIC
-oIC
-oIC
-oIC
-oIC
-oIC
+upJ
+upJ
+upJ
+upJ
+upJ
+upJ
 fGk
 fGk
 fGk

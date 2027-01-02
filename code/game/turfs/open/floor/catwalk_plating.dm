@@ -112,6 +112,10 @@
 /turf/open/floor/catwalk_floor/iron_dark/telecomms
 	initial_gas_mix = TCOMMS_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/catwalk_floor/titanium/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/catwalk_floor/titanium/airless
 	initial_gas_mix = AIRLESS_ATMOS
 

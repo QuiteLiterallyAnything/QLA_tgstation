@@ -192,17 +192,37 @@
 	base_icon_state = "textured_dark_large"
 	floor_tile = /obj/item/stack/tile/iron/dark/textured_large
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/dark/textured/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/iron/dark/textured/airless
 	initial_gas_mix = AIRLESS_ATMOS
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/dark/textured_edge/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/floor/iron/dark/textured_edge/airless
 	initial_gas_mix = AIRLESS_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/dark/textured_half/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/iron/dark/textured_half/airless
 	initial_gas_mix = AIRLESS_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/dark/textured_corner/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/iron/dark/textured_corner/airless
 	initial_gas_mix = AIRLESS_ATMOS
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/dark/textured_large/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/floor/iron/dark/textured_large/airless
 	initial_gas_mix = AIRLESS_ATMOS
@@ -227,6 +247,10 @@
 
 /turf/open/floor/iron/dark/telecomms
 	initial_gas_mix = TCOMMS_ATMOS
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/dark/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/floor/iron/dark/textured/airless
 	initial_gas_mix = AIRLESS_ATMOS
@@ -371,6 +395,10 @@
 	base_icon_state = "smooth"
 	floor_tile = /obj/item/stack/tile/iron/smooth
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/smooth/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/iron/smooth/airless
 	initial_gas_mix = AIRLESS_ATMOS
 
@@ -378,6 +406,10 @@
 	icon_state = "smooth_edge"
 	base_icon_state = "smooth_edge"
 	floor_tile = /obj/item/stack/tile/iron/smooth_edge
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/smooth_edge/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/floor/iron/smooth_edge/airless
 	initial_gas_mix = AIRLESS_ATMOS
@@ -395,6 +427,10 @@
 	base_icon_state = "smooth_corner"
 	floor_tile = /obj/item/stack/tile/iron/smooth_corner
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/smooth_corner/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/iron/smooth_corner/airless
 	initial_gas_mix = AIRLESS_ATMOS
 
@@ -402,6 +438,10 @@
 	icon_state = "smooth_large"
 	base_icon_state = "smooth_large"
 	floor_tile = /obj/item/stack/tile/iron/smooth_large
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/smooth_large/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/floor/iron/smooth_large/airless
 	initial_gas_mix = AIRLESS_ATMOS

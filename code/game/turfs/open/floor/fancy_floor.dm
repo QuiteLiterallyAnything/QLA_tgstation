@@ -77,6 +77,10 @@
 /turf/open/floor/wood/lavaland
 	initial_gas_mix = LAVALAND_DEFAULT_ATMOS
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/wood/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/wood/tile
 	icon_state = "wood_tile"
 	floor_tile = /obj/item/stack/tile/wood/tile
@@ -427,6 +431,10 @@
 	floor_tile = /obj/item/stack/tile/carpet/donk
 	smoothing_groups = SMOOTH_GROUP_TURF_OPEN + SMOOTH_GROUP_CARPET_DONK
 	canSmoothWith = SMOOTH_GROUP_CARPET_DONK
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/carpet/donk/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/floor/carpet/bear
 	name = "bear fur carpet"

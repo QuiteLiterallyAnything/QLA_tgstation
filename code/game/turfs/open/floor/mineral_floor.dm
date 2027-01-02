@@ -227,6 +227,10 @@
 	icon_state = "podfloor_light"
 	floor_tile = /obj/item/stack/tile/mineral/plastitanium/pod/light
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/mineral/plastitanium/pod/light/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/mineral/plastitanium/pod/dark
 	icon_state = "podfloor_dark"
 	floor_tile = /obj/item/stack/tile/mineral/plastitanium/pod/dark

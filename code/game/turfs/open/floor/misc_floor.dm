@@ -370,8 +370,16 @@
 	desc = "The symbol of the Terran Government."
 	icon_state = "tgmc_emblem"
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/tgmcemblem/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/floor/iron/tgmcemblem/center
 	icon_state = "tgmc_center"
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/floor/iron/tgmcemblem/center/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/floor/asphalt
 	name = "asphalt"

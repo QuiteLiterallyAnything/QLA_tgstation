@@ -65,6 +65,13 @@
 	. = ..()
 	icon_state = "[initial(icon_state)]0"
 
+// Outpost 13 turf (comment to be removed upon map completion
+/turf/open/misc/dirt/jungle/wasteland/outpost
+	baseturfs = /turf/open/openspace/icemoon/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+	planetary_atmos = TRUE
+	floor_variance = 0
+
 // Outpost 13 turf (comment to be removed upon map completion)
 /turf/open/misc/dirt/outpost
 	baseturfs = /turf/open/openspace/icemoon/outpost

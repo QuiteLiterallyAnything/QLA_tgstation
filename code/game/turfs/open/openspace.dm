@@ -247,6 +247,7 @@
 // Outpost 13 turf (comment to be removed upon map completion)
 /turf/open/openspace/icemoon/outpost
 	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+	replacement_turf = /turf/open/misc/asteroid/snow/outpost/do_not_chasm
 
 /turf/open/openspace/xenobio
 	name = "xenobio bz air"

@@ -87,6 +87,10 @@
 	baseturfs = /turf/open/water/no_planet_atmos
 	planetary_atmos = FALSE
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/water/no_planet_atmos/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
+
 /turf/open/water/no_planet_atmos/deep
 	name = "deep water"
 	desc = "Less shallow water."
@@ -94,6 +98,10 @@
 	immerse_overlay = "immerse_deep"
 	baseturfs = /turf/open/water/no_planet_atmos/deep
 	is_swimming_tile = TRUE
+
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/water/no_planet_atmos/deep/outpost
+	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 
 /turf/open/water/no_planet_atmos/deep/lethal
 	name = "treacherous water"

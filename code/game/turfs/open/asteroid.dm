@@ -530,6 +530,11 @@ GLOBAL_LIST_EMPTY(dug_up_basalt)
 	initial_gas_mix = OUTPOST_13_DEFAULT_ATMOS
 	slowdown = 0
 
+// Outpost 13 turf (comment to be removed upon map completion)
+/turf/open/misc/asteroid/snow/outpost/do_not_chasm
+	flags_1 = CAN_BE_DIRTY_1
+	turf_flags = IS_SOLID | NO_RUST | NO_RUINS
+
 /turf/open/lava/plasma/ice_moon
 	initial_gas_mix = ICEMOON_DEFAULT_ATMOS
 	baseturfs = /turf/open/lava/plasma/ice_moon
